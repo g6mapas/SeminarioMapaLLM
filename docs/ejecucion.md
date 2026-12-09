@@ -639,8 +639,8 @@ python -X utf8 06_corpus/herramientas/validar_anotaciones.py `
 
 ```powershell
 python -X utf8 06_corpus/herramientas/acuerdo.py `
-  --a 06_corpus/piloto/anotaciones/A `
-  --b 06_corpus/piloto/anotaciones/B `
+  --a 06_corpus/piloto/anotaciones/json/A `
+  --b 06_corpus/piloto/anotaciones/json/B `
   --oraciones 06_corpus/piloto/oraciones_piloto.jsonl `
   --json 06_corpus/registros/acuerdo_piloto.json
 ```

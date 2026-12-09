@@ -119,19 +119,21 @@ Exportar **WebAnno TSV 3.3** desde INCEpTION y convertir a JSON:
 
 ```bash
 python 06_corpus/herramientas/convertir_incepcion.py tsv-a-json \
-  --entrada 06_corpus/piloto/anotaciones/tsv \
-  --salida 06_corpus/piloto/anotaciones/json \
+  --entrada 06_corpus/piloto/anotaciones/tsv/A \
+  --salida 06_corpus/piloto/anotaciones/json/A \
   --oraciones 06_corpus/piloto/oraciones_piloto.jsonl \
   --anotador A
 ```
+
+Para el anotador B, cambia `A` por `B` en las tres rutas y en `--anotador`.
 
 El conversor también funciona en sentido inverso, para generar TSV de prueba o
 reimportar anotaciones:
 
 ```bash
 python 06_corpus/herramientas/convertir_incepcion.py json-a-tsv \
-  --entrada 06_corpus/piloto/anotaciones/json \
-  --salida 06_corpus/piloto/anotaciones/tsv \
+  --entrada 06_corpus/piloto/anotaciones/json/A \
+  --salida 06_corpus/piloto/anotaciones/tsv/A \
   --textos 06_corpus/piloto/documentos
 ```
 
@@ -139,7 +141,7 @@ python 06_corpus/herramientas/convertir_incepcion.py json-a-tsv \
 
 ```bash
 python 06_corpus/herramientas/validar_anotaciones.py \
-  --anotaciones 06_corpus/piloto/anotaciones/json \
+  --anotaciones 06_corpus/piloto/anotaciones/json/A \
   --textos 06_corpus/piloto/documentos
 ```
 
@@ -152,8 +154,8 @@ errores y 1 si hay alguno. `--excluir` permite omitir archivos auxiliares;
 
 ```bash
 python 06_corpus/herramientas/acuerdo.py \
-  --a 06_corpus/piloto/anotaciones/A \
-  --b 06_corpus/piloto/anotaciones/B \
+  --a 06_corpus/piloto/anotaciones/json/A \
+  --b 06_corpus/piloto/anotaciones/json/B \
   --oraciones 06_corpus/piloto/oraciones_piloto.jsonl \
   --json 06_corpus/registros/acuerdo_piloto.json
 ```

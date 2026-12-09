@@ -133,14 +133,14 @@ python 06_corpus/herramientas/generar_tagsets.py
 1. Ir a **Project > Export**.
 2. Seleccionar **WebAnno TSV 3.3**.
 3. Exportar los documentos anotados.
-4. Guardar los `.tsv` en `06_corpus/piloto/anotaciones/tsv/`.
+4. Guardar los `.tsv` en `06_corpus/piloto/anotaciones/tsv/A/` (o `.../tsv/B/`).
 5. Convertir a JSON con:
 
 ```bash
 python 06_corpus/herramientas/convertir_incepcion.py tsv-a-json \
-  --entrada 06_corpus/piloto/anotaciones/tsv \
-  --salida 06_corpus/piloto/anotaciones/json \
-  --oraciones 06_corpus/piloto/oraciones_piloto.csv \
+  --entrada 06_corpus/piloto/anotaciones/tsv/A \
+  --salida 06_corpus/piloto/anotaciones/json/A \
+  --oraciones 06_corpus/piloto/oraciones_piloto.jsonl \
   --anotador A
 ```
 
@@ -148,7 +148,7 @@ python 06_corpus/herramientas/convertir_incepcion.py tsv-a-json \
 
 ```bash
 python 06_corpus/herramientas/validar_anotaciones.py \
-  --anotaciones 06_corpus/piloto/anotaciones/json \
+  --anotaciones 06_corpus/piloto/anotaciones/json/A \
   --textos 06_corpus/piloto/documentos
 ```
 
