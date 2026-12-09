@@ -1,0 +1,273 @@
+{
+  "schema_version": "0.2",
+  "doc_id": "P13",
+  "source": {
+    "text_id": "wiki_andes",
+    "title": "Cordillera de los Andes",
+    "author": "Wikipedia en español",
+    "year": null,
+    "language": "es",
+    "genre": "geographic",
+    "reference_frame": "absolute",
+    "spatial_mode": "geographic",
+    "license": "CC BY-SA 4.0",
+    "url": "https://es.wikipedia.org/wiki/Cordillera_de_los_Andes"
+  },
+  "status": "ok",
+  "entities": [
+    {
+      "id": "ent_001",
+      "spans": [
+        {
+          "start": 27,
+          "end": 40,
+          "kind": "direct",
+          "text": "subcontinente"
+        }
+      ],
+      "head": "subcontinente",
+      "surface_forms": [
+        "subcontinente"
+      ],
+      "type": "REGION",
+      "subtype": null,
+      "place_class": "unknown",
+      "mention_type": "literal",
+      "named": false,
+      "geometry_type": "polygon",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.6,
+      "notes": null
+    },
+    {
+      "id": "ent_002",
+      "spans": [
+        {
+          "start": 90,
+          "end": 118,
+          "kind": "direct",
+          "text": "los territorios de Argentina"
+        }
+      ],
+      "head": "territorios",
+      "surface_forms": [
+        "los territorios de Argentina"
+      ],
+      "type": "REGION",
+      "subtype": null,
+      "place_class": "unknown",
+      "mention_type": "literal",
+      "named": true,
+      "geometry_type": "polygon",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.6,
+      "notes": null
+    },
+    {
+      "id": "ent_003",
+      "spans": [
+        {
+          "start": 120,
+          "end": 125,
+          "kind": "direct",
+          "text": "Chile"
+        }
+      ],
+      "head": "Chile",
+      "surface_forms": [
+        "Chile"
+      ],
+      "type": "GPE",
+      "subtype": null,
+      "place_class": "real",
+      "mention_type": "literal",
+      "named": true,
+      "geometry_type": "polygon",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.8,
+      "notes": null
+    },
+    {
+      "id": "ent_004",
+      "spans": [
+        {
+          "start": 127,
+          "end": 134,
+          "kind": "direct",
+          "text": "Bolivia"
+        }
+      ],
+      "head": "Bolivia",
+      "surface_forms": [
+        "Bolivia"
+      ],
+      "type": "GPE",
+      "subtype": null,
+      "place_class": "real",
+      "mention_type": "literal",
+      "named": true,
+      "geometry_type": "polygon",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.8,
+      "notes": null
+    },
+    {
+      "id": "ent_005",
+      "spans": [
+        {
+          "start": 136,
+          "end": 140,
+          "kind": "direct",
+          "text": "Perú"
+        }
+      ],
+      "head": "Perú",
+      "surface_forms": [
+        "Perú"
+      ],
+      "type": "GPE",
+      "subtype": null,
+      "place_class": "real",
+      "mention_type": "literal",
+      "named": true,
+      "geometry_type": "polygon",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.8,
+      "notes": null
+    },
+    {
+      "id": "ent_006",
+      "spans": [
+        {
+          "start": 142,
+          "end": 149,
+          "kind": "direct",
+          "text": "Ecuador"
+        }
+      ],
+      "head": "Ecuador",
+      "surface_forms": [
+        "Ecuador"
+      ],
+      "type": "GPE",
+      "subtype": null,
+      "place_class": "real",
+      "mention_type": "literal",
+      "named": true,
+      "geometry_type": "polygon",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.8,
+      "notes": null
+    },
+    {
+      "id": "ent_007",
+      "spans": [
+        {
+          "start": 162,
+          "end": 171,
+          "kind": "direct",
+          "text": "Venezuela"
+        }
+      ],
+      "head": "Venezuela",
+      "surface_forms": [
+        "Venezuela"
+      ],
+      "type": "GPE",
+      "subtype": null,
+      "place_class": "real",
+      "mention_type": "literal",
+      "named": true,
+      "geometry_type": "polygon",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.8,
+      "notes": null
+    }
+  ],
+  "relations": [
+    {
+      "id": "rel_001",
+      "source": "ent_001",
+      "target": "ent_002",
+      "predicate": "crosses",
+      "category": "connectivity",
+      "value": null,
+      "unit": null,
+      "distance_type": null,
+      "frame": "absolute",
+      "polarity": "positive",
+      "modality": "asserted",
+      "explicit": true,
+      "evidence": [
+        {
+          "start": 65,
+          "end": 75,
+          "text": "atraviesa "
+        }
+      ],
+      "confidence": 0.55,
+      "notes": null
+    }
+  ],
+  "routes": [
+    {
+      "id": "route_001",
+      "actor": "Nace",
+      "actor_entity": null,
+      "steps": [
+        {
+          "order": 1,
+          "action": "cross",
+          "landmark": "ent_002",
+          "path": null,
+          "explicit": true,
+          "evidence": [
+            {
+              "start": 65,
+              "end": 74,
+              "text": "atraviesa"
+            }
+          ],
+          "notes": null
+        }
+      ],
+      "origin": null,
+      "destination": null,
+      "direction": "south",
+      "distance_total": null,
+      "distance_unit": null,
+      "means": "unknown",
+      "confidence": 0.5,
+      "notes": null
+    }
+  ],
+  "events": [],
+  "uncertainty": {
+    "level": "unknown",
+    "sources": [],
+    "notes": null
+  },
+  "metadata": {
+    "annotator": "b0_reglas",
+    "extractor": "b0_reglas",
+    "model": null,
+    "timestamp": "2026-12-09T23:36:22Z",
+    "iteration": 0,
+    "warnings": [],
+    "history_ref": null
+  }
+}

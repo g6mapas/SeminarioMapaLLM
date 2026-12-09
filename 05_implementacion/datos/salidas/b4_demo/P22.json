@@ -1,0 +1,94 @@
+{
+  "schema_version": "0.2",
+  "doc_id": "P22",
+  "source": {
+    "text_id": "quijote",
+    "title": "Don Quijote de la Mancha",
+    "author": "Miguel de Cervantes Saavedra",
+    "year": 1605,
+    "language": "es",
+    "genre": "literary",
+    "reference_frame": "mixed",
+    "spatial_mode": "mixed",
+    "license": "Dominio público",
+    "url": "https://www.gutenberg.org/ebooks/2000"
+  },
+  "status": "ok",
+  "entities": [
+    {
+      "id": "ent_001",
+      "spans": [
+        {
+          "start": 190,
+          "end": 199,
+          "kind": "direct",
+          "text": "el camino"
+        }
+      ],
+      "head": "camino",
+      "surface_forms": [
+        "el camino"
+      ],
+      "type": "ROUTE",
+      "subtype": null,
+      "place_class": "unknown",
+      "mention_type": "literal",
+      "named": false,
+      "geometry_type": "line",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.6,
+      "notes": null
+    }
+  ],
+  "relations": [],
+  "routes": [
+    {
+      "id": "route_001",
+      "actor": "Sancho",
+      "actor_entity": null,
+      "steps": [
+        {
+          "order": 1,
+          "action": "move_towards",
+          "landmark": "ent_001",
+          "path": "ent_001",
+          "explicit": true,
+          "evidence": [
+            {
+              "start": 120,
+              "end": 131,
+              "kind": "direct",
+              "text": "se encaminó"
+            }
+          ],
+          "notes": null
+        }
+      ],
+      "origin": null,
+      "destination": null,
+      "direction": null,
+      "distance_total": null,
+      "distance_unit": null,
+      "means": "horse",
+      "confidence": 0.5,
+      "notes": null
+    }
+  ],
+  "events": [],
+  "uncertainty": {
+    "level": "unknown",
+    "sources": [],
+    "notes": null
+  },
+  "metadata": {
+    "annotator": "b4_lineal_zero_shot",
+    "extractor": "b4_lineal_zero_shot",
+    "model": "modelo-demo",
+    "timestamp": "2026-11-17T18:13:07Z",
+    "iteration": 0,
+    "warnings": [],
+    "history_ref": null
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "schema_version": "0.2",
+  "doc_id": "DEMO12",
+  "source": {
+    "text_id": "demo_mapa_tomas",
+    "title": "El mapa de Tomás",
+    "author": "Seminario Mapa LLM",
+    "year": 2026,
+    "language": "es",
+    "genre": "fictional",
+    "reference_frame": "mixed",
+    "spatial_mode": "geographic",
+    "license": "CC BY 4.0",
+    "url": null
+  },
+  "status": "ok",
+  "entities": [
+    {
+      "id": "ent_001",
+      "spans": [
+        {
+          "start": 31,
+          "end": 40,
+          "kind": "direct",
+          "text": "el arroyo"
+        }
+      ],
+      "head": "arroyo",
+      "surface_forms": [
+        "arroyo"
+      ],
+      "type": "LOCATION",
+      "subtype": "watercourse",
+      "place_class": "unknown",
+      "mention_type": "literal",
+      "named": false,
+      "geometry_type": "line",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 1.0,
+      "notes": null
+    },
+    {
+      "id": "ent_002",
+      "spans": [
+        {
+          "start": 62,
+          "end": 68,
+          "kind": "direct",
+          "text": "bosque"
+        }
+      ],
+      "head": "bosque",
+      "surface_forms": [
+        "bosque"
+      ],
+      "type": "LOCATION",
+      "subtype": "forest",
+      "place_class": "unknown",
+      "mention_type": "literal",
+      "named": false,
+      "geometry_type": "polygon",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 1.0,
+      "notes": null
+    }
+  ],
+  "relations": [
+    {
+      "id": "rel_001",
+      "source": "ent_001",
+      "target": "ent_002",
+      "predicate": "south_of",
+      "category": "direction",
+      "value": null,
+      "unit": null,
+      "distance_type": null,
+      "frame": "absolute",
+      "polarity": "positive",
+      "modality": "asserted",
+      "explicit": true,
+      "evidence": [
+        {
+          "start": 51,
+          "end": 68,
+          "kind": "direct",
+          "text": "al sur del bosque"
+        }
+      ],
+      "confidence": 1.0,
+      "notes": null
+    }
+  ],
+  "routes": [
+    {
+      "id": "route_001",
+      "actor": "zorra",
+      "actor_entity": null,
+      "steps": [
+        {
+          "order": 1,
+          "action": "move_towards",
+          "landmark": "ent_001",
+          "path": null,
+          "explicit": true,
+          "evidence": [
+            {
+              "start": 18,
+              "end": 40,
+              "kind": "direct",
+              "text": "corrió hacia el arroyo"
+            }
+          ],
+          "notes": null
+        }
+      ],
+      "origin": null,
+      "destination": "ent_001",
+      "direction": null,
+      "distance_total": null,
+      "distance_unit": null,
+      "means": "unknown",
+      "confidence": 1.0,
+      "notes": null
+    }
+  ],
+  "events": [],
+  "uncertainty": {
+    "level": "unknown",
+    "sources": [],
+    "notes": null
+  },
+  "metadata": {
+    "annotator": "b1_zero_shot",
+    "extractor": "b1_zero_shot",
+    "model": "gemini-3.1-flash-lite",
+    "timestamp": "2026-11-18T00:41:21Z",
+    "iteration": 0,
+    "warnings": [
+      "span realineado de (23, 29) a (34, 40)",
+      "span realineado de (48, 53) a (62, 68)",
+      "span realineado de (39, 44) a (51, 68)",
+      "span realineado de (15, 19) a (18, 40)"
+    ],
+    "history_ref": null
+  }
+}

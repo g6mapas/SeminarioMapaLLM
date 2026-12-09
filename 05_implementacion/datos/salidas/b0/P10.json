@@ -1,0 +1,273 @@
+{
+  "schema_version": "0.2",
+  "doc_id": "P10",
+  "source": {
+    "text_id": "wiki_camino_santiago",
+    "title": "Camino de Santiago",
+    "author": "Wikipedia en español",
+    "year": null,
+    "language": "es",
+    "genre": "geographic",
+    "reference_frame": "absolute",
+    "spatial_mode": "geographic",
+    "license": "CC BY-SA 4.0",
+    "url": "https://es.wikipedia.org/wiki/Camino_de_Santiago"
+  },
+  "status": "ok",
+  "entities": [
+    {
+      "id": "ent_001",
+      "spans": [
+        {
+          "start": 48,
+          "end": 58,
+          "kind": "direct",
+          "text": "los valles"
+        }
+      ],
+      "head": "valles",
+      "surface_forms": [
+        "los valles"
+      ],
+      "type": "LOCATION",
+      "subtype": null,
+      "place_class": "unknown",
+      "mention_type": "literal",
+      "named": false,
+      "geometry_type": "polygon",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.6,
+      "notes": null
+    },
+    {
+      "id": "ent_002",
+      "spans": [
+        {
+          "start": 62,
+          "end": 78,
+          "kind": "direct",
+          "text": "los ríos Araquil"
+        }
+      ],
+      "head": "ríos",
+      "surface_forms": [
+        "los ríos Araquil"
+      ],
+      "type": "LOCATION",
+      "subtype": null,
+      "place_class": "unknown",
+      "mention_type": "literal",
+      "named": true,
+      "geometry_type": "line",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.6,
+      "notes": null
+    },
+    {
+      "id": "ent_003",
+      "spans": [
+        {
+          "start": 141,
+          "end": 152,
+          "kind": "direct",
+          "text": "el río Ebro"
+        }
+      ],
+      "head": "río Ebro",
+      "surface_forms": [
+        "el río Ebro"
+      ],
+      "type": "LOCATION",
+      "subtype": null,
+      "place_class": "real",
+      "mention_type": "literal",
+      "named": true,
+      "geometry_type": "line",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.8,
+      "notes": null
+    },
+    {
+      "id": "ent_004",
+      "spans": [
+        {
+          "start": 171,
+          "end": 203,
+          "kind": "direct",
+          "text": "el importante cruce de Briviesca"
+        }
+      ],
+      "head": "cruce",
+      "surface_forms": [
+        "el importante cruce de Briviesca"
+      ],
+      "type": "LOCATION",
+      "subtype": null,
+      "place_class": "unknown",
+      "mention_type": "literal",
+      "named": true,
+      "geometry_type": "point",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.6,
+      "notes": null
+    },
+    {
+      "id": "ent_005",
+      "spans": [
+        {
+          "start": 221,
+          "end": 231,
+          "kind": "direct",
+          "text": "la calzada"
+        }
+      ],
+      "head": "calzada",
+      "surface_forms": [
+        "la calzada"
+      ],
+      "type": "ROUTE",
+      "subtype": null,
+      "place_class": "unknown",
+      "mention_type": "literal",
+      "named": false,
+      "geometry_type": "line",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.6,
+      "notes": null
+    },
+    {
+      "id": "ent_006",
+      "spans": [
+        {
+          "start": 248,
+          "end": 256,
+          "kind": "direct",
+          "text": "Zaragoza"
+        }
+      ],
+      "head": "Zaragoza",
+      "surface_forms": [
+        "Zaragoza"
+      ],
+      "type": "GPE",
+      "subtype": null,
+      "place_class": "real",
+      "mention_type": "literal",
+      "named": true,
+      "geometry_type": "point",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.8,
+      "notes": null
+    },
+    {
+      "id": "ent_007",
+      "spans": [
+        {
+          "start": 281,
+          "end": 285,
+          "kind": "direct",
+          "text": "Ebro"
+        }
+      ],
+      "head": "Ebro",
+      "surface_forms": [
+        "Ebro"
+      ],
+      "type": "LOCATION",
+      "subtype": null,
+      "place_class": "real",
+      "mention_type": "literal",
+      "named": true,
+      "geometry_type": "line",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.8,
+      "notes": null
+    }
+  ],
+  "relations": [
+    {
+      "id": "rel_001",
+      "source": "ent_006",
+      "target": "ent_007",
+      "predicate": "south_of",
+      "category": "direction",
+      "value": null,
+      "unit": null,
+      "distance_type": null,
+      "frame": "absolute",
+      "polarity": "positive",
+      "modality": "asserted",
+      "explicit": true,
+      "evidence": [
+        {
+          "start": 270,
+          "end": 281,
+          "text": "al sur del "
+        }
+      ],
+      "confidence": 0.55,
+      "notes": null
+    }
+  ],
+  "routes": [
+    {
+      "id": "route_001",
+      "actor": "Zadorra",
+      "actor_entity": null,
+      "steps": [
+        {
+          "order": 1,
+          "action": "arrive",
+          "landmark": "ent_003",
+          "path": null,
+          "explicit": true,
+          "evidence": [
+            {
+              "start": 98,
+              "end": 105,
+              "text": "llegaba"
+            }
+          ],
+          "notes": null
+        }
+      ],
+      "origin": null,
+      "destination": "ent_003",
+      "direction": "west",
+      "distance_total": null,
+      "distance_unit": null,
+      "means": "unknown",
+      "confidence": 0.5,
+      "notes": null
+    }
+  ],
+  "events": [],
+  "uncertainty": {
+    "level": "unknown",
+    "sources": [],
+    "notes": null
+  },
+  "metadata": {
+    "annotator": "b0_reglas",
+    "extractor": "b0_reglas",
+    "model": null,
+    "timestamp": "2026-12-09T23:36:22Z",
+    "iteration": 0,
+    "warnings": [],
+    "history_ref": null
+  }
+}

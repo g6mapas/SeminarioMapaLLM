@@ -1,0 +1,5 @@
+Distancia_tipo	Tipo de distancia declarada
+es
+metric	Distancia métrica: km, metros, leguas.
+travel_time	Tiempo de viaje: días de camino, horas.
+qualitative	Distancia cualitativa: cerca, lejos, a un tiro de piedra.

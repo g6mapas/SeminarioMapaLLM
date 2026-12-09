@@ -1,0 +1,25 @@
+{
+  "sistema": "b4_lineal_zero_shot",
+  "modo": "zero-shot",
+  "proveedor": "guion",
+  "modelo": "modelo-demo",
+  "candidatos_gazetteer": true,
+  "reparaciones_activas": true,
+  "oraciones": 50,
+  "totales": {
+    "oraciones": 50,
+    "procesadas": 50,
+    "omitidas": 0,
+    "invalidas": 0,
+    "errores": 0,
+    "entidades": 109,
+    "relaciones": 18,
+    "rutas": 23,
+    "reparaciones": 0,
+    "con_advertencias": 0,
+    "inconsistentes": 0
+  },
+  "errores": [],
+  "duracion_s": 0.4,
+  "timestamp": "2026-11-17T18:13:07.692571+00:00"
+}

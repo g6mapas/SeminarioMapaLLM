@@ -1,0 +1,161 @@
+{
+  "schema_version": "0.2",
+  "doc_id": "P39",
+  "source": {
+    "text_id": "sintetico_ficcion",
+    "title": "Pasajes de Vardhal, Alderán y Elyria",
+    "author": "Proyecto SeminarioMapaLLM",
+    "year": 2026,
+    "language": "es",
+    "genre": "fictional",
+    "reference_frame": "mixed",
+    "spatial_mode": "mixed",
+    "license": "CC BY 4.0",
+    "url": null
+  },
+  "status": "ok",
+  "entities": [
+    {
+      "id": "ent_001",
+      "spans": [
+        {
+          "start": 0,
+          "end": 18,
+          "kind": "direct",
+          "text": "El reino de Elyria"
+        }
+      ],
+      "head": "reino",
+      "surface_forms": [
+        "El reino de Elyria"
+      ],
+      "type": "REGION",
+      "subtype": null,
+      "place_class": "unknown",
+      "mention_type": "literal",
+      "named": true,
+      "geometry_type": "polygon",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.6,
+      "notes": null
+    },
+    {
+      "id": "ent_002",
+      "spans": [
+        {
+          "start": 41,
+          "end": 60,
+          "kind": "direct",
+          "text": "las montañas Grises"
+        }
+      ],
+      "head": "montañas",
+      "surface_forms": [
+        "las montañas Grises"
+      ],
+      "type": "LANDMARK",
+      "subtype": null,
+      "place_class": "unknown",
+      "mention_type": "literal",
+      "named": true,
+      "geometry_type": "point",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.6,
+      "notes": null
+    },
+    {
+      "id": "ent_003",
+      "spans": [
+        {
+          "start": 74,
+          "end": 92,
+          "kind": "direct",
+          "text": "el desierto de Sal"
+        }
+      ],
+      "head": "desierto",
+      "surface_forms": [
+        "el desierto de Sal"
+      ],
+      "type": "LOCATION",
+      "subtype": null,
+      "place_class": "unknown",
+      "mention_type": "literal",
+      "named": true,
+      "geometry_type": "polygon",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.6,
+      "notes": null
+    }
+  ],
+  "relations": [
+    {
+      "id": "rel_001",
+      "source": "ent_001",
+      "target": "ent_002",
+      "predicate": "north_of",
+      "category": "direction",
+      "value": null,
+      "unit": null,
+      "distance_type": null,
+      "frame": "absolute",
+      "polarity": "positive",
+      "modality": "asserted",
+      "explicit": true,
+      "evidence": [
+        {
+          "start": 28,
+          "end": 41,
+          "text": "al norte con "
+        }
+      ],
+      "confidence": 0.55,
+      "notes": null
+    },
+    {
+      "id": "rel_002",
+      "source": "ent_002",
+      "target": "ent_003",
+      "predicate": "south_of",
+      "category": "direction",
+      "value": null,
+      "unit": null,
+      "distance_type": null,
+      "frame": "absolute",
+      "polarity": "positive",
+      "modality": "asserted",
+      "explicit": true,
+      "evidence": [
+        {
+          "start": 63,
+          "end": 74,
+          "text": "al sur con "
+        }
+      ],
+      "confidence": 0.55,
+      "notes": null
+    }
+  ],
+  "routes": [],
+  "events": [],
+  "uncertainty": {
+    "level": "unknown",
+    "sources": [],
+    "notes": null
+  },
+  "metadata": {
+    "annotator": "b0_reglas",
+    "extractor": "b0_reglas",
+    "model": null,
+    "timestamp": "2026-12-09T23:36:22Z",
+    "iteration": 0,
+    "warnings": [],
+    "history_ref": null
+  }
+}

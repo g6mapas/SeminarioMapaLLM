@@ -1,0 +1,138 @@
+{
+  "schema_version": "0.2",
+  "doc_id": "P36",
+  "source": {
+    "text_id": "sintetico_ficcion",
+    "title": "Pasajes de Vardhal, Alderán y Elyria",
+    "author": "Proyecto SeminarioMapaLLM",
+    "year": 2026,
+    "language": "es",
+    "genre": "fictional",
+    "reference_frame": "mixed",
+    "spatial_mode": "mixed",
+    "license": "CC BY 4.0",
+    "url": null
+  },
+  "status": "ok",
+  "entities": [
+    {
+      "id": "ent_001",
+      "spans": [
+        {
+          "start": 13,
+          "end": 16,
+          "kind": "direct",
+          "text": "río"
+        }
+      ],
+      "head": "río",
+      "surface_forms": [
+        "río"
+      ],
+      "type": "LOCATION",
+      "subtype": null,
+      "place_class": "unknown",
+      "mention_type": "literal",
+      "named": false,
+      "geometry_type": "line",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.6,
+      "notes": null
+    },
+    {
+      "id": "ent_002",
+      "spans": [
+        {
+          "start": 31,
+          "end": 40,
+          "kind": "direct",
+          "text": "el barrio"
+        }
+      ],
+      "head": "barrio",
+      "surface_forms": [
+        "el barrio"
+      ],
+      "type": "LOCATION",
+      "subtype": null,
+      "place_class": "unknown",
+      "mention_type": "literal",
+      "named": false,
+      "geometry_type": "point",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.6,
+      "notes": null
+    },
+    {
+      "id": "ent_003",
+      "spans": [
+        {
+          "start": 90,
+          "end": 100,
+          "kind": "direct",
+          "text": "el palacio"
+        }
+      ],
+      "head": "palacio",
+      "surface_forms": [
+        "el palacio"
+      ],
+      "type": "FACILITY",
+      "subtype": null,
+      "place_class": "unknown",
+      "mention_type": "literal",
+      "named": false,
+      "geometry_type": "point",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.6,
+      "notes": null
+    }
+  ],
+  "relations": [
+    {
+      "id": "rel_001",
+      "source": "ent_002",
+      "target": "ent_001",
+      "predicate": "west_of",
+      "category": "direction",
+      "value": null,
+      "unit": null,
+      "distance_type": null,
+      "frame": "absolute",
+      "polarity": "positive",
+      "modality": "asserted",
+      "explicit": true,
+      "evidence": [
+        {
+          "start": 0,
+          "end": 13,
+          "text": "Al oeste del "
+        }
+      ],
+      "confidence": 0.55,
+      "notes": null
+    }
+  ],
+  "routes": [],
+  "events": [],
+  "uncertainty": {
+    "level": "unknown",
+    "sources": [],
+    "notes": null
+  },
+  "metadata": {
+    "annotator": "b0_reglas",
+    "extractor": "b0_reglas",
+    "model": null,
+    "timestamp": "2026-12-09T23:36:22Z",
+    "iteration": 0,
+    "warnings": [],
+    "history_ref": null
+  }
+}

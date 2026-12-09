@@ -1,0 +1,164 @@
+{
+  "schema_version": "0.2",
+  "doc_id": "P33",
+  "source": {
+    "text_id": "sintetico_ficcion",
+    "title": "Pasajes de Vardhal, Alderán y Elyria",
+    "author": "Proyecto SeminarioMapaLLM",
+    "year": 2026,
+    "language": "es",
+    "genre": "fictional",
+    "reference_frame": "mixed",
+    "spatial_mode": "mixed",
+    "license": "CC BY 4.0",
+    "url": null
+  },
+  "status": "ok",
+  "entities": [
+    {
+      "id": "ent_001",
+      "spans": [
+        {
+          "start": 17,
+          "end": 23,
+          "kind": "direct",
+          "text": "bosque"
+        }
+      ],
+      "head": "bosque",
+      "surface_forms": [
+        "bosque"
+      ],
+      "type": "LOCATION",
+      "subtype": null,
+      "place_class": "unknown",
+      "mention_type": "literal",
+      "named": false,
+      "geometry_type": "polygon",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.6,
+      "notes": null
+    },
+    {
+      "id": "ent_002",
+      "spans": [
+        {
+          "start": 34,
+          "end": 55,
+          "kind": "direct",
+          "text": "la torre de Obsidiana"
+        }
+      ],
+      "head": "torre",
+      "surface_forms": [
+        "la torre de Obsidiana"
+      ],
+      "type": "FACILITY",
+      "subtype": null,
+      "place_class": "unknown",
+      "mention_type": "literal",
+      "named": true,
+      "geometry_type": "point",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.6,
+      "notes": null
+    },
+    {
+      "id": "ent_003",
+      "spans": [
+        {
+          "start": 66,
+          "end": 76,
+          "kind": "direct",
+          "text": "la muralla"
+        }
+      ],
+      "head": "muralla",
+      "surface_forms": [
+        "la muralla"
+      ],
+      "type": "FACILITY",
+      "subtype": null,
+      "place_class": "unknown",
+      "mention_type": "literal",
+      "named": false,
+      "geometry_type": "line",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.6,
+      "notes": null
+    },
+    {
+      "id": "ent_004",
+      "spans": [
+        {
+          "start": 85,
+          "end": 94,
+          "kind": "direct",
+          "text": "la ciudad"
+        }
+      ],
+      "head": "ciudad",
+      "surface_forms": [
+        "la ciudad"
+      ],
+      "type": "GPE",
+      "subtype": null,
+      "place_class": "unknown",
+      "mention_type": "literal",
+      "named": false,
+      "geometry_type": "point",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.6,
+      "notes": null
+    }
+  ],
+  "relations": [
+    {
+      "id": "rel_001",
+      "source": "ent_002",
+      "target": "ent_003",
+      "predicate": "facing",
+      "category": "orientation",
+      "value": null,
+      "unit": null,
+      "distance_type": null,
+      "frame": "absolute",
+      "polarity": "positive",
+      "modality": "asserted",
+      "explicit": true,
+      "evidence": [
+        {
+          "start": 57,
+          "end": 66,
+          "text": "frente a "
+        }
+      ],
+      "confidence": 0.55,
+      "notes": null
+    }
+  ],
+  "routes": [],
+  "events": [],
+  "uncertainty": {
+    "level": "unknown",
+    "sources": [],
+    "notes": null
+  },
+  "metadata": {
+    "annotator": "b0_reglas",
+    "extractor": "b0_reglas",
+    "model": null,
+    "timestamp": "2026-12-09T23:36:22Z",
+    "iteration": 0,
+    "warnings": [],
+    "history_ref": null
+  }
+}

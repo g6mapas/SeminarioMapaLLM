@@ -1,0 +1,116 @@
+{
+  "schema_version": "0.2",
+  "doc_id": "DEMO06",
+  "source": {
+    "text_id": "demo_mapa_tomas",
+    "title": "El mapa de Tomás",
+    "author": "Seminario Mapa LLM",
+    "year": 2026,
+    "language": "es",
+    "genre": "fictional",
+    "reference_frame": "mixed",
+    "spatial_mode": "geographic",
+    "license": "CC BY 4.0",
+    "url": null
+  },
+  "status": "ok",
+  "entities": [
+    {
+      "id": "ent_001",
+      "spans": [
+        {
+          "start": 17,
+          "end": 23,
+          "kind": "direct",
+          "text": "bosque"
+        }
+      ],
+      "head": "bosque",
+      "surface_forms": [
+        "bosque"
+      ],
+      "type": "LOCATION",
+      "subtype": null,
+      "place_class": "unknown",
+      "mention_type": "literal",
+      "named": false,
+      "geometry_type": "polygon",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.9,
+      "notes": null
+    },
+    {
+      "id": "ent_002",
+      "spans": [
+        {
+          "start": 31,
+          "end": 39,
+          "kind": "direct",
+          "text": "un roble"
+        }
+      ],
+      "head": "roble",
+      "surface_forms": [
+        "roble"
+      ],
+      "type": "LANDMARK",
+      "subtype": null,
+      "place_class": "unknown",
+      "mention_type": "literal",
+      "named": false,
+      "geometry_type": "point",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.9,
+      "notes": null
+    }
+  ],
+  "relations": [
+    {
+      "id": "rel_001",
+      "source": "ent_002",
+      "target": "ent_001",
+      "predicate": "contains",
+      "category": "topology",
+      "value": null,
+      "unit": null,
+      "distance_type": null,
+      "frame": "absolute",
+      "polarity": "positive",
+      "modality": "asserted",
+      "explicit": true,
+      "evidence": [
+        {
+          "start": 3,
+          "end": 12,
+          "kind": "direct",
+          "text": "el centro"
+        }
+      ],
+      "confidence": 0.9,
+      "notes": null
+    }
+  ],
+  "routes": [],
+  "events": [],
+  "uncertainty": {
+    "level": "unknown",
+    "sources": [],
+    "notes": null
+  },
+  "metadata": {
+    "annotator": "b2_few_shot",
+    "extractor": "b2_few_shot",
+    "model": "gemini-3.1-flash-lite",
+    "timestamp": "2026-11-18T00:43:45Z",
+    "iteration": 0,
+    "warnings": [
+      "span realineado de (13, 19) a (17, 23)",
+      "span realineado de (29, 34) a (34, 39)"
+    ],
+    "history_ref": null
+  }
+}

@@ -1,0 +1,321 @@
+{
+  "descripcion": "Ejemplos few-shot para B2. Son casos sintéticos del proyecto, no pertenecen al piloto ni al corpus de evaluación.",
+  "ejemplos": [
+    {
+      "texto": "El castillo estaba al norte del río.",
+      "anotacion": {
+        "entities": [
+          {
+            "id": "ent_001",
+            "spans": [{ "start": 0, "end": 11 }],
+            "head": "castillo",
+            "type": "FACILITY",
+            "subtype": null,
+            "place_class": "unknown",
+            "mention_type": "literal",
+            "named": false,
+            "geometry_type": "point",
+            "referent": null,
+            "attributes": {},
+            "confidence": 0.9,
+            "notes": null
+          },
+          {
+            "id": "ent_002",
+            "spans": [{ "start": 28, "end": 35 }],
+            "head": "río",
+            "type": "LOCATION",
+            "subtype": null,
+            "place_class": "unknown",
+            "mention_type": "literal",
+            "named": false,
+            "geometry_type": "line",
+            "referent": null,
+            "attributes": {},
+            "confidence": 0.9,
+            "notes": null
+          }
+        ],
+        "relations": [
+          {
+            "id": "rel_001",
+            "source": "ent_001",
+            "target": "ent_002",
+            "predicate": "north_of",
+            "category": "direction",
+            "value": null,
+            "unit": null,
+            "distance_type": null,
+            "frame": "absolute",
+            "polarity": "positive",
+            "modality": "asserted",
+            "explicit": true,
+            "evidence": [{ "start": 19, "end": 30 }],
+            "confidence": 0.9,
+            "notes": null
+          }
+        ],
+        "routes": []
+      }
+    },
+    {
+      "texto": "El camino salía de la aldea y llegaba al puente.",
+      "anotacion": {
+        "entities": [
+          {
+            "id": "ent_001",
+            "spans": [{ "start": 0, "end": 9 }],
+            "head": "camino",
+            "type": "ROUTE",
+            "subtype": null,
+            "place_class": "unknown",
+            "mention_type": "literal",
+            "named": false,
+            "geometry_type": "line",
+            "referent": null,
+            "attributes": {},
+            "confidence": 0.9,
+            "notes": null
+          },
+          {
+            "id": "ent_002",
+            "spans": [{ "start": 19, "end": 27 }],
+            "head": "aldea",
+            "type": "GPE",
+            "subtype": null,
+            "place_class": "unknown",
+            "mention_type": "literal",
+            "named": false,
+            "geometry_type": "point",
+            "referent": null,
+            "attributes": {},
+            "confidence": 0.9,
+            "notes": null
+          },
+          {
+            "id": "ent_003",
+            "spans": [{ "start": 38, "end": 47 }],
+            "head": "puente",
+            "type": "FACILITY",
+            "subtype": null,
+            "place_class": "unknown",
+            "mention_type": "literal",
+            "named": false,
+            "geometry_type": "point",
+            "referent": null,
+            "attributes": {},
+            "confidence": 0.9,
+            "notes": null
+          }
+        ],
+        "relations": [],
+        "routes": [
+          {
+            "id": "route_001",
+            "actor": "protagonista",
+            "actor_entity": null,
+            "steps": [
+              {
+                "order": 1,
+                "action": "depart",
+                "landmark": "ent_002",
+                "path": null,
+                "explicit": true,
+                "evidence": [{ "start": 10, "end": 15 }],
+                "notes": null
+              },
+              {
+                "order": 2,
+                "action": "arrive",
+                "landmark": "ent_003",
+                "path": null,
+                "explicit": true,
+                "evidence": [{ "start": 30, "end": 37 }],
+                "notes": null
+              }
+            ],
+            "origin": "ent_002",
+            "destination": "ent_003",
+            "direction": null,
+            "distance_total": null,
+            "distance_unit": null,
+            "means": "walk",
+            "confidence": 0.9,
+            "notes": null
+          }
+        ]
+      }
+    },
+    {
+      "texto": "La ciudad de Alderán se extendía a ambas orillas del río Sereno.",
+      "anotacion": {
+        "entities": [
+          {
+            "id": "ent_001",
+            "spans": [{ "start": 0, "end": 20 }],
+            "head": "ciudad",
+            "type": "GPE",
+            "subtype": null,
+            "place_class": "unknown",
+            "mention_type": "literal",
+            "named": true,
+            "geometry_type": "polygon",
+            "referent": null,
+            "attributes": {},
+            "confidence": 0.9,
+            "notes": "Nombre inventado; sin evidencia suficiente para fictional."
+          },
+          {
+            "id": "ent_002",
+            "spans": [{ "start": 50, "end": 63 }],
+            "head": "río",
+            "type": "LOCATION",
+            "subtype": null,
+            "place_class": "unknown",
+            "mention_type": "literal",
+            "named": true,
+            "geometry_type": "line",
+            "referent": null,
+            "attributes": {},
+            "confidence": 0.9,
+            "notes": null
+          }
+        ],
+        "relations": [
+          {
+            "id": "rel_001",
+            "source": "ent_001",
+            "target": "ent_002",
+            "predicate": "adjacent_to",
+            "category": "connectivity",
+            "value": null,
+            "unit": null,
+            "distance_type": null,
+            "frame": "absolute",
+            "polarity": "positive",
+            "modality": "asserted",
+            "explicit": true,
+            "evidence": [{ "start": 33, "end": 51 }],
+            "confidence": 0.9,
+            "notes": null
+          }
+        ],
+        "routes": []
+      }
+    },
+    {
+      "texto": "Cerca de la puerta norte había una posada.",
+      "anotacion": {
+        "entities": [
+          {
+            "id": "ent_001",
+            "spans": [{ "start": 9, "end": 24 }],
+            "head": "puerta",
+            "type": "FACILITY",
+            "subtype": null,
+            "place_class": "unknown",
+            "mention_type": "literal",
+            "named": false,
+            "geometry_type": "point",
+            "referent": null,
+            "attributes": {},
+            "confidence": 0.9,
+            "notes": null
+          },
+          {
+            "id": "ent_002",
+            "spans": [{ "start": 31, "end": 41 }],
+            "head": "posada",
+            "type": "FACILITY",
+            "subtype": null,
+            "place_class": "unknown",
+            "mention_type": "literal",
+            "named": false,
+            "geometry_type": "point",
+            "referent": null,
+            "attributes": {},
+            "confidence": 0.9,
+            "notes": null
+          }
+        ],
+        "relations": [
+          {
+            "id": "rel_001",
+            "source": "ent_002",
+            "target": "ent_001",
+            "predicate": "near",
+            "category": "distance",
+            "value": null,
+            "unit": null,
+            "distance_type": "qualitative",
+            "frame": "absolute",
+            "polarity": "positive",
+            "modality": "asserted",
+            "explicit": true,
+            "evidence": [{ "start": 0, "end": 8 }],
+            "confidence": 0.9,
+            "notes": null
+          }
+        ],
+        "routes": []
+      }
+    },
+    {
+      "texto": "El bosque de Ceniza está al oeste de la torre.",
+      "anotacion": {
+        "entities": [
+          {
+            "id": "ent_001",
+            "spans": [{ "start": 0, "end": 19 }],
+            "head": "bosque",
+            "type": "LOCATION",
+            "subtype": null,
+            "place_class": "unknown",
+            "mention_type": "literal",
+            "named": true,
+            "geometry_type": "polygon",
+            "referent": null,
+            "attributes": {},
+            "confidence": 0.9,
+            "notes": null
+          },
+          {
+            "id": "ent_002",
+            "spans": [{ "start": 37, "end": 45 }],
+            "head": "torre",
+            "type": "FACILITY",
+            "subtype": null,
+            "place_class": "unknown",
+            "mention_type": "literal",
+            "named": false,
+            "geometry_type": "point",
+            "referent": null,
+            "attributes": {},
+            "confidence": 0.9,
+            "notes": null
+          }
+        ],
+        "relations": [
+          {
+            "id": "rel_001",
+            "source": "ent_001",
+            "target": "ent_002",
+            "predicate": "west_of",
+            "category": "direction",
+            "value": null,
+            "unit": null,
+            "distance_type": null,
+            "frame": "absolute",
+            "polarity": "positive",
+            "modality": "asserted",
+            "explicit": true,
+            "evidence": [{ "start": 25, "end": 36 }],
+            "confidence": 0.9,
+            "notes": null
+          }
+        ],
+        "routes": []
+      }
+    }
+  ]
+}

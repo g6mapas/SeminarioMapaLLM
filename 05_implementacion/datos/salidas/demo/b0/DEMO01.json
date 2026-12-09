@@ -1,0 +1,112 @@
+{
+  "schema_version": "0.2",
+  "doc_id": "DEMO01",
+  "source": {
+    "text_id": "demo_mapa_tomas",
+    "title": "El mapa de Tomás",
+    "author": "Seminario Mapa LLM",
+    "year": 2026,
+    "language": "es",
+    "genre": "fictional",
+    "reference_frame": "mixed",
+    "spatial_mode": "geographic",
+    "license": "CC BY 4.0",
+    "url": null
+  },
+  "status": "ok",
+  "entities": [
+    {
+      "id": "ent_001",
+      "spans": [
+        {
+          "start": 28,
+          "end": 37,
+          "kind": "direct",
+          "text": "un pueblo"
+        }
+      ],
+      "head": "pueblo",
+      "surface_forms": [
+        "un pueblo"
+      ],
+      "type": "GPE",
+      "subtype": null,
+      "place_class": "unknown",
+      "mention_type": "literal",
+      "named": false,
+      "geometry_type": "point",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.6,
+      "notes": null
+    },
+    {
+      "id": "ent_002",
+      "spans": [
+        {
+          "start": 59,
+          "end": 68,
+          "kind": "direct",
+          "text": "río Claro"
+        }
+      ],
+      "head": "río",
+      "surface_forms": [
+        "río Claro"
+      ],
+      "type": "LOCATION",
+      "subtype": null,
+      "place_class": "unknown",
+      "mention_type": "literal",
+      "named": true,
+      "geometry_type": "line",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.6,
+      "notes": null
+    }
+  ],
+  "relations": [
+    {
+      "id": "rel_001",
+      "source": "ent_001",
+      "target": "ent_002",
+      "predicate": "north_of",
+      "category": "direction",
+      "value": null,
+      "unit": null,
+      "distance_type": null,
+      "frame": "absolute",
+      "polarity": "positive",
+      "modality": "asserted",
+      "explicit": true,
+      "evidence": [
+        {
+          "start": 46,
+          "end": 59,
+          "text": "al norte del "
+        }
+      ],
+      "confidence": 0.55,
+      "notes": null
+    }
+  ],
+  "routes": [],
+  "events": [],
+  "uncertainty": {
+    "level": "unknown",
+    "sources": [],
+    "notes": null
+  },
+  "metadata": {
+    "annotator": "b0_reglas",
+    "extractor": "b0_reglas",
+    "model": null,
+    "timestamp": "2026-11-18T00:34:18Z",
+    "iteration": 0,
+    "warnings": [],
+    "history_ref": null
+  }
+}

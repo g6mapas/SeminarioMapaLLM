@@ -1,0 +1,88 @@
+{
+  "schema_version": "0.2",
+  "doc_id": "P05",
+  "source": {
+    "text_id": "wiki_geografia_chile",
+    "title": "Geografía de Chile",
+    "author": "Wikipedia en español",
+    "year": null,
+    "language": "es",
+    "genre": "geographic",
+    "reference_frame": "absolute",
+    "spatial_mode": "geographic",
+    "license": "CC BY-SA 4.0",
+    "url": "https://es.wikipedia.org/wiki/Geograf%C3%ADa_de_Chile"
+  },
+  "status": "ok",
+  "entities": [
+    {
+      "id": "ent_001",
+      "spans": [
+        {
+          "start": 6,
+          "end": 31,
+          "kind": "direct",
+          "text": "la cordillera de la Costa"
+        }
+      ],
+      "head": "cordillera de la Costa",
+      "surface_forms": [
+        "la cordillera de la Costa"
+      ],
+      "type": "LANDMARK",
+      "subtype": null,
+      "place_class": "real",
+      "mention_type": "literal",
+      "named": true,
+      "geometry_type": "line",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.8,
+      "notes": null
+    },
+    {
+      "id": "ent_002",
+      "spans": [
+        {
+          "start": 34,
+          "end": 45,
+          "kind": "direct",
+          "text": "el Pacífico"
+        }
+      ],
+      "head": "Pacífico",
+      "surface_forms": [
+        "el Pacífico"
+      ],
+      "type": "LOCATION",
+      "subtype": null,
+      "place_class": "real",
+      "mention_type": "literal",
+      "named": true,
+      "geometry_type": "polygon",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.8,
+      "notes": null
+    }
+  ],
+  "relations": [],
+  "routes": [],
+  "events": [],
+  "uncertainty": {
+    "level": "unknown",
+    "sources": [],
+    "notes": null
+  },
+  "metadata": {
+    "annotator": "b0_reglas",
+    "extractor": "b0_reglas",
+    "model": null,
+    "timestamp": "2026-12-09T23:36:22Z",
+    "iteration": 0,
+    "warnings": [],
+    "history_ref": null
+  }
+}

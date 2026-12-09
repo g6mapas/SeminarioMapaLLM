@@ -1,0 +1,62 @@
+{
+  "schema_version": "0.2",
+  "doc_id": "DEMO02",
+  "source": {
+    "text_id": "demo_mapa_tomas",
+    "title": "El mapa de Tomás",
+    "author": "Seminario Mapa LLM",
+    "year": 2026,
+    "language": "es",
+    "genre": "fictional",
+    "reference_frame": "mixed",
+    "spatial_mode": "geographic",
+    "license": "CC BY 4.0",
+    "url": null
+  },
+  "status": "ok",
+  "entities": [
+    {
+      "id": "ent_001",
+      "spans": [
+        {
+          "start": 11,
+          "end": 19,
+          "kind": "direct",
+          "text": "la villa"
+        }
+      ],
+      "head": "villa",
+      "surface_forms": [
+        "la villa"
+      ],
+      "type": "GPE",
+      "subtype": null,
+      "place_class": "unknown",
+      "mention_type": "literal",
+      "named": false,
+      "geometry_type": "point",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.6,
+      "notes": null
+    }
+  ],
+  "relations": [],
+  "routes": [],
+  "events": [],
+  "uncertainty": {
+    "level": "unknown",
+    "sources": [],
+    "notes": null
+  },
+  "metadata": {
+    "annotator": "b0_reglas",
+    "extractor": "b0_reglas",
+    "model": null,
+    "timestamp": "2026-11-18T00:34:18Z",
+    "iteration": 0,
+    "warnings": [],
+    "history_ref": null
+  }
+}

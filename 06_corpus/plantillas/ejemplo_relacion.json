@@ -1,0 +1,109 @@
+{
+  "schema_version": "0.2",
+  "doc_id": "ejemplo_relacion",
+  "source": {
+    "text_id": "ejemplo_relacion",
+    "title": "Ejemplo de relación espacial",
+    "author": null,
+    "year": null,
+    "language": "es",
+    "genre": "fictional",
+    "reference_frame": "absolute",
+    "spatial_mode": "geographic",
+    "license": "CC BY 4.0",
+    "url": null
+  },
+  "status": "ok",
+  "entities": [
+    {
+      "id": "ent_001",
+      "spans": [
+        {
+          "start": 0,
+          "end": 11,
+          "kind": "direct",
+          "text": "El castillo"
+        }
+      ],
+      "head": "castillo",
+      "surface_forms": ["castillo"],
+      "type": "FACILITY",
+      "subtype": null,
+      "place_class": "unknown",
+      "mention_type": "literal",
+      "named": false,
+      "geometry_type": "point",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.9,
+      "notes": "Sin indicios textuales de ficción; se usa unknown y no fictional."
+    },
+    {
+      "id": "ent_002",
+      "spans": [
+        {
+          "start": 32,
+          "end": 35,
+          "kind": "direct",
+          "text": "río"
+        }
+      ],
+      "head": "río",
+      "surface_forms": ["río"],
+      "type": "LOCATION",
+      "subtype": null,
+      "place_class": "unknown",
+      "mention_type": "literal",
+      "named": false,
+      "geometry_type": "line",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.9,
+      "notes": null
+    }
+  ],
+  "relations": [
+    {
+      "id": "rel_001",
+      "source": "ent_001",
+      "target": "ent_002",
+      "predicate": "north_of",
+      "category": "direction",
+      "value": null,
+      "unit": null,
+      "distance_type": null,
+      "frame": "absolute",
+      "polarity": "positive",
+      "modality": "asserted",
+      "explicit": true,
+      "evidence": [
+        {
+          "start": 19,
+          "end": 35,
+          "kind": "direct",
+          "text": "al norte del río"
+        }
+      ],
+      "confidence": 0.95,
+      "notes": "Expresión original: «al norte del»."
+    }
+  ],
+  "routes": [],
+  "events": [],
+  "uncertainty": {
+    "level": "low",
+    "sources": [],
+    "notes": null
+  },
+  "metadata": {
+    "annotator": "referencia",
+    "extractor": null,
+    "model": null,
+    "timestamp": "2026-01-01T00:00:00Z",
+    "iteration": 0,
+    "warnings": [],
+    "history_ref": null
+  }
+}

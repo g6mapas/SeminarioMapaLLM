@@ -1,0 +1,39 @@
+Texto ficticio escrito para el proyecto SeminarioMapaLLM.
+Licencia: CC BY 4.0. Autor: Proyecto SeminarioMapaLLM (2026).
+No reproduce obras protegidas; se usa para el estrato S3 (ficción y mundo inventado).
+
+=== Pasaje 1: el primer faro ===
+
+La ruta de los Tres Faros comenzaba en el puerto de Arenas Grises, en el extremo norte de la costa. El primer faro se alzaba sobre un acantilado de arenisca, a una legua del muelle y frente a la boca de la bahía. Desde el faro se veía hacia el sur una sucesión de calas y promontorios que se perdían en la bruma. El camino de tierra salía del faro por el lado occidental, bordeaba el acantilado y descendía hasta una playa de guijarros.
+
+En la playa había una casa de pescadores con el tejado de pizarra y un embarcadero de madera que entraba en el agua hasta la altura de un hombre. Detrás de la casa, una senda subía por una ladera cubierta de retama y se unía al camino principal en lo alto del promontorio. Los carreteros preferían la senda alta, porque la playa desaparecía con la marea y el paso quedaba cortado durante horas.
+
+=== Pasaje 2: la cala del Hierro ===
+
+A dos jornadas del primer faro, la costa se hundía en una cala profunda llamada la cala del Hierro. El camino rodeaba la cala por el interior, subiendo hasta un collado desde el cual se dominaban ambas orillas. En el fondo de la cala había un embarcadero en ruinas y los restos de un almacén construido con bloques de mineral oscuro. Frente a la entrada de la cala sobresalía una roca con forma de yunque, que los marineros usaban como referencia para evitar los bajos.
+
+Al este de la cala del Hierro el terreno se volvía llano y pantanoso, y el camino se convertía en una calzada de troncos tendidos sobre el barro. La calzada avanzaba en línea recta durante media legua y luego giraba hacia el sur, siguiendo el borde de un cañaveral. En el centro del cañaveral había una isla de tierra firme con un solo árbol, visible desde lejos por encima de las cañas. Los viajeros que perdían la calzada debían orientarse por aquel árbol y volver al camino antes del anochecer.
+
+=== Pasaje 3: el segundo faro ===
+
+El segundo faro se encontraba en el cabo de la Sirena, donde la costa giraba bruscamente hacia el este. Era una torre cuadrada de piedra caliza, más baja que el primer faro y pintada de blanco hasta la mitad. A su alrededor se agrupaban cinco casas y una capilla sin campanario, todas ellas protegidas por un muro de piedra seca. El muro se abría en dos portones, uno frente al mar y otro frente al camino, y entre ambos corría un sendero de conchas trituradas.
+
+Desde el cabo de la Sirena hasta el tercer faro había tres jornadas de camino, o cinco si el viajero se detenía en las aldeas del interior. La ruta costera pasaba por dos ensenadas pequeñas y un bosque de alcornoques que llegaba hasta la orilla. En la primera ensenada había una fuente de agua dulce, y en la segunda, un refugio de piedra construido por los pastores. El bosque de alcornoques terminaba en un estuario poco profundo que había que cruzar por un vado de arena.
+
+=== Pasaje 4: el tercer faro ===
+
+El tercer faro marcaba el final de la ruta, en una punta de roca negra que entraba en el mar como un dedo extendido. La torre era cilíndrica y estaba rodeada de escollos por tres de sus lados, de modo que solo se podía llegar por el sur. El camino terminaba en una explanada de tierra batida, frente a la puerta del faro, y desde allí bajaba una escalera tallada en la roca hasta el nivel del agua. En la base del acantilado se abría una cueva que los pescadores usaban para guardar las barcas durante el invierno.
+
+Al sur del tercer faro la costa se prolongaba en una playa larga y desierta que cerraba la ruta por completo. Nadie vivía en aquella playa, y el camino se borraba entre las dunas a menos de una legua del faro. Los guardianes de la ruta encendían una hoguera en la explanada cada vez que llegaba un viajero, para avisar a las barcas de que el paso estaba abierto. Cuando la hoguera no se veía desde el mar, las barcas fondeaban en la cala del Hierro y esperaban el amanecer.
+
+=== Pasaje 5: el regreso por el interior ===
+
+El regreso desde el tercer faro se hacía por el interior, siguiendo un camino de herradura que unía las tres torres sin pasar por la costa. El camino salía de la explanada hacia el norte, subía por un valle estrecho y luego se dividía en dos ramales. El ramal occidental llevaba al cabo de la Sirena en dos jornadas, y el oriental, a la cala del Hierro en tres. Los dos ramales se reunían en un puente de piedra sobre el río Salado, a medio camino entre el segundo y el primer faro.
+
+El río Salado nacía en las colinas del interior y corría hacia el oeste hasta desembocar en el mar, entre el primer faro y la playa de guijarros. Sus aguas eran salobres y no servían para beber, pero marcaban el límite entre los pastos del norte y los campos del sur. En la orilla norte del río se alzaba una venta con un corral y un pozo, y en la orilla sur solo quedaban los cimientos de un molino. Desde el puente se veían las tres torres de la ruta alineadas a lo largo de la costa, cada una a una distancia distinta y todas ellas frente al mar.
+
+=== Pasaje 6: la senda de los pastores ===
+
+La senda de los pastores unía la venta del río Salado con las colinas del interior, siguiendo un camino de tierra que subía en pendiente suave. La senda salía de la venta por el norte, cruzaba un arroyo por un vado de piedras y luego bordeaba un campo de centeno. A media legua del vado se encontraba un refugio de piedra, construido contra una roca y orientado hacia el sur. Desde el refugio se dominaba el valle del Salado y se veía el segundo faro como un punto blanco en la costa.
+
+Al este del refugio, la senda se dividía en dos y se perdía entre las colinas. El ramal alto llevaba a un pastizal de montaña, a dos jornadas de distancia, y el ramal bajo descendía hasta el bosque de alcornoques. Los pastores recorrían el ramal alto en primavera y volvían por el bajo en otoño, cuando las primeras lluvias llenaban los abrevaderos. En el cruce de los dos ramales había un mojón de piedra que marcaba el límite entre los pastos comunales y las tierras del faro.

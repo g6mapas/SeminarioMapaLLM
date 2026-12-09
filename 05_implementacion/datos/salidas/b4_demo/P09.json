@@ -1,0 +1,88 @@
+{
+  "schema_version": "0.2",
+  "doc_id": "P09",
+  "source": {
+    "text_id": "wiki_camino_santiago",
+    "title": "Camino de Santiago",
+    "author": "Wikipedia en español",
+    "year": null,
+    "language": "es",
+    "genre": "geographic",
+    "reference_frame": "absolute",
+    "spatial_mode": "geographic",
+    "license": "CC BY-SA 4.0",
+    "url": "https://es.wikipedia.org/wiki/Camino_de_Santiago"
+  },
+  "status": "ok",
+  "entities": [
+    {
+      "id": "ent_001",
+      "spans": [
+        {
+          "start": 52,
+          "end": 60,
+          "kind": "direct",
+          "text": "un cruce"
+        }
+      ],
+      "head": "cruce",
+      "surface_forms": [
+        "un cruce"
+      ],
+      "type": "LOCATION",
+      "subtype": null,
+      "place_class": "unknown",
+      "mention_type": "literal",
+      "named": false,
+      "geometry_type": "point",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.6,
+      "notes": null
+    },
+    {
+      "id": "ent_002",
+      "spans": [
+        {
+          "start": 162,
+          "end": 193,
+          "kind": "direct",
+          "text": "el puerto de Flavium Brigantium"
+        }
+      ],
+      "head": "puerto",
+      "surface_forms": [
+        "el puerto de Flavium Brigantium"
+      ],
+      "type": "FACILITY",
+      "subtype": null,
+      "place_class": "unknown",
+      "mention_type": "literal",
+      "named": true,
+      "geometry_type": "point",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.6,
+      "notes": null
+    }
+  ],
+  "relations": [],
+  "routes": [],
+  "events": [],
+  "uncertainty": {
+    "level": "unknown",
+    "sources": [],
+    "notes": null
+  },
+  "metadata": {
+    "annotator": "b4_lineal_zero_shot",
+    "extractor": "b4_lineal_zero_shot",
+    "model": "modelo-demo",
+    "timestamp": "2026-11-17T18:13:07Z",
+    "iteration": 0,
+    "warnings": [],
+    "history_ref": null
+  }
+}

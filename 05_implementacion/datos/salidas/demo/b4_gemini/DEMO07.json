@@ -1,0 +1,66 @@
+{
+  "schema_version": "0.2",
+  "doc_id": "DEMO07",
+  "source": {
+    "text_id": "demo_mapa_tomas",
+    "title": "El mapa de Tomás",
+    "author": "Seminario Mapa LLM",
+    "year": 2026,
+    "language": "es",
+    "genre": "fictional",
+    "reference_frame": "mixed",
+    "spatial_mode": "geographic",
+    "license": "CC BY 4.0",
+    "url": null
+  },
+  "status": "ok",
+  "entities": [
+    {
+      "id": "ent_001",
+      "spans": [
+        {
+          "start": 20,
+          "end": 25,
+          "kind": "direct",
+          "text": "roble"
+        }
+      ],
+      "head": "roble",
+      "surface_forms": [
+        "roble"
+      ],
+      "type": "LANDMARK",
+      "subtype": "tree",
+      "place_class": "unknown",
+      "mention_type": "literal",
+      "named": false,
+      "geometry_type": "point",
+      "referent": "roble",
+      "position": null,
+      "attributes": {},
+      "confidence": 1.0,
+      "notes": "Referencia al roble mencionado en el contexto anterior."
+    }
+  ],
+  "relations": [],
+  "routes": [],
+  "events": [],
+  "uncertainty": {
+    "level": "unknown",
+    "sources": [],
+    "notes": null
+  },
+  "metadata": {
+    "annotator": "b4_lineal_zero_shot",
+    "extractor": "b4_lineal_zero_shot",
+    "model": "gemini-3.1-flash-lite",
+    "timestamp": "2026-11-18T00:46:32Z",
+    "iteration": 0,
+    "warnings": [
+      "span realineado de (15, 20) a (20, 25)",
+      "span realineado de (0, 4) a (0, 25)",
+      "R002: relación rel_001 reflexiva eliminada"
+    ],
+    "history_ref": null
+  }
+}

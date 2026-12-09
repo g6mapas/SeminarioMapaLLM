@@ -1,0 +1,25 @@
+{
+  "sistema": "b4_lineal_zero_shot",
+  "modo": "zero-shot",
+  "proveedor": "gemini",
+  "modelo": "gemini-3.1-flash-lite",
+  "candidatos_gazetteer": true,
+  "reparaciones_activas": true,
+  "oraciones": 24,
+  "totales": {
+    "oraciones": 24,
+    "procesadas": 24,
+    "omitidas": 0,
+    "invalidas": 0,
+    "errores": 0,
+    "entidades": 33,
+    "relaciones": 8,
+    "rutas": 8,
+    "reparaciones": 7,
+    "con_advertencias": 0,
+    "inconsistentes": 0
+  },
+  "errores": [],
+  "duracion_s": 160.45,
+  "timestamp": "2026-11-18T00:48:07.695718+00:00"
+}

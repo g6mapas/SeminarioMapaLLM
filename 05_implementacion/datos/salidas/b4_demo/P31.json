@@ -1,0 +1,136 @@
+{
+  "schema_version": "0.2",
+  "doc_id": "P31",
+  "source": {
+    "text_id": "sintetico_ficcion",
+    "title": "Pasajes de Vardhal, Alderán y Elyria",
+    "author": "Proyecto SeminarioMapaLLM",
+    "year": 2026,
+    "language": "es",
+    "genre": "fictional",
+    "reference_frame": "mixed",
+    "spatial_mode": "mixed",
+    "license": "CC BY 4.0",
+    "url": null
+  },
+  "status": "ok",
+  "entities": [
+    {
+      "id": "ent_001",
+      "spans": [
+        {
+          "start": 0,
+          "end": 20,
+          "kind": "direct",
+          "text": "El camino de Vardhal"
+        }
+      ],
+      "head": "camino",
+      "surface_forms": [
+        "El camino de Vardhal"
+      ],
+      "type": "ROUTE",
+      "subtype": null,
+      "place_class": "unknown",
+      "mention_type": "literal",
+      "named": true,
+      "geometry_type": "line",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.6,
+      "notes": null
+    },
+    {
+      "id": "ent_002",
+      "spans": [
+        {
+          "start": 30,
+          "end": 47,
+          "kind": "direct",
+          "text": "la aldea de Bruma"
+        }
+      ],
+      "head": "aldea",
+      "surface_forms": [
+        "la aldea de Bruma"
+      ],
+      "type": "GPE",
+      "subtype": null,
+      "place_class": "unknown",
+      "mention_type": "literal",
+      "named": true,
+      "geometry_type": "point",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.6,
+      "notes": null
+    }
+  ],
+  "relations": [],
+  "routes": [
+    {
+      "id": "route_001",
+      "actor": "protagonista",
+      "actor_entity": null,
+      "steps": [
+        {
+          "order": 1,
+          "action": "depart",
+          "landmark": "ent_002",
+          "path": null,
+          "explicit": true,
+          "evidence": [
+            {
+              "start": 21,
+              "end": 26,
+              "kind": "direct",
+              "text": "salía"
+            }
+          ],
+          "notes": null
+        },
+        {
+          "order": 2,
+          "action": "move_towards",
+          "landmark": "ent_002",
+          "path": null,
+          "explicit": true,
+          "evidence": [
+            {
+              "start": 50,
+              "end": 58,
+              "kind": "direct",
+              "text": "ascendía"
+            }
+          ],
+          "notes": null
+        }
+      ],
+      "origin": "ent_002",
+      "destination": null,
+      "direction": "north",
+      "distance_total": null,
+      "distance_unit": null,
+      "means": "unknown",
+      "confidence": 0.5,
+      "notes": null
+    }
+  ],
+  "events": [],
+  "uncertainty": {
+    "level": "unknown",
+    "sources": [],
+    "notes": null
+  },
+  "metadata": {
+    "annotator": "b4_lineal_zero_shot",
+    "extractor": "b4_lineal_zero_shot",
+    "model": "modelo-demo",
+    "timestamp": "2026-11-17T18:13:07Z",
+    "iteration": 0,
+    "warnings": [],
+    "history_ref": null
+  }
+}

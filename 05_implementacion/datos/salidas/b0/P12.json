@@ -1,0 +1,88 @@
+{
+  "schema_version": "0.2",
+  "doc_id": "P12",
+  "source": {
+    "text_id": "wiki_atacama",
+    "title": "Desierto de Atacama",
+    "author": "Wikipedia en español",
+    "year": null,
+    "language": "es",
+    "genre": "geographic",
+    "reference_frame": "absolute",
+    "spatial_mode": "geographic",
+    "license": "CC BY-SA 4.0",
+    "url": "https://es.wikipedia.org/wiki/Desierto_de_Atacama"
+  },
+  "status": "ok",
+  "entities": [
+    {
+      "id": "ent_001",
+      "spans": [
+        {
+          "start": 20,
+          "end": 38,
+          "kind": "direct",
+          "text": "el océano Pacífico"
+        }
+      ],
+      "head": "océano Pacífico",
+      "surface_forms": [
+        "el océano Pacífico"
+      ],
+      "type": "LOCATION",
+      "subtype": null,
+      "place_class": "real",
+      "mention_type": "literal",
+      "named": true,
+      "geometry_type": "polygon",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.8,
+      "notes": null
+    },
+    {
+      "id": "ent_002",
+      "spans": [
+        {
+          "start": 54,
+          "end": 80,
+          "kind": "direct",
+          "text": "la cordillera de los Andes"
+        }
+      ],
+      "head": "cordillera de los Andes",
+      "surface_forms": [
+        "la cordillera de los Andes"
+      ],
+      "type": "LANDMARK",
+      "subtype": null,
+      "place_class": "real",
+      "mention_type": "literal",
+      "named": true,
+      "geometry_type": "line",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.8,
+      "notes": null
+    }
+  ],
+  "relations": [],
+  "routes": [],
+  "events": [],
+  "uncertainty": {
+    "level": "unknown",
+    "sources": [],
+    "notes": null
+  },
+  "metadata": {
+    "annotator": "b0_reglas",
+    "extractor": "b0_reglas",
+    "model": null,
+    "timestamp": "2026-12-09T23:36:22Z",
+    "iteration": 0,
+    "warnings": [],
+    "history_ref": null
+  }
+}

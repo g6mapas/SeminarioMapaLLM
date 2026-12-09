@@ -1,0 +1,69 @@
+# ============================================================
+# SeminarioMapaLLM — archivos que NO deben versionarse
+# ============================================================
+
+# --- Entornos virtuales y cachés de Python ---
+.venv/
+venv/
+env/
+ENV/
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# --- Secretos y configuración local ---
+# Nunca subas claves reales. Usa variables de entorno o un archivo
+# fuera del repositorio (por ejemplo %USERPROFILE%\.config\...).
+.env
+.env.*
+!.env.example
+*.env
+*.key
+*.pem
+*.p12
+*.pfx
+gemini_api_key.txt
+*api*key*.txt
+*secret*.txt
+id_rsa*
+id_ed25519*
+*.kdbx
+credentials.json
+service-account*.json
+
+# --- Herramientas locales ---
+.inception/
+inception-app-webapp-*.jar
+*.jar
+.vscode/
+.idea/
+*.code-workspace
+
+# --- Sistema operativo y editores ---
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store
+._*
+*.swp
+*~
+~$*
+
+# --- Resultados transitorios ---
+# La caché de LLM se regenera; no es necesaria para reproducir.
+05_implementacion/datos/cache/
+05_implementacion/datos/salidas/**/crudas/
+05_implementacion/datos/**/*.log
+*.tmp
+*.temp
+
+# --- Empaquetado ---
+*.zip
+*.7z
+*.rar

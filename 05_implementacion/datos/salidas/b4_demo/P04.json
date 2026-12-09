@@ -1,0 +1,198 @@
+{
+  "schema_version": "0.2",
+  "doc_id": "P04",
+  "source": {
+    "text_id": "wiki_geografia_chile",
+    "title": "Geografía de Chile",
+    "author": "Wikipedia en español",
+    "year": null,
+    "language": "es",
+    "genre": "geographic",
+    "reference_frame": "absolute",
+    "spatial_mode": "geographic",
+    "license": "CC BY-SA 4.0",
+    "url": "https://es.wikipedia.org/wiki/Geograf%C3%ADa_de_Chile"
+  },
+  "status": "ok",
+  "entities": [
+    {
+      "id": "ent_001",
+      "spans": [
+        {
+          "start": 26,
+          "end": 30,
+          "kind": "direct",
+          "text": "país"
+        }
+      ],
+      "head": "país",
+      "surface_forms": [
+        "país"
+      ],
+      "type": "GPE",
+      "subtype": null,
+      "place_class": "unknown",
+      "mention_type": "literal",
+      "named": false,
+      "geometry_type": "polygon",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.6,
+      "notes": null
+    },
+    {
+      "id": "ent_002",
+      "spans": [
+        {
+          "start": 82,
+          "end": 90,
+          "kind": "direct",
+          "text": "la costa"
+        }
+      ],
+      "head": "costa",
+      "surface_forms": [
+        "la costa"
+      ],
+      "type": "BOUNDARY",
+      "subtype": null,
+      "place_class": "unknown",
+      "mention_type": "literal",
+      "named": false,
+      "geometry_type": "line",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.6,
+      "notes": null
+    },
+    {
+      "id": "ent_003",
+      "spans": [
+        {
+          "start": 148,
+          "end": 157,
+          "kind": "direct",
+          "text": "la ribera"
+        }
+      ],
+      "head": "ribera",
+      "surface_forms": [
+        "la ribera"
+      ],
+      "type": "BOUNDARY",
+      "subtype": null,
+      "place_class": "unknown",
+      "mention_type": "literal",
+      "named": false,
+      "geometry_type": "point",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.6,
+      "notes": null
+    },
+    {
+      "id": "ent_004",
+      "spans": [
+        {
+          "start": 174,
+          "end": 189,
+          "kind": "direct",
+          "text": "océano Pacífico"
+        }
+      ],
+      "head": "océano Pacífico",
+      "surface_forms": [
+        "océano Pacífico"
+      ],
+      "type": "LOCATION",
+      "subtype": null,
+      "place_class": "real",
+      "mention_type": "literal",
+      "named": true,
+      "geometry_type": "polygon",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.8,
+      "notes": null
+    },
+    {
+      "id": "ent_005",
+      "spans": [
+        {
+          "start": 196,
+          "end": 222,
+          "kind": "direct",
+          "text": "la cordillera de los Andes"
+        }
+      ],
+      "head": "cordillera de los Andes",
+      "surface_forms": [
+        "la cordillera de los Andes"
+      ],
+      "type": "LANDMARK",
+      "subtype": null,
+      "place_class": "real",
+      "mention_type": "literal",
+      "named": true,
+      "geometry_type": "line",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.8,
+      "notes": null
+    }
+  ],
+  "relations": [],
+  "routes": [
+    {
+      "id": "route_001",
+      "actor": "protagonista",
+      "actor_entity": null,
+      "steps": [
+        {
+          "order": 1,
+          "action": "depart",
+          "landmark": "ent_001",
+          "path": null,
+          "explicit": true,
+          "evidence": [
+            {
+              "start": 3,
+              "end": 8,
+              "kind": "direct",
+              "text": "parte"
+            }
+          ],
+          "notes": null
+        }
+      ],
+      "origin": "ent_001",
+      "destination": null,
+      "direction": "south",
+      "distance_total": null,
+      "distance_unit": null,
+      "means": "unknown",
+      "confidence": 0.5,
+      "notes": null
+    }
+  ],
+  "events": [],
+  "uncertainty": {
+    "level": "unknown",
+    "sources": [],
+    "notes": null
+  },
+  "metadata": {
+    "annotator": "b4_lineal_zero_shot",
+    "extractor": "b4_lineal_zero_shot",
+    "model": "modelo-demo",
+    "timestamp": "2026-11-17T18:13:07Z",
+    "iteration": 0,
+    "warnings": [],
+    "history_ref": null
+  }
+}

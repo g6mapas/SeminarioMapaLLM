@@ -1,0 +1,198 @@
+{
+  "schema_version": "0.3",
+  "doc_id": "EJEMPLO-V03-001",
+  "source": {
+    "text_id": "ejemplo_v0_3",
+    "title": "Ejemplo de alcance geográfico",
+    "author": "Proyecto Seminario Mapa LLM",
+    "year": 2026,
+    "language": "es",
+    "genre": "mixed",
+    "reference_frame": "absolute",
+    "spatial_mode": "geographic",
+    "license": "CC BY 4.0",
+    "url": null
+  },
+  "status": "ok",
+  "entities": [
+    {
+      "id": "ent_001",
+      "spans": [
+        {
+          "start": 24,
+          "end": 31,
+          "kind": "direct",
+          "text": "Francia"
+        }
+      ],
+      "head": "Francia",
+      "type": "GPE",
+      "place_class": "real",
+      "mention_type": "literal",
+      "named": true,
+      "geometry_type": "polygon",
+      "geographic_scope": "national",
+      "map_role": "area",
+      "mappable": true,
+      "confidence": 0.95
+    },
+    {
+      "id": "ent_002",
+      "spans": [
+        {
+          "start": 38,
+          "end": 47,
+          "kind": "direct",
+          "text": "el Sahara"
+        }
+      ],
+      "head": "Sahara",
+      "type": "LOCATION",
+      "place_class": "real",
+      "mention_type": "literal",
+      "named": true,
+      "geometry_type": "polygon",
+      "geographic_scope": "regional",
+      "map_role": "area",
+      "mappable": true,
+      "confidence": 0.93
+    },
+    {
+      "id": "ent_003",
+      "spans": [
+        {
+          "start": 61,
+          "end": 76,
+          "kind": "direct",
+          "text": "Villa Esperanza"
+        }
+      ],
+      "head": "Villa Esperanza",
+      "type": "GPE",
+      "place_class": "fictional",
+      "mention_type": "literal",
+      "named": true,
+      "geometry_type": "point",
+      "geographic_scope": "local",
+      "map_role": "marker",
+      "mappable": false,
+      "confidence": 0.9
+    },
+    {
+      "id": "ent_004",
+      "spans": [
+        {
+          "start": 89,
+          "end": 100,
+          "kind": "direct",
+          "text": "el desierto"
+        }
+      ],
+      "head": "desierto",
+      "type": "LOCATION",
+      "place_class": "unknown",
+      "mention_type": "literal",
+      "named": false,
+      "geometry_type": "polygon",
+      "geographic_scope": "regional",
+      "map_role": "area",
+      "mappable": true,
+      "confidence": 0.88
+    },
+    {
+      "id": "ent_005",
+      "spans": [
+        {
+          "start": 105,
+          "end": 114,
+          "kind": "direct",
+          "text": "la Tierra"
+        }
+      ],
+      "head": "Tierra",
+      "type": "REGION",
+      "place_class": "real",
+      "mention_type": "literal",
+      "named": true,
+      "geometry_type": "polygon",
+      "geographic_scope": "global",
+      "map_role": "frame",
+      "mappable": false,
+      "confidence": 0.92,
+      "sense": "planet"
+    }
+  ],
+  "relations": [
+    {
+      "id": "rel_001",
+      "source": "ent_004",
+      "target": "ent_003",
+      "predicate": "north_of",
+      "category": "direction",
+      "frame": "absolute",
+      "polarity": "positive",
+      "modality": "asserted",
+      "explicit": true,
+      "evidence": [
+        {
+          "start": 49,
+          "end": 76,
+          "kind": "direct",
+          "text": "Al norte de Villa Esperanza"
+        }
+      ],
+      "confidence": 0.9,
+      "notes": "La evidencia incluye el argumento ancla, no solo el predicado."
+    }
+  ],
+  "routes": [
+    {
+      "id": "route_001",
+      "actor": "el narrador",
+      "origin": "ent_001",
+      "destination": "ent_002",
+      "direction": "unknown",
+      "means": "unknown",
+      "confidence": 0.85,
+      "steps": [
+        {
+          "order": 1,
+          "action": "depart",
+          "landmark": "ent_001",
+          "explicit": true,
+          "evidence": [
+            {
+              "start": 18,
+              "end": 31,
+              "kind": "direct",
+              "text": "desde Francia"
+            }
+          ]
+        },
+        {
+          "order": 2,
+          "action": "arrive",
+          "landmark": "ent_002",
+          "explicit": true,
+          "evidence": [
+            {
+              "start": 32,
+              "end": 47,
+              "kind": "direct",
+              "text": "hasta el Sahara"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "annotator": "equipo",
+    "extractor": "ejemplo_manual",
+    "model": null,
+    "timestamp": "2026-11-18T12:00:00Z",
+    "iteration": 0,
+    "map_frame": "world",
+    "warnings": []
+  }
+}

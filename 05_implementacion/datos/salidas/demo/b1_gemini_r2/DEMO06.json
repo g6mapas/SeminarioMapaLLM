@@ -1,0 +1,146 @@
+{
+  "schema_version": "0.2",
+  "doc_id": "DEMO06",
+  "source": {
+    "text_id": "demo_mapa_tomas",
+    "title": "El mapa de Tomás",
+    "author": "Seminario Mapa LLM",
+    "year": 2026,
+    "language": "es",
+    "genre": "fictional",
+    "reference_frame": "mixed",
+    "spatial_mode": "geographic",
+    "license": "CC BY 4.0",
+    "url": null
+  },
+  "status": "ok",
+  "entities": [
+    {
+      "id": "ent_001",
+      "spans": [
+        {
+          "start": 17,
+          "end": 23,
+          "kind": "direct",
+          "text": "bosque"
+        }
+      ],
+      "head": "bosque",
+      "surface_forms": [
+        "bosque"
+      ],
+      "type": "REGION",
+      "subtype": null,
+      "place_class": "fictional",
+      "mention_type": "literal",
+      "named": false,
+      "geometry_type": "polygon",
+      "referent": "bosque de los Susurros",
+      "position": null,
+      "attributes": {},
+      "confidence": 1.0,
+      "notes": null
+    },
+    {
+      "id": "ent_002",
+      "spans": [
+        {
+          "start": 31,
+          "end": 39,
+          "kind": "direct",
+          "text": "un roble"
+        }
+      ],
+      "head": "roble",
+      "surface_forms": [
+        "roble"
+      ],
+      "type": "LANDMARK",
+      "subtype": null,
+      "place_class": "fictional",
+      "mention_type": "literal",
+      "named": false,
+      "geometry_type": "point",
+      "referent": null,
+      "position": null,
+      "attributes": {
+        "size": "enorme"
+      },
+      "confidence": 1.0,
+      "notes": null
+    },
+    {
+      "id": "ent_003",
+      "spans": [
+        {
+          "start": 71,
+          "end": 78,
+          "kind": "direct",
+          "text": "árboles"
+        }
+      ],
+      "head": "árboles",
+      "surface_forms": [
+        "árboles"
+      ],
+      "type": "LANDMARK",
+      "subtype": null,
+      "place_class": "fictional",
+      "mention_type": "generic",
+      "named": false,
+      "geometry_type": "point",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.9,
+      "notes": null
+    }
+  ],
+  "relations": [
+    {
+      "id": "rel_001",
+      "source": "ent_002",
+      "target": "ent_001",
+      "predicate": "contains",
+      "category": "topology",
+      "value": null,
+      "unit": null,
+      "distance_type": null,
+      "frame": "absolute",
+      "polarity": "positive",
+      "modality": "asserted",
+      "explicit": true,
+      "evidence": [
+        {
+          "start": 3,
+          "end": 23,
+          "kind": "direct",
+          "text": "el centro del bosque"
+        }
+      ],
+      "confidence": 1.0,
+      "notes": "El roble está en el centro del bosque"
+    }
+  ],
+  "routes": [],
+  "events": [],
+  "uncertainty": {
+    "level": "unknown",
+    "sources": [],
+    "notes": null
+  },
+  "metadata": {
+    "annotator": "b1_zero_shot",
+    "extractor": "b1_zero_shot",
+    "model": "gemini-3.1-flash-lite",
+    "timestamp": "2026-11-18T00:38:07Z",
+    "iteration": 0,
+    "warnings": [
+      "span realineado de (11, 16) a (17, 23)",
+      "span realineado de (26, 36) a (34, 39)",
+      "span realineado de (55, 61) a (71, 78)",
+      "span realineado de (3, 11) a (3, 23)"
+    ],
+    "history_ref": null
+  }
+}

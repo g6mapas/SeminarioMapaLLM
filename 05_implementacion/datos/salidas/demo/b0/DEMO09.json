@@ -1,0 +1,93 @@
+{
+  "schema_version": "0.2",
+  "doc_id": "DEMO09",
+  "source": {
+    "text_id": "demo_mapa_tomas",
+    "title": "El mapa de Tomás",
+    "author": "Seminario Mapa LLM",
+    "year": 2026,
+    "language": "es",
+    "genre": "fictional",
+    "reference_frame": "mixed",
+    "spatial_mode": "geographic",
+    "license": "CC BY 4.0",
+    "url": null
+  },
+  "status": "ok",
+  "entities": [
+    {
+      "id": "ent_001",
+      "spans": [
+        {
+          "start": 7,
+          "end": 17,
+          "kind": "direct",
+          "text": "el sendero"
+        }
+      ],
+      "head": "sendero",
+      "surface_forms": [
+        "el sendero"
+      ],
+      "type": "ROUTE",
+      "subtype": null,
+      "place_class": "unknown",
+      "mention_type": "literal",
+      "named": false,
+      "geometry_type": "line",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.6,
+      "notes": null
+    }
+  ],
+  "relations": [],
+  "routes": [
+    {
+      "id": "route_001",
+      "actor": "protagonista",
+      "actor_entity": null,
+      "steps": [
+        {
+          "order": 1,
+          "action": "follow",
+          "landmark": "ent_001",
+          "path": "ent_001",
+          "explicit": true,
+          "evidence": [
+            {
+              "start": 0,
+              "end": 6,
+              "text": "Siguió"
+            }
+          ],
+          "notes": null
+        }
+      ],
+      "origin": null,
+      "destination": null,
+      "direction": "east",
+      "distance_total": null,
+      "distance_unit": null,
+      "means": "unknown",
+      "confidence": 0.5,
+      "notes": null
+    }
+  ],
+  "events": [],
+  "uncertainty": {
+    "level": "unknown",
+    "sources": [],
+    "notes": null
+  },
+  "metadata": {
+    "annotator": "b0_reglas",
+    "extractor": "b0_reglas",
+    "model": null,
+    "timestamp": "2026-11-18T00:34:18Z",
+    "iteration": 0,
+    "warnings": [],
+    "history_ref": null
+  }
+}

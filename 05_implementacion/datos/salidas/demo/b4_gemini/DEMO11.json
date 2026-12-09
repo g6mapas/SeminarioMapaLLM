@@ -1,0 +1,124 @@
+{
+  "schema_version": "0.2",
+  "doc_id": "DEMO11",
+  "source": {
+    "text_id": "demo_mapa_tomas",
+    "title": "El mapa de Tomás",
+    "author": "Seminario Mapa LLM",
+    "year": 2026,
+    "language": "es",
+    "genre": "fictional",
+    "reference_frame": "mixed",
+    "spatial_mode": "geographic",
+    "license": "CC BY 4.0",
+    "url": null
+  },
+  "status": "ok",
+  "entities": [
+    {
+      "id": "ent_001",
+      "spans": [
+        {
+          "start": 17,
+          "end": 27,
+          "kind": "direct",
+          "text": "madriguera"
+        }
+      ],
+      "head": "madriguera",
+      "surface_forms": [
+        "madriguera"
+      ],
+      "type": "FACILITY",
+      "subtype": null,
+      "place_class": "unknown",
+      "mention_type": "literal",
+      "named": false,
+      "geometry_type": "point",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.9,
+      "notes": "La madriguera es el lugar de origen del movimiento."
+    },
+    {
+      "id": "ent_002",
+      "spans": [
+        {
+          "start": 38,
+          "end": 48,
+          "kind": "direct",
+          "text": "la manzana"
+        }
+      ],
+      "head": "manzana",
+      "surface_forms": [
+        "manzana"
+      ],
+      "type": "LOCATION",
+      "subtype": null,
+      "place_class": "unknown",
+      "mention_type": "literal",
+      "named": false,
+      "geometry_type": "point",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.8,
+      "notes": "Mencionada en el contexto anterior como un lugar donde se dejó un objeto."
+    }
+  ],
+  "relations": [],
+  "routes": [
+    {
+      "id": "route_001",
+      "actor": "Luna",
+      "actor_entity": null,
+      "steps": [
+        {
+          "order": 1,
+          "action": "depart",
+          "landmark": "ent_001",
+          "path": null,
+          "explicit": true,
+          "evidence": [
+            {
+              "start": 5,
+              "end": 27,
+              "kind": "direct",
+              "text": "salió de su madriguera"
+            }
+          ],
+          "notes": null
+        }
+      ],
+      "origin": "ent_001",
+      "destination": null,
+      "direction": null,
+      "distance_total": null,
+      "distance_unit": null,
+      "means": "unknown",
+      "confidence": 0.9,
+      "notes": null
+    }
+  ],
+  "events": [],
+  "uncertainty": {
+    "level": "unknown",
+    "sources": [],
+    "notes": null
+  },
+  "metadata": {
+    "annotator": "b4_lineal_zero_shot",
+    "extractor": "b4_lineal_zero_shot",
+    "model": "gemini-3.1-flash-lite",
+    "timestamp": "2026-11-18T00:47:21Z",
+    "iteration": 0,
+    "warnings": [
+      "span realineado de (15, 25) a (17, 27)",
+      "span realineado de (37, 44) a (41, 48)",
+      "span realineado de (5, 11) a (5, 27)"
+    ],
+    "history_ref": null
+  }
+}

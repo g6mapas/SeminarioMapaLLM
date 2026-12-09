@@ -1,0 +1,21 @@
+{
+  "sistema": "b1_zero_shot",
+  "modo": "zero-shot",
+  "proveedor": "gemini",
+  "modelo": "gemini-3.1-flash-lite",
+  "oraciones_entrada": "D:\\Equipo\\Documents\\SeminarioMapaLLM\\06_corpus\\demo\\oraciones_demo.jsonl",
+  "fecha": "2026-11-18T00:42:38Z",
+  "duracion_segundos": 345.05,
+  "totales": {
+    "oraciones": 24,
+    "procesadas": 24,
+    "omitidas": 0,
+    "invalidas": 2,
+    "errores": 0,
+    "entidades": 33,
+    "relaciones": 10,
+    "rutas": 8
+  },
+  "errores": [],
+  "cache": null
+}

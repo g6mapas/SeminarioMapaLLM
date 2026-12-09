@@ -1,0 +1,135 @@
+{
+  "DEMO01": {
+    "estado": "valid",
+    "problemas": [],
+    "reparaciones": []
+  },
+  "DEMO02": {
+    "estado": "valid",
+    "problemas": [],
+    "reparaciones": []
+  },
+  "DEMO17": {
+    "estado": "valid",
+    "problemas": [],
+    "reparaciones": []
+  },
+  "DEMO03": {
+    "estado": "valid",
+    "problemas": [],
+    "reparaciones": []
+  },
+  "DEMO04": {
+    "estado": "valid",
+    "problemas": [],
+    "reparaciones": []
+  },
+  "DEMO18": {
+    "estado": "valid",
+    "problemas": [],
+    "reparaciones": []
+  },
+  "DEMO05": {
+    "estado": "valid",
+    "problemas": [],
+    "reparaciones": []
+  },
+  "DEMO06": {
+    "estado": "valid",
+    "problemas": [],
+    "reparaciones": []
+  },
+  "DEMO19": {
+    "estado": "valid",
+    "problemas": [],
+    "reparaciones": []
+  },
+  "DEMO07": {
+    "estado": "valid",
+    "problemas": [],
+    "reparaciones": [
+      "R002: relación rel_001 reflexiva eliminada"
+    ]
+  },
+  "DEMO08": {
+    "estado": "valid",
+    "problemas": [],
+    "reparaciones": []
+  },
+  "DEMO20": {
+    "estado": "valid",
+    "problemas": [],
+    "reparaciones": []
+  },
+  "DEMO09": {
+    "estado": "valid",
+    "problemas": [],
+    "reparaciones": []
+  },
+  "DEMO10": {
+    "estado": "valid",
+    "problemas": [],
+    "reparaciones": [
+      "R002: relación rel_001 reflexiva eliminada"
+    ]
+  },
+  "DEMO21": {
+    "estado": "valid",
+    "problemas": [],
+    "reparaciones": []
+  },
+  "DEMO11": {
+    "estado": "valid",
+    "problemas": [],
+    "reparaciones": []
+  },
+  "DEMO12": {
+    "estado": "valid",
+    "problemas": [],
+    "reparaciones": [
+      "P005: destino de route_001 ajustado a None"
+    ]
+  },
+  "DEMO22": {
+    "estado": "valid",
+    "problemas": [],
+    "reparaciones": []
+  },
+  "DEMO13": {
+    "estado": "valid",
+    "problemas": [],
+    "reparaciones": [
+      "P005: destino de route_001 ajustado a None"
+    ]
+  },
+  "DEMO14": {
+    "estado": "valid",
+    "problemas": [],
+    "reparaciones": []
+  },
+  "DEMO23": {
+    "estado": "valid",
+    "problemas": [],
+    "reparaciones": []
+  },
+  "DEMO15": {
+    "estado": "valid",
+    "problemas": [],
+    "reparaciones": [
+      "P004: origen de route_001 ajustado a None",
+      "P005: destino de route_001 ajustado a None"
+    ]
+  },
+  "DEMO16": {
+    "estado": "valid",
+    "problemas": [],
+    "reparaciones": [
+      "P005: destino de route_001 ajustado a None"
+    ]
+  },
+  "DEMO24": {
+    "estado": "valid",
+    "problemas": [],
+    "reparaciones": []
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "schema_version": "0.2",
+  "doc_id": "P40",
+  "source": {
+    "text_id": "sintetico_ficcion",
+    "title": "Pasajes de Vardhal, Alderán y Elyria",
+    "author": "Proyecto SeminarioMapaLLM",
+    "year": 2026,
+    "language": "es",
+    "genre": "fictional",
+    "reference_frame": "mixed",
+    "spatial_mode": "mixed",
+    "license": "CC BY 4.0",
+    "url": null
+  },
+  "status": "ok",
+  "entities": [
+    {
+      "id": "ent_001",
+      "spans": [
+        {
+          "start": 29,
+          "end": 35,
+          "kind": "direct",
+          "text": "el río"
+        }
+      ],
+      "head": "río",
+      "surface_forms": [
+        "el río"
+      ],
+      "type": "LOCATION",
+      "subtype": null,
+      "place_class": "unknown",
+      "mention_type": "literal",
+      "named": false,
+      "geometry_type": "line",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.6,
+      "notes": null
+    },
+    {
+      "id": "ent_002",
+      "spans": [
+        {
+          "start": 40,
+          "end": 56,
+          "kind": "direct",
+          "text": "un vado estrecho"
+        }
+      ],
+      "head": "estrecho",
+      "surface_forms": [
+        "un vado estrecho"
+      ],
+      "type": "LOCATION",
+      "subtype": null,
+      "place_class": "unknown",
+      "mention_type": "literal",
+      "named": false,
+      "geometry_type": "line",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.6,
+      "notes": null
+    },
+    {
+      "id": "ent_003",
+      "spans": [
+        {
+          "start": 82,
+          "end": 92,
+          "kind": "direct",
+          "text": "la capital"
+        }
+      ],
+      "head": "capital",
+      "surface_forms": [
+        "la capital"
+      ],
+      "type": "GPE",
+      "subtype": null,
+      "place_class": "unknown",
+      "mention_type": "literal",
+      "named": false,
+      "geometry_type": "point",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.6,
+      "notes": null
+    }
+  ],
+  "relations": [
+    {
+      "id": "rel_001",
+      "source": "ent_002",
+      "target": "ent_003",
+      "predicate": "distance_of",
+      "category": "distance",
+      "value": 2.0,
+      "unit": "días",
+      "distance_type": "travel_time",
+      "frame": "absolute",
+      "polarity": "positive",
+      "modality": "asserted",
+      "explicit": true,
+      "evidence": [
+        {
+          "start": 58,
+          "end": 82,
+          "kind": "direct",
+          "text": "a dos días de camino de "
+        }
+      ],
+      "confidence": 0.55,
+      "notes": null
+    }
+  ],
+  "routes": [
+    {
+      "id": "route_001",
+      "actor": "Los contrabandistas",
+      "actor_entity": null,
+      "steps": [
+        {
+          "order": 1,
+          "action": "cross",
+          "landmark": "ent_001",
+          "path": null,
+          "explicit": true,
+          "evidence": [
+            {
+              "start": 20,
+              "end": 28,
+              "kind": "direct",
+              "text": "cruzaban"
+            }
+          ],
+          "notes": null
+        }
+      ],
+      "origin": null,
+      "destination": null,
+      "direction": null,
+      "distance_total": null,
+      "distance_unit": null,
+      "means": "unknown",
+      "confidence": 0.5,
+      "notes": null
+    }
+  ],
+  "events": [],
+  "uncertainty": {
+    "level": "unknown",
+    "sources": [],
+    "notes": null
+  },
+  "metadata": {
+    "annotator": "b4_lineal_zero_shot",
+    "extractor": "b4_lineal_zero_shot",
+    "model": "modelo-demo",
+    "timestamp": "2026-11-17T18:13:07Z",
+    "iteration": 0,
+    "warnings": [],
+    "history_ref": null
+  }
+}

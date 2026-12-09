@@ -1,0 +1,217 @@
+{
+  "schema_version": "0.2",
+  "doc_id": "P15",
+  "source": {
+    "text_id": "wiki_magallanes",
+    "title": "Estrecho de Magallanes",
+    "author": "Wikipedia en español",
+    "year": null,
+    "language": "es",
+    "genre": "geographic",
+    "reference_frame": "absolute",
+    "spatial_mode": "geographic",
+    "license": "CC BY-SA 4.0",
+    "url": "https://es.wikipedia.org/wiki/Estrecho_de_Magallanes"
+  },
+  "status": "ok",
+  "entities": [
+    {
+      "id": "ent_001",
+      "spans": [
+        {
+          "start": 0,
+          "end": 25,
+          "kind": "direct",
+          "text": "El estrecho de Magallanes"
+        }
+      ],
+      "head": "estrecho de Magallanes",
+      "surface_forms": [
+        "El estrecho de Magallanes"
+      ],
+      "type": "REGION",
+      "subtype": null,
+      "place_class": "real",
+      "mention_type": "literal",
+      "named": true,
+      "geometry_type": "polygon",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.8,
+      "notes": null
+    },
+    {
+      "id": "ent_002",
+      "spans": [
+        {
+          "start": 29,
+          "end": 36,
+          "kind": "direct",
+          "text": "un paso"
+        }
+      ],
+      "head": "paso",
+      "surface_forms": [
+        "un paso"
+      ],
+      "type": "LOCATION",
+      "subtype": null,
+      "place_class": "unknown",
+      "mention_type": "literal",
+      "named": false,
+      "geometry_type": "point",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.6,
+      "notes": null
+    },
+    {
+      "id": "ent_003",
+      "spans": [
+        {
+          "start": 78,
+          "end": 83,
+          "kind": "direct",
+          "text": "Chile"
+        }
+      ],
+      "head": "Chile",
+      "surface_forms": [
+        "Chile"
+      ],
+      "type": "GPE",
+      "subtype": null,
+      "place_class": "real",
+      "mention_type": "literal",
+      "named": true,
+      "geometry_type": "polygon",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.8,
+      "notes": null
+    },
+    {
+      "id": "ent_004",
+      "spans": [
+        {
+          "start": 91,
+          "end": 104,
+          "kind": "direct",
+          "text": "el territorio"
+        }
+      ],
+      "head": "territorio",
+      "surface_forms": [
+        "el territorio"
+      ],
+      "type": "REGION",
+      "subtype": null,
+      "place_class": "unknown",
+      "mention_type": "literal",
+      "named": false,
+      "geometry_type": "polygon",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.6,
+      "notes": null
+    },
+    {
+      "id": "ent_005",
+      "spans": [
+        {
+          "start": 131,
+          "end": 165,
+          "kind": "direct",
+          "text": "la isla Grande de Tierra del Fuego"
+        }
+      ],
+      "head": "isla",
+      "surface_forms": [
+        "la isla Grande de Tierra del Fuego"
+      ],
+      "type": "LOCATION",
+      "subtype": null,
+      "place_class": "unknown",
+      "mention_type": "literal",
+      "named": true,
+      "geometry_type": "polygon",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.6,
+      "notes": null
+    },
+    {
+      "id": "ent_006",
+      "spans": [
+        {
+          "start": 213,
+          "end": 231,
+          "kind": "direct",
+          "text": "el océano Pacífico"
+        }
+      ],
+      "head": "océano Pacífico",
+      "surface_forms": [
+        "el océano Pacífico"
+      ],
+      "type": "LOCATION",
+      "subtype": null,
+      "place_class": "real",
+      "mention_type": "literal",
+      "named": true,
+      "geometry_type": "polygon",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.8,
+      "notes": null
+    }
+  ],
+  "relations": [
+    {
+      "id": "rel_001",
+      "source": "ent_005",
+      "target": "ent_006",
+      "predicate": "west_of",
+      "category": "direction",
+      "value": null,
+      "unit": null,
+      "distance_type": null,
+      "frame": "absolute",
+      "polarity": "positive",
+      "modality": "asserted",
+      "explicit": true,
+      "evidence": [
+        {
+          "start": 190,
+          "end": 202,
+          "kind": "direct",
+          "text": "al oeste de "
+        }
+      ],
+      "confidence": 0.55,
+      "notes": null
+    }
+  ],
+  "routes": [],
+  "events": [],
+  "uncertainty": {
+    "level": "unknown",
+    "sources": [],
+    "notes": null
+  },
+  "metadata": {
+    "annotator": "b4_lineal_zero_shot",
+    "extractor": "b4_lineal_zero_shot",
+    "model": "modelo-demo",
+    "timestamp": "2026-11-17T18:13:07Z",
+    "iteration": 0,
+    "warnings": [],
+    "history_ref": null
+  }
+}

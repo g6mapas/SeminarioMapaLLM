@@ -1,0 +1,117 @@
+{
+  "schema_version": "0.2",
+  "doc_id": "DEMO05",
+  "source": {
+    "text_id": "demo_mapa_tomas",
+    "title": "El mapa de Tomás",
+    "author": "Seminario Mapa LLM",
+    "year": 2026,
+    "language": "es",
+    "genre": "fictional",
+    "reference_frame": "mixed",
+    "spatial_mode": "geographic",
+    "license": "CC BY 4.0",
+    "url": null
+  },
+  "status": "ok",
+  "entities": [
+    {
+      "id": "ent_001",
+      "spans": [
+        {
+          "start": 17,
+          "end": 23,
+          "kind": "direct",
+          "text": "puente"
+        }
+      ],
+      "head": "puente",
+      "surface_forms": [
+        "puente"
+      ],
+      "type": "FACILITY",
+      "subtype": null,
+      "place_class": "unknown",
+      "mention_type": "literal",
+      "named": false,
+      "geometry_type": "point",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 1.0,
+      "notes": null
+    },
+    {
+      "id": "ent_002",
+      "spans": [
+        {
+          "start": 34,
+          "end": 43,
+          "kind": "direct",
+          "text": "el bosque"
+        }
+      ],
+      "head": "bosque",
+      "surface_forms": [
+        "bosque"
+      ],
+      "type": "LOCATION",
+      "subtype": null,
+      "place_class": "fictional",
+      "mention_type": "literal",
+      "named": true,
+      "geometry_type": "polygon",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 1.0,
+      "notes": null
+    }
+  ],
+  "relations": [
+    {
+      "id": "rel_001",
+      "source": "ent_002",
+      "target": "ent_001",
+      "predicate": "adjacent_to",
+      "category": "topology",
+      "value": null,
+      "unit": null,
+      "distance_type": null,
+      "frame": "absolute",
+      "polarity": "positive",
+      "modality": "asserted",
+      "explicit": true,
+      "evidence": [
+        {
+          "start": 0,
+          "end": 23,
+          "kind": "direct",
+          "text": "Al otro lado del puente"
+        }
+      ],
+      "confidence": 1.0,
+      "notes": "La expresión 'al otro lado del' indica adyacencia espacial respecto al puente."
+    }
+  ],
+  "routes": [],
+  "events": [],
+  "uncertainty": {
+    "level": "unknown",
+    "sources": [],
+    "notes": null
+  },
+  "metadata": {
+    "annotator": "b2_few_shot",
+    "extractor": "b2_few_shot",
+    "model": "gemini-3.1-flash-lite",
+    "timestamp": "2026-11-18T00:43:40Z",
+    "iteration": 0,
+    "warnings": [
+      "span realineado de (18, 24) a (17, 23)",
+      "span realineado de (35, 57) a (37, 43)",
+      "span realineado de (0, 14) a (0, 23)"
+    ],
+    "history_ref": null
+  }
+}

@@ -1,0 +1,175 @@
+{
+  "Entidad_tipo": {
+    "descripcion": "Tipos de entidad espacial del esquema v0.2",
+    "idioma": "es",
+    "tags": [
+      { "name": "LOCATION", "description": "Lugar físico no administrativo: río, bosque, valle, mar, lago, desierto." },
+      { "name": "GPE", "description": "Entidad político-administrativa: país, ciudad, región administrativa, provincia, comuna." },
+      { "name": "FACILITY", "description": "Construcción o institución: castillo, posada, puerto, estación, iglesia, torre." },
+      { "name": "LANDMARK", "description": "Punto de referencia natural o cultural: montaña, cordillera, faro, monumento." },
+      { "name": "ROUTE", "description": "Elemento lineal de tránsito: camino, sendero, calle, ruta." },
+      { "name": "REGION", "description": "Extensión territorial: reino, comarca, territorio, provincia histórica." },
+      { "name": "BOUNDARY", "description": "Línea de separación o límite: frontera, costa, límite administrativo." },
+      { "name": "UNKNOWN", "description": "Tipo no determinado." }
+    ]
+  },
+  "Lugar_clase": {
+    "descripcion": "Clase de lugar según su existencia y estatus en el texto",
+    "idioma": "es",
+    "tags": [
+      { "name": "real", "description": "Existe en un gazetteer contemporáneo." },
+      { "name": "historical", "description": "Existió o cambió de nombre, límites o estatus." },
+      { "name": "fictional", "description": "No existe ni existió; el texto construye el lugar." },
+      { "name": "mixed", "description": "Lugar real transformado por la ficción." },
+      { "name": "unknown", "description": "Sin evidencia suficiente; opción por defecto." }
+    ]
+  },
+  "Mencion_tipo": {
+    "descripcion": "Tipo de mención espacial",
+    "idioma": "es",
+    "tags": [
+      { "name": "literal", "description": "Designa un lugar y debe anclarse." },
+      { "name": "associative", "description": "Metonimia, gentilicio o institución; no es una ubicación." },
+      { "name": "deictic", "description": "Depende de un antecedente discursivo: allí, más arriba, al otro lado." },
+      { "name": "generic", "description": "Clase de lugar sin referente específico en el discurso." }
+    ]
+  },
+  "Geometria": {
+    "descripcion": "Geometría esperada de la entidad; no implica coordenadas",
+    "idioma": "es",
+    "tags": [
+      { "name": "point", "description": "Punto: ciudad, castillo, posada, montaña." },
+      { "name": "line", "description": "Línea: río, camino, frontera, costa." },
+      { "name": "polygon", "description": "Área: bosque, valle, región, reino, mar." }
+    ]
+  },
+  "Relacion_predicado": {
+    "descripcion": "Inventario cerrado de predicados espaciales",
+    "idioma": "es",
+    "tags": [
+      { "name": "north_of", "description": "al norte de" },
+      { "name": "south_of", "description": "al sur de" },
+      { "name": "east_of", "description": "al este de" },
+      { "name": "west_of", "description": "al oeste de" },
+      { "name": "northeast_of", "description": "al noreste de" },
+      { "name": "northwest_of", "description": "al noroeste de" },
+      { "name": "southeast_of", "description": "al sureste de" },
+      { "name": "southwest_of", "description": "al suroeste de" },
+      { "name": "left_of", "description": "a la izquierda de" },
+      { "name": "right_of", "description": "a la derecha de" },
+      { "name": "in_front_of", "description": "delante de" },
+      { "name": "behind", "description": "detrás de" },
+      { "name": "above", "description": "sobre, encima de, más arriba" },
+      { "name": "below", "description": "bajo, debajo de, más abajo" },
+      { "name": "disconnected", "description": "fuera de, separado de (RCC8)" },
+      { "name": "externally_connected", "description": "conectado externamente (RCC8)" },
+      { "name": "partially_overlapping", "description": "solapamiento parcial (RCC8)" },
+      { "name": "equal", "description": "igual o coincidente (RCC8)" },
+      { "name": "tangential_proper_part", "description": "parte propia tangencial (RCC8)" },
+      { "name": "non_tangential_proper_part", "description": "parte propia no tangencial (RCC8)" },
+      { "name": "near", "description": "cerca de" },
+      { "name": "far_from", "description": "lejos de" },
+      { "name": "distance_of", "description": "a X unidades de distancia" },
+      { "name": "parallel_to", "description": "paralelo a" },
+      { "name": "aligned_with", "description": "alineado con" },
+      { "name": "facing", "description": "orientado hacia" },
+      { "name": "opposite", "description": "frente a, enfrente de" },
+      { "name": "upstream_of", "description": "río arriba de" },
+      { "name": "downstream_of", "description": "río abajo de" },
+      { "name": "connected_to", "description": "conecta, une, desemboca en" },
+      { "name": "crosses", "description": "atraviesa, cruza" },
+      { "name": "contains", "description": "dentro de, contiene" },
+      { "name": "adjacent_to", "description": "junto a, a orillas de, al borde de" },
+      { "name": "between", "description": "entre A y B" },
+      { "name": "surrounds", "description": "rodea" }
+    ]
+  },
+  "Relacion_categoria": {
+    "descripcion": "Categoría del predicado espacial",
+    "idioma": "es",
+    "tags": [
+      { "name": "direction", "description": "Dirección cardinal o relativa." },
+      { "name": "topology", "description": "Topología RCC8." },
+      { "name": "distance", "description": "Distancia métrica, de viaje o cualitativa." },
+      { "name": "orientation", "description": "Orientación o alineación." },
+      { "name": "connectivity", "description": "Conectividad, contención, cruce o adyacencia." }
+    ]
+  },
+  "Marco_referencia": {
+    "descripcion": "Marco de referencia de la relación",
+    "idioma": "es",
+    "tags": [
+      { "name": "absolute", "description": "Norte, sur, este, oeste." },
+      { "name": "relative", "description": "Izquierda, derecha, delante, detrás respecto de un observador." },
+      { "name": "intrinsic", "description": "Respecto de la orientación propia del objeto." }
+    ]
+  },
+  "Polaridad": {
+    "descripcion": "Polaridad de la relación",
+    "idioma": "es",
+    "tags": [
+      { "name": "positive", "description": "La relación se afirma." },
+      { "name": "negative", "description": "La relación se niega." }
+    ]
+  },
+  "Modalidad": {
+    "descripcion": "Modalidad de la relación",
+    "idioma": "es",
+    "tags": [
+      { "name": "asserted", "description": "Relación aseverada." },
+      { "name": "hypothetical", "description": "Relación hipotética o posible." },
+      { "name": "negated", "description": "Relación negada." }
+    ]
+  },
+  "Distancia_tipo": {
+    "descripcion": "Tipo de distancia declarada",
+    "idioma": "es",
+    "tags": [
+      { "name": "metric", "description": "Distancia métrica: km, metros, leguas." },
+      { "name": "travel_time", "description": "Tiempo de viaje: días de camino, horas." },
+      { "name": "qualitative", "description": "Distancia cualitativa: cerca, lejos, a un tiro de piedra." }
+    ]
+  },
+  "Ruta_accion": {
+    "descripcion": "Acción de un paso de ruta",
+    "idioma": "es",
+    "tags": [
+      { "name": "depart", "description": "Sale de un lugar." },
+      { "name": "arrive", "description": "Llega a un lugar." },
+      { "name": "cross", "description": "Atraviesa una línea o barrera." },
+      { "name": "pass_through", "description": "Atraviesa una entidad areal." },
+      { "name": "return", "description": "Regresa a un lugar previo." },
+      { "name": "move_towards", "description": "Se dirige sin llegar." },
+      { "name": "stop", "description": "Se detiene." },
+      { "name": "follow", "description": "Sigue una entidad lineal." }
+    ]
+  },
+  "Ruta_medio": {
+    "descripcion": "Medio de transporte de la ruta",
+    "idioma": "es",
+    "tags": [
+      { "name": "walk", "description": "A pie." },
+      { "name": "horse", "description": "A caballo." },
+      { "name": "ship", "description": "Por agua." },
+      { "name": "vehicle", "description": "Vehículo terrestre." },
+      { "name": "unknown", "description": "No determinado." }
+    ]
+  },
+  "Ruta_direccion": {
+    "descripcion": "Dirección general de la ruta",
+    "idioma": "es",
+    "tags": [
+      { "name": "north", "description": "Norte." },
+      { "name": "south", "description": "Sur." },
+      { "name": "east", "description": "Este." },
+      { "name": "west", "description": "Oeste." },
+      { "name": "northeast", "description": "Noreste." },
+      { "name": "northwest", "description": "Noroeste." },
+      { "name": "southeast", "description": "Sureste." },
+      { "name": "southwest", "description": "Suroeste." },
+      { "name": "upstream", "description": "Río arriba." },
+      { "name": "downstream", "description": "Río abajo." },
+      { "name": "unknown", "description": "No determinada." }
+    ]
+  }
+}

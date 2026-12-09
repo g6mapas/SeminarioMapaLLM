@@ -1,0 +1,13 @@
+Ruta_direccion	Dirección general de la ruta
+es
+north	Norte.
+south	Sur.
+east	Este.
+west	Oeste.
+northeast	Noreste.
+northwest	Noroeste.
+southeast	Sureste.
+southwest	Suroeste.
+upstream	Río arriba.
+downstream	Río abajo.
+unknown	No determinada.

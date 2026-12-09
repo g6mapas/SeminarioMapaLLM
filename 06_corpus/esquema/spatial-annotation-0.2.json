@@ -1,0 +1,238 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.org/seminario-mapa-llm/spatial-annotation-0.2.json",
+  "title": "Anotación espacial v0.2",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "doc_id", "source", "status", "entities", "relations", "routes", "metadata"],
+  "properties": {
+    "schema_version": { "const": "0.2" },
+    "doc_id": { "type": "string", "minLength": 1 },
+    "source": { "$ref": "#/$defs/source" },
+    "status": {
+      "description": "Estado del resultado. `ok` si hay contenido espacial; `no_spatial_content` si la extracción terminó sin hallazgos; `error` si la extracción falló y el documento no es fiable.",
+      "enum": ["ok", "no_spatial_content", "error"]
+    },
+    "entities": { "type": "array", "items": { "$ref": "#/$defs/entity" } },
+    "relations": { "type": "array", "items": { "$ref": "#/$defs/relation" } },
+    "routes": { "type": "array", "items": { "$ref": "#/$defs/route" } },
+    "events": { "type": "array", "items": { "$ref": "#/$defs/event" } },
+    "uncertainty": { "$ref": "#/$defs/uncertainty" },
+    "metadata": { "$ref": "#/$defs/metadata" }
+  },
+  "allOf": [
+    {
+      "if": { "properties": { "status": { "const": "no_spatial_content" } }, "required": ["status"] },
+      "then": {
+        "properties": {
+          "entities": { "maxItems": 0 },
+          "relations": { "maxItems": 0 },
+          "routes": { "maxItems": 0 }
+        }
+      }
+    },
+    {
+      "if": { "properties": { "status": { "const": "ok" } }, "required": ["status"] },
+      "then": {
+        "anyOf": [
+          { "properties": { "entities": { "minItems": 1 } } },
+          { "properties": { "relations": { "minItems": 1 } } },
+          { "properties": { "routes": { "minItems": 1 } } }
+        ]
+      }
+    }
+  ],
+  "$defs": {
+    "span": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["start", "end"],
+      "properties": {
+        "start": { "type": "integer", "minimum": 0 },
+        "end": { "type": "integer", "minimum": 0 },
+        "kind": { "enum": ["direct", "supporting", "inferred"] },
+        "text": { "type": "string" }
+      }
+    },
+    "position": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["x", "y", "crs"],
+      "properties": {
+        "x": { "type": ["number", "null"] },
+        "y": { "type": ["number", "null"] },
+        "elevation": { "type": ["number", "null"] },
+        "crs": { "type": "string" }
+      }
+    },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["text_id", "language", "genre", "reference_frame", "spatial_mode"],
+      "properties": {
+        "text_id": { "type": "string", "minLength": 1 },
+        "title": { "type": ["string", "null"] },
+        "author": { "type": ["string", "null"] },
+        "year": { "type": ["integer", "null"] },
+        "language": { "const": "es" },
+        "genre": { "enum": ["geographic", "literary", "historical", "fictional", "mixed"] },
+        "reference_frame": { "enum": ["absolute", "relative", "intrinsic", "mixed"] },
+        "spatial_mode": { "enum": ["geographic", "relative", "mixed"] },
+        "license": { "type": ["string", "null"] },
+        "url": { "type": ["string", "null"] }
+      }
+    },
+    "entity": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "spans", "head", "type", "place_class", "mention_type", "named", "geometry_type", "confidence"],
+      "properties": {
+        "id": { "type": "string", "pattern": "^ent_[0-9]{3,}$" },
+        "spans": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/span" } },
+        "head": { "type": "string", "minLength": 1 },
+        "surface_forms": { "type": "array", "items": { "type": "string" } },
+        "type": { "enum": ["LOCATION", "GPE", "FACILITY", "LANDMARK", "ROUTE", "REGION", "BOUNDARY", "UNKNOWN"] },
+        "subtype": { "type": ["string", "null"] },
+        "place_class": { "enum": ["real", "historical", "fictional", "mixed", "unknown"] },
+        "mention_type": { "enum": ["literal", "associative", "deictic", "generic"] },
+        "named": { "type": "boolean" },
+        "geometry_type": { "enum": ["point", "line", "polygon"] },
+        "referent": { "type": ["string", "null"] },
+        "position": { "oneOf": [{ "type": "null" }, { "$ref": "#/$defs/position" }] },
+        "attributes": { "type": "object" },
+        "confidence": { "type": "number", "minimum": 0, "maximum": 1 },
+        "notes": { "type": ["string", "null"] }
+      }
+    },
+    "relation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "source", "target", "predicate", "category", "frame", "polarity", "modality", "explicit", "evidence", "confidence"],
+      "properties": {
+        "id": { "type": "string", "pattern": "^rel_[0-9]{3,}$" },
+        "source": { "type": "string", "pattern": "^ent_[0-9]{3,}$" },
+        "target": { "type": "string", "pattern": "^ent_[0-9]{3,}$" },
+        "targets": { "type": "array", "minItems": 1, "items": { "type": "string", "pattern": "^ent_[0-9]{3,}$" } },
+        "predicate": {
+          "enum": [
+            "north_of", "south_of", "east_of", "west_of",
+            "northeast_of", "northwest_of", "southeast_of", "southwest_of",
+            "left_of", "right_of", "in_front_of", "behind", "above", "below",
+            "disconnected", "externally_connected", "partially_overlapping", "equal",
+            "tangential_proper_part", "non_tangential_proper_part",
+            "near", "far_from", "distance_of",
+            "parallel_to", "aligned_with", "facing", "opposite", "upstream_of", "downstream_of",
+            "connected_to", "crosses", "contains", "adjacent_to", "between", "surrounds"
+          ]
+        },
+        "category": { "enum": ["direction", "topology", "distance", "orientation", "connectivity"] },
+        "value": { "type": ["number", "null"] },
+        "unit": { "type": ["string", "null"] },
+        "distance_type": { "enum": ["metric", "travel_time", "qualitative", null] },
+        "frame": { "enum": ["absolute", "relative", "intrinsic"] },
+        "polarity": { "enum": ["positive", "negative"] },
+        "modality": { "enum": ["asserted", "hypothetical", "negated"] },
+        "explicit": { "type": "boolean" },
+        "derived_from": { "type": "array", "items": { "type": "string", "pattern": "^rel_[0-9]{3,}$" } },
+        "evidence": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/span" } },
+        "confidence": { "type": "number", "minimum": 0, "maximum": 1 },
+        "notes": { "type": ["string", "null"] }
+      },
+      "allOf": [
+        {
+          "if": { "properties": { "explicit": { "const": false } }, "required": ["explicit"] },
+          "then": {
+            "required": ["derived_from"],
+            "properties": { "derived_from": { "minItems": 1 } }
+          }
+        },
+        {
+          "if": { "properties": { "predicate": { "const": "distance_of" } }, "required": ["predicate"] },
+          "then": {
+            "required": ["value", "unit", "distance_type"],
+            "properties": { "distance_type": { "enum": ["metric", "travel_time"] } }
+          }
+        }
+      ]
+    },
+    "route_step": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["order", "action", "explicit", "evidence"],
+      "properties": {
+        "order": { "type": "integer", "minimum": 1 },
+        "action": { "enum": ["depart", "arrive", "cross", "pass_through", "return", "move_towards", "stop", "follow"] },
+        "landmark": { "type": ["string", "null"], "pattern": "^ent_[0-9]{3,}$" },
+        "path": { "type": ["string", "null"], "pattern": "^ent_[0-9]{3,}$" },
+        "explicit": { "type": "boolean" },
+        "evidence": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/span" } },
+        "notes": { "type": ["string", "null"] }
+      }
+    },
+    "route": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "actor", "steps", "means", "confidence"],
+      "properties": {
+        "id": { "type": "string", "pattern": "^route_[0-9]{3,}$" },
+        "actor": { "type": "string", "minLength": 1 },
+        "actor_entity": { "type": ["string", "null"], "pattern": "^ent_[0-9]{3,}$" },
+        "steps": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/route_step" } },
+        "origin": { "type": ["string", "null"], "pattern": "^ent_[0-9]{3,}$" },
+        "destination": { "type": ["string", "null"], "pattern": "^ent_[0-9]{3,}$" },
+        "direction": { "enum": ["north", "south", "east", "west", "northeast", "northwest", "southeast", "southwest", "upstream", "downstream", "unknown", null] },
+        "distance_total": { "type": ["number", "null"] },
+        "distance_unit": { "type": ["string", "null"] },
+        "means": { "enum": ["walk", "horse", "ship", "vehicle", "unknown"] },
+        "confidence": { "type": "number", "minimum": 0, "maximum": 1 },
+        "notes": { "type": ["string", "null"] }
+      }
+    },
+    "time": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["type"],
+      "properties": {
+        "type": { "enum": ["absolute", "relative"] },
+        "relation": { "enum": ["before", "after", "during", "previously", "simultaneous"] },
+        "reference": { "type": ["string", "null"] },
+        "value": { "type": ["string", "null"] }
+      }
+    },
+    "event": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "description", "entity_refs", "evidence"],
+      "properties": {
+        "id": { "type": "string", "pattern": "^evt_[0-9]{3,}$" },
+        "description": { "type": "string", "minLength": 1 },
+        "entity_refs": { "type": "array", "items": { "type": "string", "pattern": "^ent_[0-9]{3,}$" } },
+        "time": { "oneOf": [{ "type": "null" }, { "$ref": "#/$defs/time" }] },
+        "evidence": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/span" } }
+      }
+    },
+    "uncertainty": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "level": { "enum": ["low", "medium", "high", "unknown"] },
+        "sources": { "type": "array", "items": { "type": "string" } },
+        "notes": { "type": ["string", "null"] }
+      }
+    },
+    "metadata": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["annotator", "timestamp", "iteration"],
+      "properties": {
+        "annotator": { "type": "string", "minLength": 1 },
+        "extractor": { "type": ["string", "null"] },
+        "model": { "type": ["string", "null"] },
+        "timestamp": { "type": "string", "format": "date-time" },
+        "iteration": { "type": "integer", "minimum": 0 },
+        "warnings": { "type": "array", "items": { "type": "string" } },
+        "history_ref": { "type": ["string", "null"] }
+      }
+    }
+  }
+}

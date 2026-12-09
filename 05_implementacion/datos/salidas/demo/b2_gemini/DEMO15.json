@@ -1,0 +1,193 @@
+{
+  "schema_version": "0.2",
+  "doc_id": "DEMO15",
+  "source": {
+    "text_id": "demo_mapa_tomas",
+    "title": "El mapa de Tomás",
+    "author": "Seminario Mapa LLM",
+    "year": 2026,
+    "language": "es",
+    "genre": "fictional",
+    "reference_frame": "mixed",
+    "spatial_mode": "geographic",
+    "license": "CC BY 4.0",
+    "url": null
+  },
+  "status": "ok",
+  "entities": [
+    {
+      "id": "ent_001",
+      "spans": [
+        {
+          "start": 33,
+          "end": 44,
+          "kind": "direct",
+          "text": "Villa Roble"
+        }
+      ],
+      "head": "Villa Roble",
+      "surface_forms": [
+        "Villa Roble"
+      ],
+      "type": "GPE",
+      "subtype": null,
+      "place_class": "unknown",
+      "mention_type": "literal",
+      "named": true,
+      "geometry_type": "point",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 1.0,
+      "notes": null
+    },
+    {
+      "id": "ent_002",
+      "spans": [
+        {
+          "start": 51,
+          "end": 70,
+          "kind": "direct",
+          "text": "la laguna Esmeralda"
+        }
+      ],
+      "head": "laguna Esmeralda",
+      "surface_forms": [
+        "laguna Esmeralda"
+      ],
+      "type": "LOCATION",
+      "subtype": null,
+      "place_class": "unknown",
+      "mention_type": "literal",
+      "named": true,
+      "geometry_type": "point",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 1.0,
+      "notes": null
+    },
+    {
+      "id": "ent_003",
+      "spans": [
+        {
+          "start": 85,
+          "end": 95,
+          "kind": "direct",
+          "text": "cerro Alto"
+        }
+      ],
+      "head": "cerro Alto",
+      "surface_forms": [
+        "cerro Alto"
+      ],
+      "type": "LOCATION",
+      "subtype": null,
+      "place_class": "unknown",
+      "mention_type": "literal",
+      "named": true,
+      "geometry_type": "point",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 1.0,
+      "notes": null
+    }
+  ],
+  "relations": [
+    {
+      "id": "rel_001",
+      "source": "ent_002",
+      "target": "ent_003",
+      "predicate": "west_of",
+      "category": "direction",
+      "value": null,
+      "unit": null,
+      "distance_type": null,
+      "frame": "absolute",
+      "polarity": "positive",
+      "modality": "asserted",
+      "explicit": true,
+      "evidence": [
+        {
+          "start": 72,
+          "end": 95,
+          "kind": "direct",
+          "text": "al oeste del cerro Alto"
+        }
+      ],
+      "confidence": 1.0,
+      "notes": null
+    }
+  ],
+  "routes": [
+    {
+      "id": "route_001",
+      "actor": "protagonista",
+      "actor_entity": null,
+      "steps": [
+        {
+          "order": 1,
+          "action": "depart",
+          "landmark": "ent_001",
+          "path": null,
+          "explicit": true,
+          "evidence": [
+            {
+              "start": 16,
+              "end": 44,
+              "kind": "direct",
+              "text": " un camino desde Villa Roble"
+            }
+          ],
+          "notes": null
+        },
+        {
+          "order": 2,
+          "action": "arrive",
+          "landmark": "ent_002",
+          "path": null,
+          "explicit": true,
+          "evidence": [
+            {
+              "start": 32,
+              "end": 38,
+              "kind": "direct",
+              "text": " Villa"
+            }
+          ],
+          "notes": null
+        }
+      ],
+      "origin": "ent_001",
+      "destination": "ent_002",
+      "direction": null,
+      "distance_total": null,
+      "distance_unit": null,
+      "means": "unknown",
+      "confidence": 1.0,
+      "notes": null
+    }
+  ],
+  "events": [],
+  "uncertainty": {
+    "level": "unknown",
+    "sources": [],
+    "notes": null
+  },
+  "metadata": {
+    "annotator": "b2_few_shot",
+    "extractor": "b2_few_shot",
+    "model": "gemini-3.1-flash-lite",
+    "timestamp": "2026-11-18T00:45:14Z",
+    "iteration": 0,
+    "warnings": [
+      "span realineado de (21, 31) a (33, 44)",
+      "span realineado de (39, 55) a (54, 70)",
+      "span realineado de (67, 76) a (85, 95)",
+      "span realineado de (57, 66) a (72, 95)",
+      "span realineado de (16, 20) a (16, 44)"
+    ],
+    "history_ref": null
+  }
+}

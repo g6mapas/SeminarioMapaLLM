@@ -1,0 +1,66 @@
+{
+  "schema_version": "0.2",
+  "doc_id": "DEMO11",
+  "source": {
+    "text_id": "demo_mapa_tomas",
+    "title": "El mapa de Tomás",
+    "author": "Seminario Mapa LLM",
+    "year": 2026,
+    "language": "es",
+    "genre": "fictional",
+    "reference_frame": "mixed",
+    "spatial_mode": "geographic",
+    "license": "CC BY 4.0",
+    "url": null
+  },
+  "status": "ok",
+  "entities": [],
+  "relations": [],
+  "routes": [
+    {
+      "id": "route_001",
+      "actor": "Luna",
+      "actor_entity": null,
+      "steps": [
+        {
+          "order": 1,
+          "action": "depart",
+          "landmark": null,
+          "path": null,
+          "explicit": true,
+          "evidence": [
+            {
+              "start": 5,
+              "end": 10,
+              "text": "salió"
+            }
+          ],
+          "notes": null
+        }
+      ],
+      "origin": null,
+      "destination": null,
+      "direction": null,
+      "distance_total": null,
+      "distance_unit": null,
+      "means": "unknown",
+      "confidence": 0.5,
+      "notes": null
+    }
+  ],
+  "events": [],
+  "uncertainty": {
+    "level": "unknown",
+    "sources": [],
+    "notes": null
+  },
+  "metadata": {
+    "annotator": "b0_reglas",
+    "extractor": "b0_reglas",
+    "model": null,
+    "timestamp": "2026-11-18T00:34:18Z",
+    "iteration": 0,
+    "warnings": [],
+    "history_ref": null
+  }
+}

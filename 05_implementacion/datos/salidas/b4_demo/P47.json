@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.2",
+  "doc_id": "P47",
+  "source": {
+    "text_id": "bernal_diaz",
+    "title": "Verdadera historia de los sucesos de la conquista de la Nueva-España (1 de 3)",
+    "author": "Bernal Díaz del Castillo",
+    "year": 1568,
+    "language": "es",
+    "genre": "historical",
+    "reference_frame": "mixed",
+    "spatial_mode": "mixed",
+    "license": "Dominio público",
+    "url": "https://www.gutenberg.org/ebooks/64945"
+  },
+  "status": "no_spatial_content",
+  "entities": [],
+  "relations": [],
+  "routes": [],
+  "events": [],
+  "uncertainty": {
+    "level": "unknown",
+    "sources": [],
+    "notes": null
+  },
+  "metadata": {
+    "annotator": "b4_lineal_zero_shot",
+    "extractor": "b4_lineal_zero_shot",
+    "model": "modelo-demo",
+    "timestamp": "2026-11-17T18:13:07Z",
+    "iteration": 0,
+    "warnings": [],
+    "history_ref": null
+  }
+}

@@ -1,0 +1,10 @@
+Entidad_tipo	Tipos de entidad espacial del esquema v0.2
+es
+LOCATION	Lugar físico no administrativo: río, bosque, valle, mar, lago, desierto.
+GPE	Entidad político-administrativa: país, ciudad, región administrativa, provincia, comuna.
+FACILITY	Construcción o institución: castillo, posada, puerto, estación, iglesia, torre.
+LANDMARK	Punto de referencia natural o cultural: montaña, cordillera, faro, monumento.
+ROUTE	Elemento lineal de tránsito: camino, sendero, calle, ruta.
+REGION	Extensión territorial: reino, comarca, territorio, provincia histórica.
+BOUNDARY	Línea de separación o límite: frontera, costa, límite administrativo.
+UNKNOWN	Tipo no determinado.

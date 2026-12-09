@@ -1,0 +1,121 @@
+{
+  "version": "0.1",
+  "descripcion": "Léxico del portero de admisión geográfica. Las listas son deliberadamente conservadoras: el portero prefiere marcar dudoso antes que admitir un no-lugar.",
+  "no_lugar": {
+    "personas": [
+      "principito", "farolero", "rey", "reina", "geógrafo", "geografo", "comerciante",
+      "vanidoso", "bebedor", "hombre de negocios", "narrador", "piloto", "aviador",
+      "persona", "personas", "hombre", "hombres", "mujer", "mujeres", "niño", "niños",
+      "muchacho", "muchachito", "señor", "señora", "amigo", "amigos", "enemigo",
+      "habitante", "habitantes", "reyes", "faroleros", "geógrafos", "comerciantes"
+    ],
+    "animales": [
+      "serpiente", "serpientes", "elefante", "elefantes", "elefante dentro de una serpiente",
+      "cordero", "corderos", "zorro", "zorros", "gallina", "gallinas", "ave marina",
+      "aves marinas", "ave", "aves", "pájaro", "pájaros", "animal", "animales",
+      "insecto", "insectos", "mariposa", "mariposas"
+    ],
+    "plantas": [
+      "flor", "flores", "rosa", "rosas", "baobab", "baobabs", "arbusto", "arbustos",
+      "ramita", "ramitas", "rama", "ramas", "hierba", "hierbas", "trigo", "trigos",
+      "manzano", "manzanos", "árbol", "árboles", "planta", "plantas", "semilla",
+      "semillas", "espina", "espinas"
+    ],
+    "vehiculos": [
+      "avión", "aviones", "tren", "trenes", "locomotora", "locomotoras", "carroza",
+      "carrozas", "carruaje", "carruajes", "barco", "barcos", "nave", "naves"
+    ],
+    "objetos": [
+      "caja", "cajas", "ventana", "ventanas", "tejado", "tejados", "trono", "tronos",
+      "campana", "campanas", "balde", "baldes", "brocal", "brocales", "bolsillo",
+      "bolsillos", "labios", "cuello", "cuellos", "vidrio", "vidrios", "chimenea",
+      "chimeneas", "banco", "bancos", "mesa", "mesas", "silla", "sillas", "libro",
+      "libros", "espada", "espadas", "corona", "coronas", "traje", "trajes",
+      "corbata", "corbatas", "pañuelo", "pañuelos", "papel", "papeles", "papelito",
+      "lápiz", "pluma", "tinta", "frasco", "frascos", "botella", "botellas",
+      "vaso", "vasos", "plato", "platos", "cuchillo", "cuchillos", "máquina",
+      "máquinas", "motor", "motores", "rueda", "ruedas", "puerta", "puertas",
+      "escalera", "escaleras", "campanilla", "campanillas"
+    ],
+    "sustancias": [
+      "arena", "arenas", "suelo", "suelos", "piedra", "piedras", "roca", "rocas",
+      "puntas de rocas", "nieve", "agua", "aguas", "polvo", "tierra de granito",
+      "granito", "lodo", "barro", "hielo", "fuego", "aire", "corrientes de aire",
+      "viento", "vientos", "lluvia", "luz", "sombra", "oscuridad"
+    ],
+    "abstractos": [
+      "vida", "vidas", "muerte", "amor", "amistad", "soledad", "tiempo", "tiempos",
+      "miedo", "olvido", "recuerdo", "recuerdos", "silencio", "ausencia", "corazón",
+      "corazones", "alma", "almas", "pena", "tristeza", "felicidad", "esperanza",
+      "dulzura", "sonrisa", "sonrisas", "palabra", "palabras", "idea", "ideas",
+      "pensamiento", "pensamientos", "secreto", "secretos", "misterio", "costumbre",
+      "consigna", "oficio", "trabajo", "trabajos", "negocio", "negocios", "política",
+      "geografía", "historia", "ciencia", "número", "números", "orden", "rito",
+      "ritos", "fiesta", "fiestas", "baile", "bailes", "juego", "juegos", "guerra",
+      "paz", "hambre", "sed", "frío", "calor", "dolor", "enfermedad", "avería",
+      "peligro", "único", "extinguido", "nada", "algo", "nadie", "alguien",
+      "paso", "pasos"
+    ],
+    "expresiones": [
+      "dentro", "mía", "mío", "suya", "suyo", "nuestra", "nuestro", "vuestra", "vuestro"
+    ]
+  },
+  "marco": [
+    "mundo", "mundos", "universo", "universos", "cielo", "cielos", "planeta",
+    "planetas", "planeta tierra", "pequeño planeta", "pequeños planetas",
+    "otro planeta", "otros planetas", "asteroide", "asteroides", "asteroide b 612",
+    "asteroide b-612", "asteroide 325", "asteroide 326", "asteroide 327",
+    "asteroide 328", "asteroide 329", "asteroide 330", "región de los asteroides",
+    "región de los asteroides 325, 326, 327, 328, 329 y 330", "estrella",
+    "estrellas", "las estrellas", "sol", "luna", "lunas", "vía láctea", "galaxia",
+    "galaxias", "espacio", "firmamento"
+  ],
+  "generico": [
+    "lugar", "lugares", "parte", "partes", "lado", "lados", "borde", "bordes",
+    "que", "una", "unos", "unas", "ciudad", "ciudades", "montañas", "desiertos",
+    "océanos", "mares", "ríos", "país", "países", "región", "regiones", "zona",
+    "zonas", "sitio", "sitios", "territorio", "territorios", "población",
+    "poblaciones", "aldeas", "tiendas", "lugar habitado", "lugar habitado más próximo",
+    "todo el mundo"
+  ],
+  "deictico": [
+    "aquí", "allí", "allá", "acá", "ahí", "cerca", "lejos", "arriba", "abajo",
+    "delante", "detrás", "enfrente", "alrededor", "fuera", "adentro", "afuera"
+  ],
+  "vago": [
+    "que", "una", "unos", "unas", "mía", "mío", "suyo", "suya", "único", "dentro"
+  ],
+  "ambiguo": [
+    "tierra", "campo", "muro", "farol", "país de las lágrimas"
+  ],
+  "lugar": [
+    "francia", "china", "áfrica", "américa", "sahara", "pacífico", "arizona", "estados unidos",
+    "nueva zelanda", "australia", "siberia", "rusia", "india", "europa",
+    "américa del sur", "américa del norte", "polo norte", "polo sur", "desierto",
+    "montaña", "océano", "isla", "río", "mar", "selva virgen", "jungla", "duna",
+    "abismo", "cima", "valle", "pueblo", "poblado", "reino", "casa", "casa antigua",
+    "pozo", "pozos", "jardín", "fuente", "despacho", "plaza", "calle", "camino",
+    "caminos", "morada", "madriguera", "caseta", "caseta del guardavías", "iglesia",
+    "iglesias", "trigales", "viña", "campos de trigo", "campo de trigo", "aldea"
+  ],
+  "contexto": {
+    "tierra_suelo": [
+      "semillas", "secreto de la tierra", "bajo la tierra", "bajo tierra",
+      "regresar a la tierra", "tierra de donde", "tierra seca", "tierra húmeda",
+      "tierra árida", "polvo", "granito", "suelo"
+    ],
+    "tierra_planeta": [
+      "planeta", "planeta tierra", "sobre la tierra", "en la tierra",
+      "la tierra es", "la tierra no es"
+    ],
+    "mundo_idioma": [
+      "todo el mundo"
+    ],
+    "banco_arena": [
+      "banco de arena", "bancos de arena"
+    ],
+    "region_asteroides": [
+      "región de los asteroides", "region de los asteroides", "asteroides"
+    ]
+  }
+}

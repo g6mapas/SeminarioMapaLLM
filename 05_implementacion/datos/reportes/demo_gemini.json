@@ -1,0 +1,315 @@
+{
+  "texto": "El mapa de Tomás",
+  "oraciones": 16,
+  "controles_total": 8,
+  "modelo": "gemini-3.1-flash-lite",
+  "fecha": "2026-11-18T00:48:08Z",
+  "sistemas": {
+    "b0": {
+      "documentos": 16,
+      "entidades": 17,
+      "relaciones": 1,
+      "rutas": 5,
+      "estados": {
+        "ok": 13,
+        "no_spatial_content": 3,
+        "error": 0,
+        "desconocido": 0
+      },
+      "validos": 16,
+      "con_descartes": 0,
+      "con_extraccion": 13,
+      "tasa_extraccion": 0.8125,
+      "reparaciones": 0,
+      "modelo": null,
+      "duracion": null
+    },
+    "b1_gemini": {
+      "documentos": 16,
+      "entidades": 33,
+      "relaciones": 10,
+      "rutas": 8,
+      "estados": {
+        "ok": 16,
+        "no_spatial_content": 0,
+        "error": 0,
+        "desconocido": 0
+      },
+      "validos": 16,
+      "con_descartes": 2,
+      "con_extraccion": 16,
+      "tasa_extraccion": 1.0,
+      "reparaciones": 0,
+      "modelo": "gemini-3.1-flash-lite",
+      "duracion": 154.77
+    },
+    "b1_gemini_r2": {
+      "documentos": 16,
+      "entidades": 33,
+      "relaciones": 10,
+      "rutas": 8,
+      "estados": {
+        "ok": 16,
+        "no_spatial_content": 0,
+        "error": 0,
+        "desconocido": 0
+      },
+      "validos": 16,
+      "con_descartes": 2,
+      "con_extraccion": 16,
+      "tasa_extraccion": 1.0,
+      "reparaciones": 0,
+      "modelo": "gemini-3.1-flash-lite",
+      "duracion": 345.05
+    },
+    "b2_gemini": {
+      "documentos": 16,
+      "entidades": 31,
+      "relaciones": 11,
+      "rutas": 8,
+      "estados": {
+        "ok": 16,
+        "no_spatial_content": 0,
+        "error": 0,
+        "desconocido": 0
+      },
+      "validos": 16,
+      "con_descartes": 0,
+      "con_extraccion": 16,
+      "tasa_extraccion": 1.0,
+      "reparaciones": 0,
+      "modelo": "gemini-3.1-flash-lite",
+      "duracion": 168.41
+    },
+    "b4_gemini": {
+      "documentos": 16,
+      "entidades": 33,
+      "relaciones": 8,
+      "rutas": 8,
+      "estados": {
+        "ok": 16,
+        "no_spatial_content": 0,
+        "error": 0,
+        "desconocido": 0
+      },
+      "validos": 16,
+      "con_descartes": 2,
+      "con_extraccion": 16,
+      "tasa_extraccion": 1.0,
+      "reparaciones": 7,
+      "modelo": "gemini-3.1-flash-lite",
+      "duracion": null
+    }
+  },
+  "controles": {
+    "total": 8,
+    "doc_ids": [
+      "DEMO17",
+      "DEMO18",
+      "DEMO19",
+      "DEMO20",
+      "DEMO21",
+      "DEMO22",
+      "DEMO23",
+      "DEMO24"
+    ],
+    "sistemas": {
+      "b0": {
+        "documentos": 8,
+        "entidades": 0,
+        "relaciones": 0,
+        "rutas": 0,
+        "estados": {
+          "ok": 0,
+          "no_spatial_content": 8,
+          "error": 0,
+          "desconocido": 0
+        },
+        "validos": 8,
+        "con_descartes": 0,
+        "con_extraccion": 0,
+        "tasa_extraccion": 0.0,
+        "reparaciones": 0,
+        "modelo": null,
+        "duracion": null
+      },
+      "b1_gemini": {
+        "documentos": 8,
+        "entidades": 0,
+        "relaciones": 0,
+        "rutas": 0,
+        "estados": {
+          "ok": 0,
+          "no_spatial_content": 8,
+          "error": 0,
+          "desconocido": 0
+        },
+        "validos": 8,
+        "con_descartes": 0,
+        "con_extraccion": 0,
+        "tasa_extraccion": 0.0,
+        "reparaciones": 0,
+        "modelo": "gemini-3.1-flash-lite",
+        "duracion": 154.77
+      },
+      "b1_gemini_r2": {
+        "documentos": 8,
+        "entidades": 0,
+        "relaciones": 0,
+        "rutas": 0,
+        "estados": {
+          "ok": 0,
+          "no_spatial_content": 8,
+          "error": 0,
+          "desconocido": 0
+        },
+        "validos": 8,
+        "con_descartes": 0,
+        "con_extraccion": 0,
+        "tasa_extraccion": 0.0,
+        "reparaciones": 0,
+        "modelo": "gemini-3.1-flash-lite",
+        "duracion": 345.05
+      },
+      "b2_gemini": {
+        "documentos": 8,
+        "entidades": 0,
+        "relaciones": 0,
+        "rutas": 0,
+        "estados": {
+          "ok": 0,
+          "no_spatial_content": 8,
+          "error": 0,
+          "desconocido": 0
+        },
+        "validos": 8,
+        "con_descartes": 0,
+        "con_extraccion": 0,
+        "tasa_extraccion": 0.0,
+        "reparaciones": 0,
+        "modelo": "gemini-3.1-flash-lite",
+        "duracion": 168.41
+      },
+      "b4_gemini": {
+        "documentos": 8,
+        "entidades": 0,
+        "relaciones": 0,
+        "rutas": 0,
+        "estados": {
+          "ok": 0,
+          "no_spatial_content": 8,
+          "error": 0,
+          "desconocido": 0
+        },
+        "validos": 8,
+        "con_descartes": 0,
+        "con_extraccion": 0,
+        "tasa_extraccion": 0.0,
+        "reparaciones": 0,
+        "modelo": "gemini-3.1-flash-lite",
+        "duracion": null
+      }
+    }
+  },
+  "parejas": [
+    {
+      "a": "b1_gemini",
+      "b": "b1_gemini_r2",
+      "lectura": "Estabilidad: misma configuración, dos ejecuciones",
+      "documentos": 16,
+      "spans_f1": 1.0,
+      "relaciones_f1": 1.0,
+      "pasos_f1": 1.0,
+      "entidades_ref": 33,
+      "entidades_pred": 33
+    },
+    {
+      "a": "b1_gemini",
+      "b": "b2_gemini",
+      "lectura": "Sensibilidad al prompt: zero-shot frente a few-shot",
+      "documentos": 16,
+      "spans_f1": 0.7812499999999999,
+      "relaciones_f1": 0.8571428571428572,
+      "pasos_f1": 0.631578947368421,
+      "entidades_ref": 33,
+      "entidades_pred": 31
+    },
+    {
+      "a": "b1_gemini",
+      "b": "b4_gemini",
+      "lectura": "Efecto del pipeline: B1 frente a B4",
+      "documentos": 16,
+      "spans_f1": 1.0,
+      "relaciones_f1": 0.888888888888889,
+      "pasos_f1": 1.0,
+      "entidades_ref": 33,
+      "entidades_pred": 33
+    },
+    {
+      "a": "b0",
+      "b": "b1_gemini",
+      "lectura": "Concordancia con el baseline determinista",
+      "documentos": 16,
+      "spans_f1": 0.5599999999999999,
+      "relaciones_f1": 0.0,
+      "pasos_f1": 0.26666666666666666,
+      "entidades_ref": 17,
+      "entidades_pred": 33
+    }
+  ],
+  "solo_gemini": [
+    "cerro alto",
+    "el arroyo",
+    "el bosque de los susurros",
+    "el cerro",
+    "el cerro alto",
+    "la cueva",
+    "la manzana",
+    "madriguera",
+    "roble",
+    "un roble",
+    "un sendero de tierra",
+    "una cascada",
+    "una cueva",
+    "una piedra blanca",
+    "villa roble",
+    "árboles"
+  ],
+  "solo_b0": [
+    "el bosque",
+    "un pueblo",
+    "un sendero"
+  ],
+  "ejemplos": [
+    "| Oración | Entidades | Relaciones | Rutas |",
+    "|---|---|---|---|",
+    "| Tomás vivía en Villa Roble, un pueblo pequeño al norte del río Claro. | Villa Roble [GPE]; río Claro [LOCATION] | Villa Roble —north_of→ río Claro («al norte del río Claro») | — |",
+    "| Al este de la villa se levantaba el cerro Alto, cubierto de pinos. | la villa [GPE]; el cerro Alto [LANDMARK] | el cerro Alto —east_of→ la villa («Al este de la villa») | — |",
+    "| Entre el pueblo y el cerro corría un sendero de tierra. | el pueblo [GPE]; el cerro [LANDMARK]; un sendero de tierra [ROUTE] | — | — |",
+    "| Al final del sendero había un puente de piedra sobre el río Claro. | sendero [ROUTE]; un puente [FACILITY]; el río Claro [LOCATION] | un puente —above→ el río Claro («sobre el río Claro») | — |",
+    "| Al otro lado del puente comenzaba el bosque de los Susurros. | puente [FACILITY]; el bosque de los Susurros [REGION] | el bosque de los Susurros —adjacent_to→ puente («Al otro lado del puente») | — |",
+    "| En el centro del bosque crecía un roble enorme, más alto que los demás árboles. | bosque [REGION]; un roble [LANDMARK]; árboles [LANDMARK] | un roble —contains→ bosque («el centro del bosque») | — |",
+    "| Bajo las raíces del roble vivía una zorra llamada Luna. | roble [LANDMARK] | roble —below→ roble («Bajo las raíces del roble») | — |",
+    "| Una mañana, Tomás salió de Villa Roble con su mochila y cruzó el puente. | Villa Roble [GPE]; el puente [FACILITY] | — | Villa Roble → —: depart Villa Roble; cross el puente |",
+    "| Siguió el sendero hacia el este durante dos horas. | el sendero [ROUTE] | — | — → —: follow el sendero |",
+    "| Al llegar al roble, dejó una manzana junto a una piedra blanca. | roble [LANDMARK]; una piedra blanca [LANDMARK] | una piedra blanca —adjacent_to→ una piedra blanca («junto a una piedra blanca») | — → roble: arrive roble |",
+    "| Luna salió de su madriguera y olfateó la manzana. | madriguera [FACILITY]; la manzana [LOCATION] | — | madriguera → —: depart madriguera |",
+    "| Después, la zorra corrió hacia el arroyo que nacía al sur del bosque. | el arroyo [LOCATION]; bosque [LOCATION] | el arroyo —south_of→ bosque («al sur del bosque») | — → el arroyo: move_towards el arroyo |",
+    "| Tomás la siguió hasta una cueva escondida detrás de una cascada. | una cueva [LANDMARK]; una cascada [LANDMARK] | una cueva —behind→ una cascada («detrás de una cascada») | — → una cueva: move_towards una cueva |",
+    "| Dentro de la cueva encontró un mapa dibujado en corteza de abedul. | la cueva [FACILITY] | — | — |",
+    "| El mapa mostraba un camino desde Villa Roble hasta la laguna Esmeralda, al oeste del cerro Alto. | un camino [ROUTE]; Villa Roble [GPE]; la laguna Esmeralda [LOCATION]; cerro Alto [LANDMARK] | la laguna Esmeralda —west_of→ cerro Alto («al oeste del cerro Alto») | Villa Roble → la laguna Esmeralda: follow un camino |",
+    "| Tomás volvió al pueblo antes del anochecer y guardó el mapa en un cajón. | pueblo [GPE] | — | — → pueblo: return pueblo |"
+  ],
+  "detalle_controles": [
+    "| Oración | Estado | Entidades | Relaciones | Rutas |",
+    "|---|---|---|---|---|",
+    "| Tomás contó diez ovejas antes de dormirse. | no_spatial_content | — | — | — |",
+    "| Luna era una zorra curiosa y despierta. | no_spatial_content | — | — | — |",
+    "| La manzana estaba dulce y crujiente. | no_spatial_content | — | — | — |",
+    "| Aquella tarde, el abuelo le enseñó a silbar. | no_spatial_content | — | — | — |",
+    "| La zorra recordó el sabor de las moras. | no_spatial_content | — | — | — |",
+    "| Nadie supo nunca quién había escrito la canción. | no_spatial_content | — | — | — |",
+    "| El cajón estaba cerrado con llave. | no_spatial_content | — | — | — |",
+    "| Tomás se rió de la ocurrencia de la zorra. | no_spatial_content | — | — | — |"
+  ]
+}

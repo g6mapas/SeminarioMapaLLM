@@ -1,0 +1,153 @@
+{
+  "schema_version": "0.2",
+  "doc_id": "DEMO13",
+  "source": {
+    "text_id": "demo_mapa_tomas",
+    "title": "El mapa de Tomás",
+    "author": "Seminario Mapa LLM",
+    "year": 2026,
+    "language": "es",
+    "genre": "fictional",
+    "reference_frame": "mixed",
+    "spatial_mode": "geographic",
+    "license": "CC BY 4.0",
+    "url": null
+  },
+  "status": "ok",
+  "entities": [
+    {
+      "id": "ent_001",
+      "spans": [
+        {
+          "start": 22,
+          "end": 31,
+          "kind": "direct",
+          "text": "una cueva"
+        }
+      ],
+      "head": "cueva",
+      "surface_forms": [
+        "cueva"
+      ],
+      "type": "LANDMARK",
+      "subtype": null,
+      "place_class": "unknown",
+      "mention_type": "literal",
+      "named": false,
+      "geometry_type": "point",
+      "referent": null,
+      "position": null,
+      "attributes": {
+        "hidden": true
+      },
+      "confidence": 1.0,
+      "notes": null
+    },
+    {
+      "id": "ent_002",
+      "spans": [
+        {
+          "start": 52,
+          "end": 63,
+          "kind": "direct",
+          "text": "una cascada"
+        }
+      ],
+      "head": "cascada",
+      "surface_forms": [
+        "cascada"
+      ],
+      "type": "LANDMARK",
+      "subtype": null,
+      "place_class": "unknown",
+      "mention_type": "literal",
+      "named": false,
+      "geometry_type": "point",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 1.0,
+      "notes": null
+    }
+  ],
+  "relations": [
+    {
+      "id": "rel_001",
+      "source": "ent_001",
+      "target": "ent_002",
+      "predicate": "behind",
+      "category": "direction",
+      "value": null,
+      "unit": null,
+      "distance_type": null,
+      "frame": "relative",
+      "polarity": "positive",
+      "modality": "asserted",
+      "explicit": true,
+      "evidence": [
+        {
+          "start": 42,
+          "end": 63,
+          "kind": "direct",
+          "text": "detrás de una cascada"
+        }
+      ],
+      "confidence": 1.0,
+      "notes": null
+    }
+  ],
+  "routes": [
+    {
+      "id": "route_001",
+      "actor": "Tomás",
+      "actor_entity": null,
+      "steps": [
+        {
+          "order": 1,
+          "action": "move_towards",
+          "landmark": "ent_001",
+          "path": null,
+          "explicit": true,
+          "evidence": [
+            {
+              "start": 9,
+              "end": 31,
+              "kind": "direct",
+              "text": "siguió hasta una cueva"
+            }
+          ],
+          "notes": null
+        }
+      ],
+      "origin": null,
+      "destination": null,
+      "direction": null,
+      "distance_total": null,
+      "distance_unit": null,
+      "means": "unknown",
+      "confidence": 1.0,
+      "notes": null
+    }
+  ],
+  "events": [],
+  "uncertainty": {
+    "level": "unknown",
+    "sources": [],
+    "notes": null
+  },
+  "metadata": {
+    "annotator": "b4_lineal_zero_shot",
+    "extractor": "b4_lineal_zero_shot",
+    "model": "gemini-3.1-flash-lite",
+    "timestamp": "2026-11-18T00:47:38Z",
+    "iteration": 0,
+    "warnings": [
+      "span realineado de (19, 24) a (26, 31)",
+      "span realineado de (38, 46) a (56, 63)",
+      "span realineado de (26, 33) a (42, 63)",
+      "span realineado de (9, 11) a (9, 31)",
+      "P005: destino de route_001 ajustado a None"
+    ],
+    "history_ref": null
+  }
+}

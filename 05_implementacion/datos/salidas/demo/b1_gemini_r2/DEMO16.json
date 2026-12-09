@@ -1,0 +1,96 @@
+{
+  "schema_version": "0.2",
+  "doc_id": "DEMO16",
+  "source": {
+    "text_id": "demo_mapa_tomas",
+    "title": "El mapa de Tomás",
+    "author": "Seminario Mapa LLM",
+    "year": 2026,
+    "language": "es",
+    "genre": "fictional",
+    "reference_frame": "mixed",
+    "spatial_mode": "geographic",
+    "license": "CC BY 4.0",
+    "url": null
+  },
+  "status": "ok",
+  "entities": [
+    {
+      "id": "ent_001",
+      "spans": [
+        {
+          "start": 16,
+          "end": 22,
+          "kind": "direct",
+          "text": "pueblo"
+        }
+      ],
+      "head": "pueblo",
+      "surface_forms": [
+        "pueblo"
+      ],
+      "type": "GPE",
+      "subtype": null,
+      "place_class": "unknown",
+      "mention_type": "literal",
+      "named": false,
+      "geometry_type": "point",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 1.0,
+      "notes": null
+    }
+  ],
+  "relations": [],
+  "routes": [
+    {
+      "id": "route_001",
+      "actor": "Tomás",
+      "actor_entity": null,
+      "steps": [
+        {
+          "order": 1,
+          "action": "return",
+          "landmark": "ent_001",
+          "path": null,
+          "explicit": true,
+          "evidence": [
+            {
+              "start": 6,
+              "end": 12,
+              "kind": "direct",
+              "text": "volvió"
+            }
+          ],
+          "notes": null
+        }
+      ],
+      "origin": null,
+      "destination": "ent_001",
+      "direction": null,
+      "distance_total": null,
+      "distance_unit": null,
+      "means": "unknown",
+      "confidence": 1.0,
+      "notes": null
+    }
+  ],
+  "events": [],
+  "uncertainty": {
+    "level": "unknown",
+    "sources": [],
+    "notes": null
+  },
+  "metadata": {
+    "annotator": "b1_zero_shot",
+    "extractor": "b1_zero_shot",
+    "model": "gemini-3.1-flash-lite",
+    "timestamp": "2026-11-18T00:42:28Z",
+    "iteration": 0,
+    "warnings": [
+      "span realineado de (15, 20) a (16, 22)"
+    ],
+    "history_ref": null
+  }
+}

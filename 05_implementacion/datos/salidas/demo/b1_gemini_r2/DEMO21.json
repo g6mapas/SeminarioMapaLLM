@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.2",
+  "doc_id": "DEMO21",
+  "source": {
+    "text_id": "demo_controles_negativos",
+    "title": "Controles negativos de la demo",
+    "author": "Seminario Mapa LLM",
+    "year": 2026,
+    "language": "es",
+    "genre": "fictional",
+    "reference_frame": "mixed",
+    "spatial_mode": "geographic",
+    "license": "CC BY 4.0",
+    "url": null
+  },
+  "status": "no_spatial_content",
+  "entities": [],
+  "relations": [],
+  "routes": [],
+  "events": [],
+  "uncertainty": {
+    "level": "unknown",
+    "sources": [],
+    "notes": null
+  },
+  "metadata": {
+    "annotator": "b1_zero_shot",
+    "extractor": "b1_zero_shot",
+    "model": "gemini-3.1-flash-lite",
+    "timestamp": "2026-11-18T00:41:05Z",
+    "iteration": 0,
+    "warnings": [],
+    "history_ref": null
+  }
+}

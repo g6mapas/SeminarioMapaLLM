@@ -1,0 +1,94 @@
+{
+  "schema_version": "0.2",
+  "doc_id": "P25",
+  "source": {
+    "text_id": "quijote",
+    "title": "Don Quijote de la Mancha",
+    "author": "Miguel de Cervantes Saavedra",
+    "year": 1605,
+    "language": "es",
+    "genre": "literary",
+    "reference_frame": "mixed",
+    "spatial_mode": "mixed",
+    "license": "Dominio público",
+    "url": "https://www.gutenberg.org/ebooks/2000"
+  },
+  "status": "ok",
+  "entities": [
+    {
+      "id": "ent_001",
+      "spans": [
+        {
+          "start": 10,
+          "end": 19,
+          "kind": "direct",
+          "text": "las peñas"
+        }
+      ],
+      "head": "peñas",
+      "surface_forms": [
+        "las peñas"
+      ],
+      "type": "LANDMARK",
+      "subtype": null,
+      "place_class": "unknown",
+      "mention_type": "literal",
+      "named": false,
+      "geometry_type": "point",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.6,
+      "notes": null
+    }
+  ],
+  "relations": [],
+  "routes": [
+    {
+      "id": "route_001",
+      "actor": "protagonista",
+      "actor_entity": null,
+      "steps": [
+        {
+          "order": 1,
+          "action": "depart",
+          "landmark": null,
+          "path": null,
+          "explicit": true,
+          "evidence": [
+            {
+              "start": 136,
+              "end": 141,
+              "kind": "direct",
+              "text": "salía"
+            }
+          ],
+          "notes": null
+        }
+      ],
+      "origin": null,
+      "destination": null,
+      "direction": null,
+      "distance_total": null,
+      "distance_unit": null,
+      "means": "unknown",
+      "confidence": 0.5,
+      "notes": null
+    }
+  ],
+  "events": [],
+  "uncertainty": {
+    "level": "unknown",
+    "sources": [],
+    "notes": null
+  },
+  "metadata": {
+    "annotator": "b4_lineal_zero_shot",
+    "extractor": "b4_lineal_zero_shot",
+    "model": "modelo-demo",
+    "timestamp": "2026-11-17T18:13:07Z",
+    "iteration": 0,
+    "warnings": [],
+    "history_ref": null
+  }
+}

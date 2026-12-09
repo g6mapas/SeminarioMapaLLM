@@ -1,0 +1,37 @@
+Relacion_predicado	Inventario cerrado de predicados espaciales
+es
+north_of	al norte de
+south_of	al sur de
+east_of	al este de
+west_of	al oeste de
+northeast_of	al noreste de
+northwest_of	al noroeste de
+southeast_of	al sureste de
+southwest_of	al suroeste de
+left_of	a la izquierda de
+right_of	a la derecha de
+in_front_of	delante de
+behind	detrás de
+above	sobre, encima de, más arriba
+below	bajo, debajo de, más abajo
+disconnected	fuera de, separado de (RCC8)
+externally_connected	conectado externamente (RCC8)
+partially_overlapping	solapamiento parcial (RCC8)
+equal	igual o coincidente (RCC8)
+tangential_proper_part	parte propia tangencial (RCC8)
+non_tangential_proper_part	parte propia no tangencial (RCC8)
+near	cerca de
+far_from	lejos de
+distance_of	a X unidades de distancia
+parallel_to	paralelo a
+aligned_with	alineado con
+facing	orientado hacia
+opposite	frente a, enfrente de
+upstream_of	río arriba de
+downstream_of	río abajo de
+connected_to	conecta, une, desemboca en
+crosses	atraviesa, cruza
+contains	dentro de, contiene
+adjacent_to	junto a, a orillas de, al borde de
+between	entre A y B
+surrounds	rodea

@@ -1,0 +1,15 @@
+Texto ficticio escrito para el proyecto SeminarioMapaLLM.
+Licencia: CC BY 4.0. Autor: Proyecto SeminarioMapaLLM (2026).
+No reproduce obras protegidas; se usa para el estrato S3 (ficción y mundo inventado).
+
+=== Pasaje 1: el camino de Vardhal ===
+
+El camino de Vardhal salía de la aldea de Bruma y ascendía hacia el norte durante tres leguas. A medio camino, el sendero bordeaba un lago oscuro y luego cruzaba el bosque de Ceniza. Al otro lado del bosque se alzaba la torre de Obsidiana, frente a la muralla este de la ciudad. Los viajeros que llegaban al amanecer solían detenerse junto al puente de piedra.
+
+=== Pasaje 2: la ciudad de Alderán ===
+
+La ciudad de Alderán se extendía a ambas orillas del río Sereno. Al oeste del río se encontraba el barrio de los artesanos, mientras que al este se alzaba el palacio del consejo. Una muralla baja rodeaba el barrio antiguo y se abría en cuatro puertas. Cerca de la puerta norte había una posada, y detrás de ella, un pequeño jardín de hierbas. Desde la torre más alta se veía el mar, aunque nadie recordaba haber caminado hasta la costa.
+
+=== Pasaje 3: el reino de Elyria ===
+
+El reino de Elyria limitaba al norte con las montañas Grises y al sur con el desierto de Sal. La frontera oriental seguía el curso del río Umbrío hasta su desembocadura en el mar. Más allá de la frontera, se decía que existía una llanura sin nombre, pero ningún mapa la mostraba. Los contrabandistas cruzaban el río por un vado estrecho, a dos días de camino de la capital.

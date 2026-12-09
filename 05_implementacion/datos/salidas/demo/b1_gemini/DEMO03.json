@@ -1,0 +1,120 @@
+{
+  "schema_version": "0.2",
+  "doc_id": "DEMO03",
+  "source": {
+    "text_id": "demo_mapa_tomas",
+    "title": "El mapa de Tomás",
+    "author": "Seminario Mapa LLM",
+    "year": 2026,
+    "language": "es",
+    "genre": "fictional",
+    "reference_frame": "mixed",
+    "spatial_mode": "geographic",
+    "license": "CC BY 4.0",
+    "url": null
+  },
+  "status": "ok",
+  "entities": [
+    {
+      "id": "ent_001",
+      "spans": [
+        {
+          "start": 6,
+          "end": 15,
+          "kind": "direct",
+          "text": "el pueblo"
+        }
+      ],
+      "head": "pueblo",
+      "surface_forms": [
+        "pueblo"
+      ],
+      "type": "GPE",
+      "subtype": null,
+      "place_class": "real",
+      "mention_type": "literal",
+      "named": false,
+      "geometry_type": "point",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 1.0,
+      "notes": null
+    },
+    {
+      "id": "ent_002",
+      "spans": [
+        {
+          "start": 18,
+          "end": 26,
+          "kind": "direct",
+          "text": "el cerro"
+        }
+      ],
+      "head": "cerro",
+      "surface_forms": [
+        "cerro"
+      ],
+      "type": "LANDMARK",
+      "subtype": null,
+      "place_class": "real",
+      "mention_type": "literal",
+      "named": false,
+      "geometry_type": "point",
+      "referent": "cerro Alto",
+      "position": null,
+      "attributes": {},
+      "confidence": 1.0,
+      "notes": null
+    },
+    {
+      "id": "ent_003",
+      "spans": [
+        {
+          "start": 34,
+          "end": 54,
+          "kind": "direct",
+          "text": "un sendero de tierra"
+        }
+      ],
+      "head": "sendero de tierra",
+      "surface_forms": [
+        "sendero de tierra"
+      ],
+      "type": "ROUTE",
+      "subtype": null,
+      "place_class": "real",
+      "mention_type": "literal",
+      "named": false,
+      "geometry_type": "line",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 1.0,
+      "notes": null
+    }
+  ],
+  "relations": [],
+  "routes": [],
+  "events": [],
+  "uncertainty": {
+    "level": "unknown",
+    "sources": [],
+    "notes": null
+  },
+  "metadata": {
+    "annotator": "b1_zero_shot",
+    "extractor": "b1_zero_shot",
+    "model": "gemini-3.1-flash-lite",
+    "timestamp": "2026-11-18T00:34:44Z",
+    "iteration": 0,
+    "warnings": [
+      "span realineado de (10, 16) a (9, 15)",
+      "span realineado de (23, 28) a (21, 26)",
+      "span realineado de (33, 49) a (37, 54)",
+      "span realineado de (0, 5) a (0, 15)",
+      "span realineado de (0, 5) a (0, 26)"
+    ],
+    "history_ref": null
+  }
+}

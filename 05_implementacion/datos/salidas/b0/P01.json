@@ -1,0 +1,164 @@
+{
+  "schema_version": "0.2",
+  "doc_id": "P01",
+  "source": {
+    "text_id": "wiki_biobio",
+    "title": "Río Biobío",
+    "author": "Wikipedia en español",
+    "year": null,
+    "language": "es",
+    "genre": "geographic",
+    "reference_frame": "absolute",
+    "spatial_mode": "geographic",
+    "license": "CC BY-SA 4.0",
+    "url": "https://es.wikipedia.org/wiki/R%C3%ADo_Biob%C3%ADo"
+  },
+  "status": "ok",
+  "entities": [
+    {
+      "id": "ent_001",
+      "spans": [
+        {
+          "start": 0,
+          "end": 13,
+          "kind": "direct",
+          "text": "El río Biobío"
+        }
+      ],
+      "head": "río Biobío",
+      "surface_forms": [
+        "El río Biobío"
+      ],
+      "type": "LOCATION",
+      "subtype": null,
+      "place_class": "real",
+      "mention_type": "literal",
+      "named": true,
+      "geometry_type": "line",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.8,
+      "notes": null
+    },
+    {
+      "id": "ent_002",
+      "spans": [
+        {
+          "start": 22,
+          "end": 31,
+          "kind": "direct",
+          "text": "la ribera"
+        }
+      ],
+      "head": "ribera",
+      "surface_forms": [
+        "la ribera"
+      ],
+      "type": "BOUNDARY",
+      "subtype": null,
+      "place_class": "unknown",
+      "mention_type": "literal",
+      "named": false,
+      "geometry_type": "point",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.6,
+      "notes": null
+    },
+    {
+      "id": "ent_003",
+      "spans": [
+        {
+          "start": 40,
+          "end": 58,
+          "kind": "direct",
+          "text": "la laguna Galletué"
+        }
+      ],
+      "head": "laguna Galletué",
+      "surface_forms": [
+        "la laguna Galletué"
+      ],
+      "type": "LOCATION",
+      "subtype": null,
+      "place_class": "real",
+      "mention_type": "literal",
+      "named": true,
+      "geometry_type": "polygon",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.8,
+      "notes": null
+    },
+    {
+      "id": "ent_004",
+      "spans": [
+        {
+          "start": 63,
+          "end": 73,
+          "kind": "direct",
+          "text": "la reserva"
+        }
+      ],
+      "head": "reserva",
+      "surface_forms": [
+        "la reserva"
+      ],
+      "type": "LOCATION",
+      "subtype": null,
+      "place_class": "unknown",
+      "mention_type": "literal",
+      "named": false,
+      "geometry_type": "polygon",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.6,
+      "notes": null
+    }
+  ],
+  "relations": [
+    {
+      "id": "rel_001",
+      "source": "ent_001",
+      "target": "ent_002",
+      "predicate": "connected_to",
+      "category": "connectivity",
+      "value": null,
+      "unit": null,
+      "distance_type": null,
+      "frame": "absolute",
+      "polarity": "positive",
+      "modality": "asserted",
+      "explicit": true,
+      "evidence": [
+        {
+          "start": 14,
+          "end": 22,
+          "text": "nace en "
+        }
+      ],
+      "confidence": 0.55,
+      "notes": null
+    }
+  ],
+  "routes": [],
+  "events": [],
+  "uncertainty": {
+    "level": "unknown",
+    "sources": [],
+    "notes": null
+  },
+  "metadata": {
+    "annotator": "b0_reglas",
+    "extractor": "b0_reglas",
+    "model": null,
+    "timestamp": "2026-12-09T23:36:21Z",
+    "iteration": 0,
+    "warnings": [],
+    "history_ref": null
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.2",
+  "doc_id": "P50",
+  "source": {
+    "text_id": "cabeza_de_vaca",
+    "title": "Naufragios",
+    "author": "Alvar Núñez Cabeza de Vaca",
+    "year": 1542,
+    "language": "es",
+    "genre": "historical",
+    "reference_frame": "mixed",
+    "spatial_mode": "mixed",
+    "license": "Dominio público",
+    "url": "https://www.gutenberg.org/ebooks/11071"
+  },
+  "status": "no_spatial_content",
+  "entities": [],
+  "relations": [],
+  "routes": [],
+  "events": [],
+  "uncertainty": {
+    "level": "unknown",
+    "sources": [],
+    "notes": null
+  },
+  "metadata": {
+    "annotator": "b0_reglas",
+    "extractor": "b0_reglas",
+    "model": null,
+    "timestamp": "2026-12-09T23:36:22Z",
+    "iteration": 0,
+    "warnings": [],
+    "history_ref": null
+  }
+}

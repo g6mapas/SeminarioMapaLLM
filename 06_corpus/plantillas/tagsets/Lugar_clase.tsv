@@ -1,0 +1,7 @@
+Lugar_clase	Clase de lugar según su existencia y estatus en el texto
+es
+real	Existe en un gazetteer contemporáneo.
+historical	Existió o cambió de nombre, límites o estatus.
+fictional	No existe ni existió; el texto construye el lugar.
+mixed	Lugar real transformado por la ficción.
+unknown	Sin evidencia suficiente; opción por defecto.

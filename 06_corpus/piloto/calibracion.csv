@@ -1,0 +1,11 @@
+﻿caso,texto,punto_decision,fenomeno
+C1,El castillo estaba al norte del río.,¿`unknown` o `fictional`?,Clase de lugar
+C2,La ciudad se encuentra a orillas del río Biobío.,¿`adjacent_to` o `externally_connected`?,Predicado topológico
+C3,El camino sube desde el valle hasta el puerto.,¿Ruta o conexiones?,Frontera ruta/relación
+C4,El protagonista cruzó el bosque.,¿`cross` o `pass_through`?,Acción de ruta
+C5,No está lejos de la costa.,¿Se infiere `near`?,Negación
+C6,Quizá al norte del bosque.,¿Restricción dura o blanda?,Modalidad
+C7,La taberna estaba frente a la iglesia.,"¿`opposite`, `in_front_of` o `facing`?",Predicado de orientación
+C8,La comarca se extiende desde la costa hasta la cordillera.,¿`between` o dos `adjacent_to`?,Relación n-aria
+C9,A tres días de camino de la capital.,¿`distance_of` con `travel_time`?,Distancia
+C10,El sol se ponía por el oeste.,¿Se anota algo?,Metáfora / no espacial

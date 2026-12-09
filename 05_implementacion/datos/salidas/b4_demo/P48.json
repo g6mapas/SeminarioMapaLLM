@@ -1,0 +1,126 @@
+{
+  "schema_version": "0.2",
+  "doc_id": "P48",
+  "source": {
+    "text_id": "cabeza_de_vaca",
+    "title": "Naufragios",
+    "author": "Alvar Núñez Cabeza de Vaca",
+    "year": 1542,
+    "language": "es",
+    "genre": "historical",
+    "reference_frame": "mixed",
+    "spatial_mode": "mixed",
+    "license": "Dominio público",
+    "url": "https://www.gutenberg.org/ebooks/11071"
+  },
+  "status": "ok",
+  "entities": [
+    {
+      "id": "ent_001",
+      "spans": [
+        {
+          "start": 254,
+          "end": 262,
+          "kind": "direct",
+          "text": "una Isla"
+        }
+      ],
+      "head": "isla",
+      "surface_forms": [
+        "una Isla"
+      ],
+      "type": "LOCATION",
+      "subtype": null,
+      "place_class": "unknown",
+      "mention_type": "literal",
+      "named": false,
+      "geometry_type": "polygon",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.6,
+      "notes": null
+    }
+  ],
+  "relations": [],
+  "routes": [
+    {
+      "id": "route_001",
+      "actor": "protagonista",
+      "actor_entity": null,
+      "steps": [
+        {
+          "order": 1,
+          "action": "depart",
+          "landmark": null,
+          "path": null,
+          "explicit": true,
+          "evidence": [
+            {
+              "start": 5,
+              "end": 13,
+              "kind": "direct",
+              "text": "partimos"
+            }
+          ],
+          "notes": null
+        },
+        {
+          "order": 2,
+          "action": "depart",
+          "landmark": null,
+          "path": null,
+          "explicit": true,
+          "evidence": [
+            {
+              "start": 58,
+              "end": 66,
+              "kind": "direct",
+              "text": "partimos"
+            }
+          ],
+          "notes": null
+        },
+        {
+          "order": 3,
+          "action": "arrive",
+          "landmark": "ent_001",
+          "path": null,
+          "explicit": true,
+          "evidence": [
+            {
+              "start": 243,
+              "end": 251,
+              "kind": "direct",
+              "text": "llegamos"
+            }
+          ],
+          "notes": null
+        }
+      ],
+      "origin": null,
+      "destination": "ent_001",
+      "direction": null,
+      "distance_total": null,
+      "distance_unit": null,
+      "means": "unknown",
+      "confidence": 0.5,
+      "notes": null
+    }
+  ],
+  "events": [],
+  "uncertainty": {
+    "level": "unknown",
+    "sources": [],
+    "notes": null
+  },
+  "metadata": {
+    "annotator": "b4_lineal_zero_shot",
+    "extractor": "b4_lineal_zero_shot",
+    "model": "modelo-demo",
+    "timestamp": "2026-11-17T18:13:07Z",
+    "iteration": 0,
+    "warnings": [],
+    "history_ref": null
+  }
+}

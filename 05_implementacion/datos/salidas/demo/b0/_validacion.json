@@ -1,0 +1,194 @@
+{
+  "DEMO01": {
+    "schema_ok": true,
+    "errores": [],
+    "entidades": 2,
+    "relaciones": 1,
+    "rutas": 0,
+    "avisos": []
+  },
+  "DEMO02": {
+    "schema_ok": true,
+    "errores": [],
+    "entidades": 1,
+    "relaciones": 0,
+    "rutas": 0,
+    "avisos": []
+  },
+  "DEMO17": {
+    "schema_ok": true,
+    "errores": [],
+    "entidades": 0,
+    "relaciones": 0,
+    "rutas": 0,
+    "avisos": []
+  },
+  "DEMO03": {
+    "schema_ok": true,
+    "errores": [],
+    "entidades": 2,
+    "relaciones": 0,
+    "rutas": 0,
+    "avisos": []
+  },
+  "DEMO04": {
+    "schema_ok": true,
+    "errores": [],
+    "entidades": 3,
+    "relaciones": 0,
+    "rutas": 0,
+    "avisos": []
+  },
+  "DEMO18": {
+    "schema_ok": true,
+    "errores": [],
+    "entidades": 0,
+    "relaciones": 0,
+    "rutas": 0,
+    "avisos": []
+  },
+  "DEMO05": {
+    "schema_ok": true,
+    "errores": [],
+    "entidades": 2,
+    "relaciones": 0,
+    "rutas": 0,
+    "avisos": []
+  },
+  "DEMO06": {
+    "schema_ok": true,
+    "errores": [],
+    "entidades": 1,
+    "relaciones": 0,
+    "rutas": 0,
+    "avisos": []
+  },
+  "DEMO19": {
+    "schema_ok": true,
+    "errores": [],
+    "entidades": 0,
+    "relaciones": 0,
+    "rutas": 0,
+    "avisos": []
+  },
+  "DEMO07": {
+    "schema_ok": true,
+    "errores": [],
+    "entidades": 0,
+    "relaciones": 0,
+    "rutas": 0,
+    "avisos": []
+  },
+  "DEMO08": {
+    "schema_ok": true,
+    "errores": [],
+    "entidades": 1,
+    "relaciones": 0,
+    "rutas": 1,
+    "avisos": []
+  },
+  "DEMO20": {
+    "schema_ok": true,
+    "errores": [],
+    "entidades": 0,
+    "relaciones": 0,
+    "rutas": 0,
+    "avisos": []
+  },
+  "DEMO09": {
+    "schema_ok": true,
+    "errores": [],
+    "entidades": 1,
+    "relaciones": 0,
+    "rutas": 1,
+    "avisos": []
+  },
+  "DEMO10": {
+    "schema_ok": true,
+    "errores": [],
+    "entidades": 0,
+    "relaciones": 0,
+    "rutas": 0,
+    "avisos": []
+  },
+  "DEMO21": {
+    "schema_ok": true,
+    "errores": [],
+    "entidades": 0,
+    "relaciones": 0,
+    "rutas": 0,
+    "avisos": []
+  },
+  "DEMO11": {
+    "schema_ok": true,
+    "errores": [],
+    "entidades": 0,
+    "relaciones": 0,
+    "rutas": 1,
+    "avisos": []
+  },
+  "DEMO12": {
+    "schema_ok": true,
+    "errores": [],
+    "entidades": 1,
+    "relaciones": 0,
+    "rutas": 0,
+    "avisos": []
+  },
+  "DEMO22": {
+    "schema_ok": true,
+    "errores": [],
+    "entidades": 0,
+    "relaciones": 0,
+    "rutas": 0,
+    "avisos": []
+  },
+  "DEMO13": {
+    "schema_ok": true,
+    "errores": [],
+    "entidades": 0,
+    "relaciones": 0,
+    "rutas": 1,
+    "avisos": []
+  },
+  "DEMO14": {
+    "schema_ok": true,
+    "errores": [],
+    "entidades": 0,
+    "relaciones": 0,
+    "rutas": 0,
+    "avisos": []
+  },
+  "DEMO23": {
+    "schema_ok": true,
+    "errores": [],
+    "entidades": 0,
+    "relaciones": 0,
+    "rutas": 0,
+    "avisos": []
+  },
+  "DEMO15": {
+    "schema_ok": true,
+    "errores": [],
+    "entidades": 2,
+    "relaciones": 0,
+    "rutas": 0,
+    "avisos": []
+  },
+  "DEMO16": {
+    "schema_ok": true,
+    "errores": [],
+    "entidades": 1,
+    "relaciones": 0,
+    "rutas": 1,
+    "avisos": []
+  },
+  "DEMO24": {
+    "schema_ok": true,
+    "errores": [],
+    "entidades": 0,
+    "relaciones": 0,
+    "rutas": 0,
+    "avisos": []
+  }
+}

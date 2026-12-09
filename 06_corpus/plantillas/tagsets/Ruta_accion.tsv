@@ -1,0 +1,10 @@
+Ruta_accion	Acción de un paso de ruta
+es
+depart	Sale de un lugar.
+arrive	Llega a un lugar.
+cross	Atraviesa una línea o barrera.
+pass_through	Atraviesa una entidad areal.
+return	Regresa a un lugar previo.
+move_towards	Se dirige sin llegar.
+stop	Se detiene.
+follow	Sigue una entidad lineal.

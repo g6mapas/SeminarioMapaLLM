@@ -1,0 +1,96 @@
+{
+  "schema_version": "0.2",
+  "doc_id": "DEMO09",
+  "source": {
+    "text_id": "demo_mapa_tomas",
+    "title": "El mapa de Tomás",
+    "author": "Seminario Mapa LLM",
+    "year": 2026,
+    "language": "es",
+    "genre": "fictional",
+    "reference_frame": "mixed",
+    "spatial_mode": "geographic",
+    "license": "CC BY 4.0",
+    "url": null
+  },
+  "status": "ok",
+  "entities": [
+    {
+      "id": "ent_001",
+      "spans": [
+        {
+          "start": 7,
+          "end": 17,
+          "kind": "direct",
+          "text": "el sendero"
+        }
+      ],
+      "head": "sendero",
+      "surface_forms": [
+        "sendero"
+      ],
+      "type": "ROUTE",
+      "subtype": null,
+      "place_class": "unknown",
+      "mention_type": "literal",
+      "named": false,
+      "geometry_type": "line",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.9,
+      "notes": null
+    }
+  ],
+  "relations": [],
+  "routes": [
+    {
+      "id": "route_001",
+      "actor": "protagonista",
+      "actor_entity": null,
+      "steps": [
+        {
+          "order": 1,
+          "action": "follow",
+          "landmark": "ent_001",
+          "path": null,
+          "explicit": true,
+          "evidence": [
+            {
+              "start": 0,
+              "end": 17,
+              "kind": "direct",
+              "text": "Siguió el sendero"
+            }
+          ],
+          "notes": null
+        }
+      ],
+      "origin": null,
+      "destination": null,
+      "direction": "east",
+      "distance_total": null,
+      "distance_unit": "hours",
+      "means": "unknown",
+      "confidence": 0.9,
+      "notes": null
+    }
+  ],
+  "events": [],
+  "uncertainty": {
+    "level": "unknown",
+    "sources": [],
+    "notes": null
+  },
+  "metadata": {
+    "annotator": "b2_few_shot",
+    "extractor": "b2_few_shot",
+    "model": "gemini-3.1-flash-lite",
+    "timestamp": "2026-11-18T00:44:14Z",
+    "iteration": 0,
+    "warnings": [
+      "span realineado de (0, 7) a (0, 17)"
+    ],
+    "history_ref": null
+  }
+}

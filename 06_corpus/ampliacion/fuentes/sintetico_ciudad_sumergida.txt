@@ -1,0 +1,45 @@
+Texto ficticio escrito para el proyecto SeminarioMapaLLM.
+Licencia: CC BY 4.0. Autor: Proyecto SeminarioMapaLLM (2026).
+No reproduce obras protegidas; se usa para el estrato S3 (ficción y mundo inventado).
+
+=== Pasaje 1: la ciudad de Arel ===
+
+La ciudad de Arel se extendía sobre una meseta de piedra caliza, en el centro de una llanura atravesada por canales. El nivel del agua había subido lentamente durante generaciones, y ahora los barrios bajos quedaban sumergidos hasta la altura de las ventanas. La parte alta de la ciudad, llamada el Anillo, se alzaba sobre la meseta y estaba rodeada por una muralla que seguía el borde del acantilado. Desde el Anillo se veían los tejados inundados de los barrios bajos, asomando como islas entre las aguas verdosas.
+
+El canal principal entraba en la ciudad por el norte, cruzaba la llanura en línea recta y se perdía en el sur entre los juncos. A ambos lados del canal se habían construido diques de tierra que servían de caminos, y sobre los diques se levantaban las casas de los pescadores. En el centro de la llanura, el canal se dividía en tres brazos que rodeaban la meseta antes de volver a reunirse. El brazo occidental era el más profundo, y el oriental quedaba casi seco en verano.
+
+=== Pasaje 2: el barrio de las Cúpulas ===
+
+Al este del Anillo se encontraba el barrio de las Cúpulas, el más antiguo de la ciudad. Sus edificios tenían techos redondos de ladrillo y se agrupaban alrededor de una plaza rectangular que ahora estaba cubierta por el agua. Solo sobresalían las cúpulas y las torres de las esquinas, unidas por pasarelas de madera que los vecinos tendían de un tejado a otro. La pasarela más larga cruzaba la plaza de norte a sur y terminaba en la puerta oriental del Anillo.
+
+Dentro del barrio de las Cúpulas, las calles habían desaparecido bajo el agua y solo se conservaban los nombres. La calle de los Tintes bajaba desde la plaza hasta el canal principal, y la calle del Horno la cruzaba de este a oeste. En la esquina de ambas se alzaba una casa de tres pisos, la única que conservaba el tejado intacto. Sus habitantes habían convertido la planta baja en un embarcadero y subían al primer piso por una escalera exterior.
+
+=== Pasaje 3: el Anillo ===
+
+El Anillo ocupaba la parte más alta de la meseta y estaba dividido en cuatro sectores por dos calles que se cruzaban en el centro. La calle del Reloj iba de la puerta norte a la puerta sur, y la calle del Mercado, de la puerta este a la puerta oeste. En el cruce de ambas se encontraba la plaza de la Fuente, con una fuente de mármol que todavía manaba agua dulce. Alrededor de la plaza se distribuían el ayuntamiento, la cárcel y la casa del gobernador, cada uno en un ángulo distinto.
+
+La muralla del Anillo tenía cuatro puertas y siete torres. La puerta norte miraba hacia el canal principal, la puerta sur daba a los juncos, la puerta este se abría frente al barrio de las Cúpulas y la puerta oeste conducía a los diques de tierra. La torre más alta se levantaba en el ángulo noroeste, y desde su azotea se distinguían las ruinas de la ciudad vieja, sumergidas a media legua de distancia. Entre la torre y las ruinas se extendía una lengua de agua oscura que nadie cruzaba sin guía.
+
+=== Pasaje 4: los canales del sur ===
+
+Al sur del Anillo, los tres brazos del canal se reunían en una laguna interior rodeada de juncos. En la orilla oriental de la laguna quedaba el barrio de los Junqueros, un conjunto de chozas construidas sobre plataformas de troncos. Las chozas se unían entre sí por pasarelas flotantes que subían y bajaban con el nivel del agua. En el centro de la laguna había una isleta de tierra firme con un templo en ruinas, y frente a la isleta se veía el único canal navegable hacia el sur.
+
+El canal del sur salía de la laguna por una garganta entre dos diques y avanzaba en línea recta hasta el mar. A lo largo del canal se sucedían tres esclusas de madera que regulaban el paso de las barcas. La primera esclusa quedaba a media legua de la laguna, la segunda a una legua y la tercera a dos leguas, ya en el límite de la llanura. Más allá de la tercera esclusa el canal se ensanchaba y se confundía con las marismas costeras.
+
+=== Pasaje 5: la ciudad vieja ===
+
+La ciudad vieja de Arel se encontraba sumergida a media legua al noroeste del Anillo, en el punto donde el brazo occidental del canal se abría en una bahía interior. De la ciudad solo sobresalían las copas de las torres y algunos arcos de piedra que emergían del agua como costillas. Los buzos descendían hasta las calles antiguas y traían objetos de metal y fragmentos de mosaico, que luego vendían en el mercado del Anillo. Nadie sabía con certeza cuándo había quedado sumergida la ciudad, aunque los archivos del ayuntamiento hablaban de una crecida que duró treinta años.
+
+Frente a la ciudad vieja, en la orilla opuesta de la bahía interior, se alzaba el faro de Arel. El faro era una torre de piedra oscura, construida sobre un promontorio que sobresalía del agua, y su luz se veía desde el Anillo en las noches claras. Entre el faro y la ciudad vieja se extendía un banco de arena que emergía en marea baja y permitía caminar de uno a otro lado. Los pescadores cruzaban el banco con carros ligeros y volvían antes de que la marea cubriera el paso.
+
+=== Pasaje 6: los caminos del agua ===
+
+Al oeste del Anillo, entre la meseta y los diques de tierra, se abría un laberinto de canales secundarios que unían los barrios bajos con el canal principal. El más ancho de aquellos canales nacía junto a la puerta occidental del Anillo y avanzaba hacia el norte en línea recta durante media legua. A su paso cruzaba por debajo de tres puentes de piedra, el último de los cuales había perdido el pretil y solo conservaba los arcos. Desde el puente roto se veía el barrio de las Cúpulas al este y la muralla de la ciudad vieja al oeste, separados por una franja de agua quieta.
+
+Los vecinos de los barrios bajos se desplazaban en barcas de fondo plano, impulsadas con pértigas y cargadas con cestas de verduras. La ruta más corta desde el barrio de las Cúpulas hasta el mercado del Anillo seguía el canal secundario hacia el oeste y luego giraba al sur por el brazo oriental. En ese trayecto había que pasar bajo el puente roto y rodear la isleta del templo antes de llegar a la puerta oriental. Quien no conocía el camino acababa en la laguna interior, rodeado de juncos y sin ninguna salida visible.
+
+=== Pasaje 7: el acueducto del norte ===
+
+Al norte del Anillo, sobre el borde del acantilado, corría un acueducto de piedra que llevaba agua desde los manantiales de la meseta hasta la plaza de la Fuente. El acueducto salía de la puerta norte, seguía la muralla hacia el oeste y luego se internaba en el barrio de las Cúpulas por una arcada de cinco arcos. En el último arco, el agua caía en una cisterna rectangular que abastecía a las casas de los pescadores. Desde la cisterna, una tubería de barro cruzaba el canal principal por debajo del agua y llegaba hasta los diques del sur.
+
+El acueducto quedaba a media legua del faro de Arel y a menos de un cuarto de legua de la ciudad vieja. Los vecinos subían por un sendero de cabras que bordeaba la meseta por el norte y terminaba en la base del primer arco. En lo alto del acueducto había un mirador desde el cual se veían los tres brazos del canal y la laguna interior. Nadie reparaba el acueducto desde hacía años, pero el agua seguía corriendo por sus canales de piedra.

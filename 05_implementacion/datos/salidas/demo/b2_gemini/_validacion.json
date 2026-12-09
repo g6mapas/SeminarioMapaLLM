@@ -1,0 +1,328 @@
+{
+  "DEMO01": {
+    "schema_ok": true,
+    "errores": [],
+    "descartes": [],
+    "avisos": [
+      "span realineado de (14, 25) a (15, 26)",
+      "span realineado de (47, 57) a (59, 68)",
+      "span realineado de (39, 46) a (46, 68)"
+    ],
+    "entidades": 2,
+    "relaciones": 1,
+    "rutas": 0,
+    "error": null,
+    "caracteres_respuesta": 1349
+  },
+  "DEMO02": {
+    "schema_ok": true,
+    "errores": [],
+    "descartes": [],
+    "avisos": [
+      "span realineado de (13, 18) a (14, 19)",
+      "span realineado de (30, 40) a (36, 41)",
+      "span realineado de (0, 9) a (0, 19)"
+    ],
+    "entidades": 2,
+    "relaciones": 1,
+    "rutas": 0,
+    "error": null,
+    "caracteres_respuesta": 1338
+  },
+  "DEMO17": {
+    "schema_ok": true,
+    "errores": [],
+    "descartes": [],
+    "avisos": [],
+    "entidades": 0,
+    "relaciones": 0,
+    "rutas": 0,
+    "error": null,
+    "caracteres_respuesta": 55
+  },
+  "DEMO03": {
+    "schema_ok": true,
+    "errores": [],
+    "descartes": [],
+    "avisos": [
+      "span realineado de (10, 16) a (9, 15)",
+      "span realineado de (23, 27) a (21, 26)",
+      "span realineado de (35, 50) a (37, 44)",
+      "span realineado de (0, 5) a (0, 15)"
+    ],
+    "entidades": 3,
+    "relaciones": 1,
+    "rutas": 0,
+    "error": null,
+    "caracteres_respuesta": 1847
+  },
+  "DEMO04": {
+    "schema_ok": true,
+    "errores": [],
+    "descartes": [],
+    "avisos": [
+      "span realineado de (12, 19) a (13, 20)",
+      "span realineado de (26, 43) a (30, 36)",
+      "span realineado de (51, 61) a (56, 59)",
+      "span realineado de (44, 49) a (47, 59)"
+    ],
+    "entidades": 3,
+    "relaciones": 1,
+    "rutas": 0,
+    "error": null,
+    "caracteres_respuesta": 1747
+  },
+  "DEMO18": {
+    "schema_ok": true,
+    "errores": [],
+    "descartes": [],
+    "avisos": [],
+    "entidades": 0,
+    "relaciones": 0,
+    "rutas": 0,
+    "error": null,
+    "caracteres_respuesta": 55
+  },
+  "DEMO05": {
+    "schema_ok": true,
+    "errores": [],
+    "descartes": [],
+    "avisos": [
+      "span realineado de (18, 24) a (17, 23)",
+      "span realineado de (35, 57) a (37, 43)",
+      "span realineado de (0, 14) a (0, 23)"
+    ],
+    "entidades": 2,
+    "relaciones": 1,
+    "rutas": 0,
+    "error": null,
+    "caracteres_respuesta": 1429
+  },
+  "DEMO06": {
+    "schema_ok": true,
+    "errores": [],
+    "descartes": [],
+    "avisos": [
+      "span realineado de (13, 19) a (17, 23)",
+      "span realineado de (29, 34) a (34, 39)"
+    ],
+    "entidades": 2,
+    "relaciones": 1,
+    "rutas": 0,
+    "error": null,
+    "caracteres_respuesta": 1348
+  },
+  "DEMO19": {
+    "schema_ok": true,
+    "errores": [],
+    "descartes": [],
+    "avisos": [],
+    "entidades": 0,
+    "relaciones": 0,
+    "rutas": 0,
+    "error": null,
+    "caracteres_respuesta": 55
+  },
+  "DEMO07": {
+    "schema_ok": true,
+    "errores": [],
+    "descartes": [],
+    "avisos": [
+      "span realineado de (14, 19) a (20, 25)",
+      "span realineado de (0, 4) a (0, 25)"
+    ],
+    "entidades": 1,
+    "relaciones": 1,
+    "rutas": 0,
+    "error": null,
+    "caracteres_respuesta": 970
+  },
+  "DEMO08": {
+    "schema_ok": true,
+    "errores": [],
+    "descartes": [],
+    "avisos": [
+      "span realineado de (16, 26) a (27, 38)",
+      "span realineado de (43, 49) a (65, 71)",
+      "span realineado de (10, 15) a (18, 38)",
+      "span realineado de (35, 40) a (56, 71)"
+    ],
+    "entidades": 2,
+    "relaciones": 0,
+    "rutas": 1,
+    "error": null,
+    "caracteres_respuesta": 1797
+  },
+  "DEMO20": {
+    "schema_ok": true,
+    "errores": [],
+    "descartes": [],
+    "avisos": [],
+    "entidades": 0,
+    "relaciones": 0,
+    "rutas": 0,
+    "error": null,
+    "caracteres_respuesta": 55
+  },
+  "DEMO09": {
+    "schema_ok": true,
+    "errores": [],
+    "descartes": [],
+    "avisos": [
+      "span realineado de (0, 7) a (0, 17)"
+    ],
+    "entidades": 1,
+    "relaciones": 0,
+    "rutas": 1,
+    "error": null,
+    "caracteres_respuesta": 1092
+  },
+  "DEMO10": {
+    "schema_ok": true,
+    "errores": [],
+    "descartes": [],
+    "avisos": [
+      "span realineado de (36, 48) a (49, 55)",
+      "span realineado de (28, 35) a (37, 44)"
+    ],
+    "entidades": 2,
+    "relaciones": 1,
+    "rutas": 1,
+    "error": null,
+    "caracteres_respuesta": 1981
+  },
+  "DEMO21": {
+    "schema_ok": true,
+    "errores": [],
+    "descartes": [],
+    "avisos": [],
+    "entidades": 0,
+    "relaciones": 0,
+    "rutas": 0,
+    "error": null,
+    "caracteres_respuesta": 55
+  },
+  "DEMO11": {
+    "schema_ok": true,
+    "errores": [],
+    "descartes": [],
+    "avisos": [
+      "span realineado de (14, 25) a (17, 27)",
+      "span realineado de (5, 13) a (5, 27)"
+    ],
+    "entidades": 1,
+    "relaciones": 0,
+    "rutas": 1,
+    "error": null,
+    "caracteres_respuesta": 1093
+  },
+  "DEMO12": {
+    "schema_ok": true,
+    "errores": [],
+    "descartes": [],
+    "avisos": [
+      "span realineado de (23, 29) a (34, 40)",
+      "span realineado de (50, 55) a (62, 68)",
+      "span realineado de (41, 48) a (51, 68)",
+      "span realineado de (15, 22) a (18, 40)"
+    ],
+    "entidades": 2,
+    "relaciones": 1,
+    "rutas": 1,
+    "error": null,
+    "caracteres_respuesta": 1980
+  },
+  "DEMO22": {
+    "schema_ok": true,
+    "errores": [],
+    "descartes": [],
+    "avisos": [],
+    "entidades": 0,
+    "relaciones": 0,
+    "rutas": 0,
+    "error": null,
+    "caracteres_respuesta": 55
+  },
+  "DEMO13": {
+    "schema_ok": true,
+    "errores": [],
+    "descartes": [],
+    "avisos": [
+      "span realineado de (19, 24) a (26, 31)",
+      "span realineado de (41, 48) a (56, 63)",
+      "span realineado de (34, 40) a (42, 63)",
+      "span realineado de (6, 13) a (9, 31)"
+    ],
+    "entidades": 2,
+    "relaciones": 1,
+    "rutas": 1,
+    "error": null,
+    "caracteres_respuesta": 1976
+  },
+  "DEMO14": {
+    "schema_ok": true,
+    "errores": [],
+    "descartes": [],
+    "avisos": [
+      "span realineado de (11, 16) a (13, 18)"
+    ],
+    "entidades": 1,
+    "relaciones": 0,
+    "rutas": 0,
+    "error": null,
+    "caracteres_respuesta": 466
+  },
+  "DEMO23": {
+    "schema_ok": true,
+    "errores": [],
+    "descartes": [],
+    "avisos": [],
+    "entidades": 0,
+    "relaciones": 0,
+    "rutas": 0,
+    "error": null,
+    "caracteres_respuesta": 55
+  },
+  "DEMO15": {
+    "schema_ok": true,
+    "errores": [],
+    "descartes": [],
+    "avisos": [
+      "span realineado de (21, 31) a (33, 44)",
+      "span realineado de (39, 55) a (54, 70)",
+      "span realineado de (67, 76) a (85, 95)",
+      "span realineado de (57, 66) a (72, 95)",
+      "span realineado de (16, 20) a (16, 44)"
+    ],
+    "entidades": 3,
+    "relaciones": 1,
+    "rutas": 1,
+    "error": null,
+    "caracteres_respuesta": 2387
+  },
+  "DEMO16": {
+    "schema_ok": true,
+    "errores": [],
+    "descartes": [],
+    "avisos": [
+      "span realineado de (15, 20) a (16, 22)",
+      "span realineado de (51, 56) a (66, 71)"
+    ],
+    "entidades": 2,
+    "relaciones": 0,
+    "rutas": 1,
+    "error": null,
+    "caracteres_respuesta": 1547
+  },
+  "DEMO24": {
+    "schema_ok": true,
+    "errores": [],
+    "descartes": [],
+    "avisos": [],
+    "entidades": 0,
+    "relaciones": 0,
+    "rutas": 0,
+    "error": null,
+    "caracteres_respuesta": 55
+  }
+}

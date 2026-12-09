@@ -1,0 +1,141 @@
+{
+  "schema_version": "0.2",
+  "doc_id": "P06",
+  "source": {
+    "text_id": "wiki_geografia_chile",
+    "title": "Geografía de Chile",
+    "author": "Wikipedia en español",
+    "year": null,
+    "language": "es",
+    "genre": "geographic",
+    "reference_frame": "absolute",
+    "spatial_mode": "geographic",
+    "license": "CC BY-SA 4.0",
+    "url": "https://es.wikipedia.org/wiki/Geograf%C3%ADa_de_Chile"
+  },
+  "status": "ok",
+  "entities": [
+    {
+      "id": "ent_001",
+      "spans": [
+        {
+          "start": 45,
+          "end": 54,
+          "kind": "direct",
+          "text": "el límite"
+        }
+      ],
+      "head": "límite",
+      "surface_forms": [
+        "el límite"
+      ],
+      "type": "BOUNDARY",
+      "subtype": null,
+      "place_class": "unknown",
+      "mention_type": "literal",
+      "named": false,
+      "geometry_type": "line",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.6,
+      "notes": null
+    },
+    {
+      "id": "ent_002",
+      "spans": [
+        {
+          "start": 73,
+          "end": 77,
+          "kind": "direct",
+          "text": "país"
+        }
+      ],
+      "head": "país",
+      "surface_forms": [
+        "país"
+      ],
+      "type": "GPE",
+      "subtype": null,
+      "place_class": "unknown",
+      "mention_type": "literal",
+      "named": false,
+      "geometry_type": "polygon",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.6,
+      "notes": null
+    },
+    {
+      "id": "ent_003",
+      "spans": [
+        {
+          "start": 140,
+          "end": 144,
+          "kind": "direct",
+          "text": "país"
+        }
+      ],
+      "head": "país",
+      "surface_forms": [
+        "país"
+      ],
+      "type": "GPE",
+      "subtype": null,
+      "place_class": "unknown",
+      "mention_type": "literal",
+      "named": false,
+      "geometry_type": "polygon",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.6,
+      "notes": null
+    }
+  ],
+  "relations": [
+    {
+      "id": "rel_001",
+      "source": "ent_003",
+      "target": "ent_001",
+      "predicate": "between",
+      "category": "topology",
+      "value": null,
+      "unit": null,
+      "distance_type": null,
+      "frame": "absolute",
+      "polarity": "positive",
+      "modality": "asserted",
+      "explicit": true,
+      "evidence": [
+        {
+          "start": 39,
+          "end": 77,
+          "text": "entre el límite septentrional del país"
+        }
+      ],
+      "confidence": 0.55,
+      "notes": null,
+      "targets": [
+        "ent_002"
+      ]
+    }
+  ],
+  "routes": [],
+  "events": [],
+  "uncertainty": {
+    "level": "unknown",
+    "sources": [],
+    "notes": null
+  },
+  "metadata": {
+    "annotator": "b0_reglas",
+    "extractor": "b0_reglas",
+    "model": null,
+    "timestamp": "2026-12-09T23:36:22Z",
+    "iteration": 0,
+    "warnings": [],
+    "history_ref": null
+  }
+}

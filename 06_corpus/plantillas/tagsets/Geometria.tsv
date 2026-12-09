@@ -1,0 +1,5 @@
+Geometria	Geometría esperada de la entidad; no implica coordenadas
+es
+point	Punto: ciudad, castillo, posada, montaña.
+line	Línea: río, camino, frontera, costa.
+polygon	Área: bosque, valle, región, reino, mar.

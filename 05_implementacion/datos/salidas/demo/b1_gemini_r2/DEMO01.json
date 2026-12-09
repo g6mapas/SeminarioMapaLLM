@@ -1,0 +1,121 @@
+{
+  "schema_version": "0.2",
+  "doc_id": "DEMO01",
+  "source": {
+    "text_id": "demo_mapa_tomas",
+    "title": "El mapa de Tomás",
+    "author": "Seminario Mapa LLM",
+    "year": 2026,
+    "language": "es",
+    "genre": "fictional",
+    "reference_frame": "mixed",
+    "spatial_mode": "geographic",
+    "license": "CC BY 4.0",
+    "url": null
+  },
+  "status": "ok",
+  "entities": [
+    {
+      "id": "ent_001",
+      "spans": [
+        {
+          "start": 15,
+          "end": 26,
+          "kind": "direct",
+          "text": "Villa Roble"
+        }
+      ],
+      "head": "Villa Roble",
+      "surface_forms": [
+        "Villa Roble"
+      ],
+      "type": "GPE",
+      "subtype": "pueblo",
+      "place_class": "unknown",
+      "mention_type": "literal",
+      "named": true,
+      "geometry_type": "point",
+      "referent": null,
+      "position": null,
+      "attributes": {
+        "size": "pequeño"
+      },
+      "confidence": 1.0,
+      "notes": null
+    },
+    {
+      "id": "ent_002",
+      "spans": [
+        {
+          "start": 59,
+          "end": 68,
+          "kind": "direct",
+          "text": "río Claro"
+        }
+      ],
+      "head": "río",
+      "surface_forms": [
+        "río"
+      ],
+      "type": "LOCATION",
+      "subtype": "río",
+      "place_class": "unknown",
+      "mention_type": "literal",
+      "named": true,
+      "geometry_type": "line",
+      "referent": null,
+      "position": null,
+      "attributes": {
+        "name": "Claro"
+      },
+      "confidence": 1.0,
+      "notes": null
+    }
+  ],
+  "relations": [
+    {
+      "id": "rel_001",
+      "source": "ent_001",
+      "target": "ent_002",
+      "predicate": "north_of",
+      "category": "direction",
+      "value": null,
+      "unit": null,
+      "distance_type": null,
+      "frame": "absolute",
+      "polarity": "positive",
+      "modality": "asserted",
+      "explicit": true,
+      "evidence": [
+        {
+          "start": 46,
+          "end": 68,
+          "kind": "direct",
+          "text": "al norte del río Claro"
+        }
+      ],
+      "confidence": 1.0,
+      "notes": null
+    }
+  ],
+  "routes": [],
+  "events": [],
+  "uncertainty": {
+    "level": "unknown",
+    "sources": [],
+    "notes": null
+  },
+  "metadata": {
+    "annotator": "b1_zero_shot",
+    "extractor": "b1_zero_shot",
+    "model": "gemini-3.1-flash-lite",
+    "timestamp": "2026-11-18T00:36:55Z",
+    "iteration": 0,
+    "warnings": [
+      "span realineado de (14, 24) a (15, 26)",
+      "span realineado de (47, 51) a (59, 68)",
+      "span realineado de (37, 43) a (46, 68)"
+    ],
+    "history_ref": null
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "sistema": "b0_reglas",
+  "oraciones": 50,
+  "gazetteer": "D:\\Equipo\\Documents\\SeminarioMapaLLM\\05_implementacion\\baselines\\gazetteer.json",
+  "totales": {
+    "entidades": 109,
+    "relaciones": 18,
+    "rutas": 23,
+    "invalidos": 0
+  },
+  "schema_ok": true
+}

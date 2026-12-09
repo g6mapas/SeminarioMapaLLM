@@ -1,0 +1,64 @@
+{
+  "schema_version": "0.2",
+  "doc_id": "DEMO14",
+  "source": {
+    "text_id": "demo_mapa_tomas",
+    "title": "El mapa de Tomás",
+    "author": "Seminario Mapa LLM",
+    "year": 2026,
+    "language": "es",
+    "genre": "fictional",
+    "reference_frame": "mixed",
+    "spatial_mode": "geographic",
+    "license": "CC BY 4.0",
+    "url": null
+  },
+  "status": "ok",
+  "entities": [
+    {
+      "id": "ent_001",
+      "spans": [
+        {
+          "start": 10,
+          "end": 18,
+          "kind": "direct",
+          "text": "la cueva"
+        }
+      ],
+      "head": "cueva",
+      "surface_forms": [
+        "cueva"
+      ],
+      "type": "LOCATION",
+      "subtype": null,
+      "place_class": "unknown",
+      "mention_type": "literal",
+      "named": false,
+      "geometry_type": "point",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 1.0,
+      "notes": null
+    }
+  ],
+  "relations": [],
+  "routes": [],
+  "events": [],
+  "uncertainty": {
+    "level": "unknown",
+    "sources": [],
+    "notes": null
+  },
+  "metadata": {
+    "annotator": "b2_few_shot",
+    "extractor": "b2_few_shot",
+    "model": "gemini-3.1-flash-lite",
+    "timestamp": "2026-11-18T00:45:02Z",
+    "iteration": 0,
+    "warnings": [
+      "span realineado de (11, 16) a (13, 18)"
+    ],
+    "history_ref": null
+  }
+}

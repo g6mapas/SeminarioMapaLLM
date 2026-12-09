@@ -1,0 +1,21 @@
+{
+  "sistema": "b2_few_shot",
+  "modo": "few-shot",
+  "proveedor": "gemini",
+  "modelo": "gemini-3.1-flash-lite",
+  "oraciones_entrada": "D:\\Equipo\\Documents\\SeminarioMapaLLM\\06_corpus\\demo\\oraciones_demo.jsonl",
+  "fecha": "2026-11-18T00:45:27Z",
+  "duracion_segundos": 168.41,
+  "totales": {
+    "oraciones": 24,
+    "procesadas": 24,
+    "omitidas": 0,
+    "invalidas": 0,
+    "errores": 0,
+    "entidades": 31,
+    "relaciones": 11,
+    "rutas": 8
+  },
+  "errores": [],
+  "cache": "D:\\Equipo\\Documents\\SeminarioMapaLLM\\05_implementacion\\datos\\cache\\b2_few_shot.json"
+}

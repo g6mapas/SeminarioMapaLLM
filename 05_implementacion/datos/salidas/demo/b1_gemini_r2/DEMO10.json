@@ -1,0 +1,150 @@
+{
+  "schema_version": "0.2",
+  "doc_id": "DEMO10",
+  "source": {
+    "text_id": "demo_mapa_tomas",
+    "title": "El mapa de Tomás",
+    "author": "Seminario Mapa LLM",
+    "year": 2026,
+    "language": "es",
+    "genre": "fictional",
+    "reference_frame": "mixed",
+    "spatial_mode": "geographic",
+    "license": "CC BY 4.0",
+    "url": null
+  },
+  "status": "ok",
+  "entities": [
+    {
+      "id": "ent_001",
+      "spans": [
+        {
+          "start": 13,
+          "end": 18,
+          "kind": "direct",
+          "text": "roble"
+        }
+      ],
+      "head": "roble",
+      "surface_forms": [
+        "roble"
+      ],
+      "type": "LANDMARK",
+      "subtype": "tree",
+      "place_class": "unknown",
+      "mention_type": "literal",
+      "named": false,
+      "geometry_type": "point",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 1.0,
+      "notes": null
+    },
+    {
+      "id": "ent_002",
+      "spans": [
+        {
+          "start": 45,
+          "end": 62,
+          "kind": "direct",
+          "text": "una piedra blanca"
+        }
+      ],
+      "head": "piedra blanca",
+      "surface_forms": [
+        "piedra blanca"
+      ],
+      "type": "LANDMARK",
+      "subtype": "stone",
+      "place_class": "unknown",
+      "mention_type": "literal",
+      "named": false,
+      "geometry_type": "point",
+      "referent": null,
+      "position": null,
+      "attributes": {
+        "color": "blanca"
+      },
+      "confidence": 1.0,
+      "notes": null
+    }
+  ],
+  "relations": [
+    {
+      "id": "rel_001",
+      "source": "ent_002",
+      "target": "ent_002",
+      "predicate": "adjacent_to",
+      "category": "topology",
+      "value": null,
+      "unit": null,
+      "distance_type": null,
+      "frame": "absolute",
+      "polarity": "positive",
+      "modality": "asserted",
+      "explicit": true,
+      "evidence": [
+        {
+          "start": 37,
+          "end": 62,
+          "kind": "direct",
+          "text": "junto a una piedra blanca"
+        }
+      ],
+      "confidence": 1.0,
+      "notes": "La manzana se coloca junto a la piedra."
+    }
+  ],
+  "routes": [
+    {
+      "id": "route_001",
+      "actor": "protagonista",
+      "actor_entity": null,
+      "steps": [
+        {
+          "order": 1,
+          "action": "arrive",
+          "landmark": "ent_001",
+          "path": null,
+          "explicit": true,
+          "evidence": [
+            {
+              "start": 0,
+              "end": 9,
+              "kind": "direct",
+              "text": "Al llegar"
+            }
+          ],
+          "notes": null
+        }
+      ],
+      "origin": null,
+      "destination": "ent_001",
+      "direction": null,
+      "distance_total": null,
+      "distance_unit": null,
+      "means": "unknown",
+      "confidence": 1.0,
+      "notes": null
+    }
+  ],
+  "events": [],
+  "uncertainty": {
+    "level": "unknown",
+    "sources": [],
+    "notes": null
+  },
+  "metadata": {
+    "annotator": "b1_zero_shot",
+    "extractor": "b1_zero_shot",
+    "model": "gemini-3.1-flash-lite",
+    "timestamp": "2026-11-18T00:41:00Z",
+    "iteration": 0,
+    "warnings": [
+      "span realineado de (35, 48) a (49, 62)",
+      "span realineado de (28, 32) a (37, 62)"
+    ],
+    "history_ref": null
+  }
+}

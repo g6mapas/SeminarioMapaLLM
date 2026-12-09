@@ -1,0 +1,178 @@
+{
+  "schema_version": "0.2",
+  "doc_id": "ejemplo_ruta",
+  "source": {
+    "text_id": "ejemplo_ruta",
+    "title": null,
+    "author": null,
+    "year": null,
+    "language": "es",
+    "genre": "mixed",
+    "reference_frame": "mixed",
+    "spatial_mode": "mixed",
+    "license": null,
+    "url": null
+  },
+  "status": "ok",
+  "entities": [
+    {
+      "id": "ent_001",
+      "spans": [
+        {
+          "start": 25,
+          "end": 33,
+          "kind": "direct",
+          "text": "la aldea"
+        }
+      ],
+      "head": "aldea",
+      "surface_forms": [
+        "la aldea"
+      ],
+      "type": "LOCATION",
+      "subtype": null,
+      "place_class": "unknown",
+      "mention_type": "literal",
+      "named": false,
+      "geometry_type": "point",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.9,
+      "notes": null
+    },
+    {
+      "id": "ent_002",
+      "spans": [
+        {
+          "start": 41,
+          "end": 50,
+          "kind": "direct",
+          "text": "el bosque"
+        }
+      ],
+      "head": "bosque",
+      "surface_forms": [
+        "el bosque"
+      ],
+      "type": "LOCATION",
+      "subtype": null,
+      "place_class": "unknown",
+      "mention_type": "literal",
+      "named": false,
+      "geometry_type": "polygon",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.9,
+      "notes": null
+    },
+    {
+      "id": "ent_003",
+      "spans": [
+        {
+          "start": 62,
+          "end": 70,
+          "kind": "direct",
+          "text": "castillo"
+        }
+      ],
+      "head": "castillo",
+      "surface_forms": [
+        "castillo"
+      ],
+      "type": "FACILITY",
+      "subtype": null,
+      "place_class": "unknown",
+      "mention_type": "literal",
+      "named": false,
+      "geometry_type": "point",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.9,
+      "notes": null
+    }
+  ],
+  "relations": [],
+  "routes": [
+    {
+      "id": "route_001",
+      "actor": "protagonista",
+      "actor_entity": null,
+      "steps": [
+        {
+          "order": 1,
+          "action": "depart",
+          "landmark": "ent_001",
+          "path": null,
+          "explicit": true,
+          "evidence": [
+            {
+              "start": 16,
+              "end": 33,
+              "kind": "direct",
+              "text": "salió de la aldea"
+            }
+          ],
+          "notes": null
+        },
+        {
+          "order": 2,
+          "action": "pass_through",
+          "landmark": "ent_002",
+          "path": null,
+          "explicit": true,
+          "evidence": [
+            {
+              "start": 35,
+              "end": 50,
+              "kind": "direct",
+              "text": "cruzó el bosque"
+            }
+          ],
+          "notes": "Cruzó un área: se usa pass_through, no cross."
+        },
+        {
+          "order": 3,
+          "action": "arrive",
+          "landmark": "ent_003",
+          "path": null,
+          "explicit": true,
+          "evidence": [
+            {
+              "start": 53,
+              "end": 70,
+              "kind": "direct",
+              "text": "llegó al castillo"
+            }
+          ],
+          "notes": null
+        }
+      ],
+      "origin": "ent_001",
+      "destination": "ent_003",
+      "direction": null,
+      "distance_total": null,
+      "distance_unit": null,
+      "means": "walk",
+      "confidence": 0.9,
+      "notes": null
+    }
+  ],
+  "events": [],
+  "uncertainty": {
+    "level": "unknown",
+    "sources": [],
+    "notes": null
+  },
+  "metadata": {
+    "annotator": "prueba",
+    "extractor": "convertir_incepcion.py",
+    "model": null,
+    "timestamp": "2026-11-11T01:34:02Z",
+    "iteration": 0,
+    "warnings": [],
+    "history_ref": null
+  }
+}

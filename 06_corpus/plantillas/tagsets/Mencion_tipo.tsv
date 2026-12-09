@@ -1,0 +1,6 @@
+Mencion_tipo	Tipo de mención espacial
+es
+literal	Designa un lugar y debe anclarse.
+associative	Metonimia, gentilicio o institución; no es una ubicación.
+deictic	Depende de un antecedente discursivo: allí, más arriba, al otro lado.
+generic	Clase de lugar sin referente específico en el discurso.

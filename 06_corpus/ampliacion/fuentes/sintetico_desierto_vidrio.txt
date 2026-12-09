@@ -1,0 +1,39 @@
+Texto ficticio escrito para el proyecto SeminarioMapaLLM.
+Licencia: CC BY 4.0. Autor: Proyecto SeminarioMapaLLM (2026).
+No reproduce obras protegidas; se usa para el estrato S3 (ficción y mundo inventado).
+
+=== Pasaje 1: el borde del desierto ===
+
+El desierto de Vidrio comenzaba al sur de la ciudad de Kadar, más allá de la última acequia de los huertos. La arena del desierto no era amarilla sino gris, y brillaba al sol como una lámina de cristal molido. Los habitantes de Kadar decían que el desierto se había formado cuando un lago interior se secó de golpe, dejando tras de sí una costra de sales y sílice. Fuera cual fuese su origen, el desierto no tenía caminos estables: el viento borraba las huellas y cambiaba las dunas de un día para otro.
+
+La única ruta segura salía de Kadar por la puerta sur y seguía una línea de pozos separados por una jornada de marcha. El primer pozo quedaba a media legua de la ciudad, junto a una torre de vigilancia abandonada. El segundo pozo se encontraba a una jornada del primero, al pie de una duna alta y oscura que servía de referencia a los caravaneros. Entre el segundo y el tercer pozo no había ninguna referencia, y los viajeros debían orientarse por el sol y por las estrellas.
+
+=== Pasaje 2: la travesía de la caravana ===
+
+La caravana salió de Kadar al amanecer, con doce camellos y tres guías. Avanzó hacia el sur durante seis horas y acampó junto al primer pozo, a la sombra de la torre abandonada. Al día siguiente reanudó la marcha antes del alba y llegó al segundo pozo al caer la tarde. Desde allí se veía hacia el este una franja brillante que parecía agua, pero los guías advirtieron que era un espejismo y que no había que desviarse. La franja se movía con el viento y desaparecía cuando el sol bajaba.
+
+Al tercer día la caravana dejó el segundo pozo y se internó en la parte más dura del desierto. El terreno subía en una pendiente suave hasta una cresta de arena compacta, desde donde se dominaba un amplio valle de dunas. En el centro del valle se alzaba una formación de roca negra con forma de mesa, llamada la Mesa del Cuervo. Los guías explicaron que la Mesa del Cuervo quedaba a mitad de camino entre el segundo y el tercer pozo, y que era el único punto donde se podía descansar sin riesgo de que la arena cubriera el campamento.
+
+=== Pasaje 3: el tercer pozo ===
+
+El tercer pozo se encontraba al sur de la Mesa del Cuervo, en una depresión rodeada de dunas bajas. El agua era escasa y salobre, y había que bajarla con una cuerda de veinte brazas. Junto al pozo crecían tres palmeras raquíticas y un arbusto espinoso que los camellos evitaban. A un lado del pozo se veían los restos de un campamento antiguo: círculos de piedras, huesos de animales y una vasija rota. Los guías no se detenían más de una noche en aquel lugar, porque decían que el pozo se secaba sin aviso.
+
+Desde el tercer pozo, la ruta se dividía en dos ramales. El ramal occidental llevaba a las minas de sal de Tarn, a tres jornadas de distancia, y el oriental conducía al oasis de Kesh, a dos jornadas. Los dos ramales se reunían en el paso de la Grieta, una hendidura estrecha entre dos paredes de roca que marcaba la salida del desierto. La Grieta quedaba a una jornada del tercer pozo y solo era transitable de día, porque de noche el viento soplaba por el paso con fuerza suficiente para derribar a un hombre.
+
+=== Pasaje 4: el oasis de Kesh ===
+
+El oasis de Kesh se extendía alrededor de una laguna de agua dulce, en medio de una llanura de arena rojiza. La laguna tenía forma de media luna y estaba rodeada de palmeras, tamariscos y huertos de dátiles. En la orilla norte se encontraba la aldea, con sus casas de adobe y su mezquita de minarete bajo. En la orilla sur solo había una hilera de tiendas de campaña, ocupadas por los pastores que bajaban de las colinas en invierno. Entre la aldea y las tiendas cruzaba una barca de fondo plano, que los niños manejaban con una pértiga.
+
+Al este de la laguna, el terreno se elevaba hacia una meseta de piedra arenisca. En lo alto de la meseta había un fuerte abandonado, desde el cual se veía el desierto de Vidrio hasta donde alcanzaba la vista. El fuerte tenía una sola puerta, orientada hacia el oasis, y sus muros estaban semienterrados por la arena. Los habitantes de Kesh subían al fuerte en las fiestas y encendían hogueras en las almenas, para que los viajeros perdidos pudieran orientarse desde lejos.
+
+=== Pasaje 5: el paso de la Grieta ===
+
+El paso de la Grieta era una hendidura de menos de dos metros de ancho, abierta entre dos paredes de roca que se elevaban a más de treinta metros. La entrada norte daba al valle de dunas, y la salida sur se abría sobre una llanura de grava que descendía hasta el mar. En el centro del paso había un estrechamiento donde dos personas no podían cruzarse sin apartarse de lado. El suelo estaba cubierto de guijarros sueltos y de marcas dejadas por las caravanas que habían pasado antes.
+
+Al otro lado de la Grieta, la llanura de grava se prolongaba hacia el sur durante dos jornadas hasta la costa. En la costa se encontraba el puerto de Tarn, construido sobre una bahía protegida por un espigón de piedra. Desde el puerto se veían las minas de sal, que se extendían hacia el oeste en una serie de terrazas blancas junto al mar. Los caravaneros que lograban cruzar la Grieta descansaban en Tarn antes de regresar a Kadar por la misma ruta, o de embarcar hacia el norte siguiendo la costa.
+
+=== Pasaje 6: la ruta de la sal ===
+
+La ruta de la sal unía el puerto de Tarn con las minas que se extendían al oeste, a lo largo de la costa. El camino salía del puerto por la puerta occidental, bordeaba la bahía y luego subía por una pendiente de grava hasta la primera terraza. Las terrazas se sucedían de este a oeste en hileras paralelas, separadas por muros de piedra seca y unidas por escaleras talladas en la roca. En la terraza más alta se alzaba una torre de vigilancia desde la cual se dominaba todo el litoral.
+
+Al norte de las minas, la costa se cerraba en un acantilado que caía a plomo sobre el mar. El camino rodeaba el acantilado por el interior, siguiendo un sendero que se internaba en una garganta estrecha. En el fondo de la garganta corría un arroyo salado que desembocaba en una cala oculta, frente a la cual había un embarcadero de piedra. Desde el embarcadero, las barcas cargadas de sal partían hacia el norte y bordeaban la costa hasta el puerto de Tarn.

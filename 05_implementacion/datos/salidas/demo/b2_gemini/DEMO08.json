@@ -1,0 +1,141 @@
+{
+  "schema_version": "0.2",
+  "doc_id": "DEMO08",
+  "source": {
+    "text_id": "demo_mapa_tomas",
+    "title": "El mapa de Tomás",
+    "author": "Seminario Mapa LLM",
+    "year": 2026,
+    "language": "es",
+    "genre": "fictional",
+    "reference_frame": "mixed",
+    "spatial_mode": "geographic",
+    "license": "CC BY 4.0",
+    "url": null
+  },
+  "status": "ok",
+  "entities": [
+    {
+      "id": "ent_001",
+      "spans": [
+        {
+          "start": 27,
+          "end": 38,
+          "kind": "direct",
+          "text": "Villa Roble"
+        }
+      ],
+      "head": "Villa Roble",
+      "surface_forms": [
+        "Villa Roble"
+      ],
+      "type": "GPE",
+      "subtype": null,
+      "place_class": "unknown",
+      "mention_type": "literal",
+      "named": true,
+      "geometry_type": "point",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 1.0,
+      "notes": null
+    },
+    {
+      "id": "ent_002",
+      "spans": [
+        {
+          "start": 62,
+          "end": 71,
+          "kind": "direct",
+          "text": "el puente"
+        }
+      ],
+      "head": "puente",
+      "surface_forms": [
+        "puente"
+      ],
+      "type": "FACILITY",
+      "subtype": null,
+      "place_class": "unknown",
+      "mention_type": "literal",
+      "named": false,
+      "geometry_type": "point",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 1.0,
+      "notes": null
+    }
+  ],
+  "relations": [],
+  "routes": [
+    {
+      "id": "route_001",
+      "actor": "Tomás",
+      "actor_entity": null,
+      "steps": [
+        {
+          "order": 1,
+          "action": "depart",
+          "landmark": "ent_001",
+          "path": null,
+          "explicit": true,
+          "evidence": [
+            {
+              "start": 18,
+              "end": 38,
+              "kind": "direct",
+              "text": "salió de Villa Roble"
+            }
+          ],
+          "notes": null
+        },
+        {
+          "order": 2,
+          "action": "cross",
+          "landmark": "ent_002",
+          "path": null,
+          "explicit": true,
+          "evidence": [
+            {
+              "start": 56,
+              "end": 71,
+              "kind": "direct",
+              "text": "cruzó el puente"
+            }
+          ],
+          "notes": null
+        }
+      ],
+      "origin": "ent_001",
+      "destination": null,
+      "direction": null,
+      "distance_total": null,
+      "distance_unit": null,
+      "means": "unknown",
+      "confidence": 1.0,
+      "notes": null
+    }
+  ],
+  "events": [],
+  "uncertainty": {
+    "level": "unknown",
+    "sources": [],
+    "notes": null
+  },
+  "metadata": {
+    "annotator": "b2_few_shot",
+    "extractor": "b2_few_shot",
+    "model": "gemini-3.1-flash-lite",
+    "timestamp": "2026-11-18T00:44:02Z",
+    "iteration": 0,
+    "warnings": [
+      "span realineado de (16, 26) a (27, 38)",
+      "span realineado de (43, 49) a (65, 71)",
+      "span realineado de (10, 15) a (18, 38)",
+      "span realineado de (35, 40) a (56, 71)"
+    ],
+    "history_ref": null
+  }
+}

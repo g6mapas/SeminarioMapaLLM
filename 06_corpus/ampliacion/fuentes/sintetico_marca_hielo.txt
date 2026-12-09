@@ -1,0 +1,39 @@
+Texto ficticio escrito para el proyecto SeminarioMapaLLM.
+Licencia: CC BY 4.0. Autor: Proyecto SeminarioMapaLLM (2026).
+No reproduce obras protegidas; se usa para el estrato S3 (ficción y mundo inventado).
+
+=== Pasaje 1: los límites de la Marca ===
+
+La Marca de Hielo limitaba al norte con el reino de Thal y al este con las montañas de Cristal, una cordillera que se alzaba como un muro blanco sobre la llanura. La frontera occidental seguía el curso del río Lento hasta su desembocadura en el mar de Ceniza. Al sur, la Marca terminaba en un bosque de pinos negros que nadie había cartografiado por completo. Los guardianes de la frontera llamaban a ese bosque el Borde, y decían que más allá no había caminos ni nombres.
+
+El paso principal hacia Thal era el desfiladero de la Puerta, una garganta estrecha abierta entre dos picos de la cordillera. El desfiladero empezaba en el fuerte de Escarcha, en el extremo oriental de la Marca, y terminaba en el valle de Thal tras dos días de marcha. En invierno la nieve cerraba el paso durante semanas, y entonces los mensajeros debían rodear la cordillera por el sur, siguiendo el río Lento hasta el vado de Piedra.
+
+=== Pasaje 2: el fuerte de Escarcha ===
+
+El fuerte de Escarcha se levantaba sobre una meseta de roca gris, a media legua del desfiladero de la Puerta. Sus muros formaban un cuadrado irregular y se apoyaban en tres torres, una al norte, otra al este y la tercera al sur. La puerta principal miraba hacia el camino del valle, y detrás de ella se abría un patio de piedra con un pozo en el centro. Desde la torre norte se dominaba la entrada del desfiladero, y desde la torre sur se veía el río Lento perdiéndose en la llanura.
+
+Al pie de la meseta se extendía la aldea de Escarcha, un conjunto de casas de madera agrupadas a ambos lados del camino. La aldea quedaba dentro del recinto de empalizadas, aunque las casas más nuevas se habían construido fuera, junto al arroyo que bajaba de la montaña. El arroyo cruzaba la aldea de oeste a este y desembocaba en el río Lento, a una hora de camino del fuerte. En primavera el deshielo crecía el cauce y cortaba el paso hacia las casas del otro lado.
+
+=== Pasaje 3: la ruta de los guardianes ===
+
+La ruta de los guardianes unía el fuerte de Escarcha con la torre de la Frontera, situada al oeste, en la orilla misma del río Lento. El camino salía por la puerta sur del fuerte, bajaba la meseta en zigzag y luego seguía el arroyo hasta su confluencia con el río. Desde allí continuaba hacia el oeste por una calzada de piedra que había sido construida antes de la fundación de la Marca. A lo largo de la calzada se sucedían siete hitos de hierro, uno por cada legua recorrida.
+
+El primer hito se alzaba junto a un puente de madera que cruzaba el arroyo, y el cuarto marcaba el desvío hacia una cantera abandonada. Entre el quinto y el sexto hito el camino bordeaba una laguna salada, cuyas aguas no se helaban ni en pleno invierno. El séptimo hito quedaba a la vista de la torre de la Frontera, frente a la curva donde el río Lento giraba hacia el sur. Los guardianes recorrían la ruta en tres días, con una parada en la cantera para revisar el paso de los mercaderes.
+
+=== Pasaje 4: el valle de Thal ===
+
+Al otro lado del desfiladero, el valle de Thal se abría en una hondonada verde rodeada de montañas. El río Claro nacía en los glaciares del norte y atravesaba el valle de norte a sur, dividiéndolo en dos mitades desiguales. En la orilla oriental se encontraba la ciudad de Thal, con su mercado junto al puente viejo y su catedral sobre una colina baja. En la orilla occidental solo había aldeas dispersas, separadas por campos de centeno y muros de piedra seca.
+
+La ciudad de Thal estaba rodeada por una muralla de tres puertas. La puerta del norte daba al camino de los glaciares, la del sur conducía al bosque de Ceniza y la del este se abría frente al puente viejo. Desde la catedral se veía el desfiladero de la Puerta como una línea oscura entre dos picos, y en los días claros se distinguía el humo del fuerte de Escarcha. Los viajeros que llegaban desde la Marca entraban por la puerta del este y dejaban sus caballos en las caballerizas del mercado.
+
+=== Pasaje 5: la frontera sur ===
+
+La frontera sur de la Marca era la menos vigilada y la más temida. El bosque de pinos negros empezaba a una jornada del fuerte de Escarcha y se extendía hacia el oeste hasta perderse de vista. Dentro del bosque no había caminos marcados, solo senderos abiertos por los leñadores y borrados por la maleza cada año. Los guardianes habían levantado tres torres de madera en el borde del bosque, pero solo la primera seguía habitada.
+
+La primera torre, llamada el Puesto, se encontraba al final de un camino de tierra que salía del fuerte y rodeaba la laguna salada por el norte. Desde el Puesto hasta la segunda torre había media jornada de marcha entre pinos, siguiendo las marcas azules que los leñadores pintaban en los troncos. La segunda torre estaba abandonada y la tercera se había hundido en un pantano que avanzaba lentamente hacia el este. Más allá de la tercera torre, el bosque se cerraba sobre sí mismo y no quedaba ninguna referencia visible.
+
+=== Pasaje 6: el vado de Piedra ===
+
+El vado de Piedra quedaba al sur del fuerte de Escarcha, donde el río Lento se ensanchaba y perdía profundidad. El camino hasta el vado salía por la puerta sur, bordeaba la laguna salada por el oeste y descendía hasta la orilla en menos de una jornada. En el centro del río había un banco de grava que dividía la corriente en dos brazos, y los carros cruzaban por el brazo más somero. Al otro lado del vado, el camino se dividía en dos ramales que se internaban en la llanura.
+
+El ramal del norte llevaba a las minas de hierro, a dos jornadas del vado, y el del sur conducía al bosque de Ceniza. Los dos ramales volvían a encontrarse junto a una venta de piedra, a media legua del río, donde los viajeros cambiaban caballos. La venta se alzaba frente a un pozo de agua dulce y estaba rodeada por un muro bajo que la protegía de los vientos. Desde la venta se veía el desfiladero de la Puerta como una grieta blanca entre las montañas.

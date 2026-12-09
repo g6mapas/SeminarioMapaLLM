@@ -1,0 +1,197 @@
+{
+  "schema_version": "0.2",
+  "doc_id": "P03",
+  "source": {
+    "text_id": "wiki_biobio",
+    "title": "Río Biobío",
+    "author": "Wikipedia en español",
+    "year": null,
+    "language": "es",
+    "genre": "geographic",
+    "reference_frame": "absolute",
+    "spatial_mode": "geographic",
+    "license": "CC BY-SA 4.0",
+    "url": "https://es.wikipedia.org/wiki/R%C3%ADo_Biob%C3%ADo"
+  },
+  "status": "ok",
+  "entities": [
+    {
+      "id": "ent_001",
+      "spans": [
+        {
+          "start": 20,
+          "end": 28,
+          "kind": "direct",
+          "text": "Curalaba"
+        }
+      ],
+      "head": "Curalaba",
+      "surface_forms": [
+        "Curalaba"
+      ],
+      "type": "LOCATION",
+      "subtype": null,
+      "place_class": "historical",
+      "mention_type": "literal",
+      "named": true,
+      "geometry_type": "point",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.8,
+      "notes": null
+    },
+    {
+      "id": "ent_002",
+      "spans": [
+        {
+          "start": 69,
+          "end": 75,
+          "kind": "direct",
+          "text": "Arauco"
+        }
+      ],
+      "head": "Arauco",
+      "surface_forms": [
+        "Arauco"
+      ],
+      "type": "REGION",
+      "subtype": null,
+      "place_class": "historical",
+      "mention_type": "literal",
+      "named": true,
+      "geometry_type": "polygon",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.8,
+      "notes": null
+    },
+    {
+      "id": "ent_003",
+      "spans": [
+        {
+          "start": 143,
+          "end": 148,
+          "kind": "direct",
+          "text": "Chile"
+        }
+      ],
+      "head": "Chile",
+      "surface_forms": [
+        "Chile"
+      ],
+      "type": "GPE",
+      "subtype": null,
+      "place_class": "real",
+      "mention_type": "literal",
+      "named": true,
+      "geometry_type": "polygon",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.8,
+      "notes": null
+    },
+    {
+      "id": "ent_004",
+      "spans": [
+        {
+          "start": 161,
+          "end": 170,
+          "kind": "direct",
+          "text": "el Biobío"
+        }
+      ],
+      "head": "Biobío",
+      "surface_forms": [
+        "el Biobío"
+      ],
+      "type": "LOCATION",
+      "subtype": null,
+      "place_class": "real",
+      "mention_type": "literal",
+      "named": true,
+      "geometry_type": "line",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.8,
+      "notes": null
+    },
+    {
+      "id": "ent_005",
+      "spans": [
+        {
+          "start": 187,
+          "end": 196,
+          "kind": "direct",
+          "text": "el límite"
+        }
+      ],
+      "head": "límite",
+      "surface_forms": [
+        "el límite"
+      ],
+      "type": "BOUNDARY",
+      "subtype": null,
+      "place_class": "unknown",
+      "mention_type": "literal",
+      "named": false,
+      "geometry_type": "line",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.6,
+      "notes": null
+    }
+  ],
+  "relations": [],
+  "routes": [
+    {
+      "id": "route_001",
+      "actor": "Guerra",
+      "actor_entity": null,
+      "steps": [
+        {
+          "order": 1,
+          "action": "stop",
+          "landmark": "ent_004",
+          "path": null,
+          "explicit": true,
+          "evidence": [
+            {
+              "start": 149,
+              "end": 158,
+              "text": "se detuvo"
+            }
+          ],
+          "notes": null
+        }
+      ],
+      "origin": null,
+      "destination": null,
+      "direction": "south",
+      "distance_total": null,
+      "distance_unit": null,
+      "means": "unknown",
+      "confidence": 0.5,
+      "notes": null
+    }
+  ],
+  "events": [],
+  "uncertainty": {
+    "level": "unknown",
+    "sources": [],
+    "notes": null
+  },
+  "metadata": {
+    "annotator": "b0_reglas",
+    "extractor": "b0_reglas",
+    "model": null,
+    "timestamp": "2026-12-09T23:36:22Z",
+    "iteration": 0,
+    "warnings": [],
+    "history_ref": null
+  }
+}
