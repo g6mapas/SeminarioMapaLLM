@@ -295,6 +295,32 @@ Solo después de cerrar la extracción y la evaluación.
 - Las licencias están documentadas.
 - La release incluye resultados reproducibles y su comando.
 
+### 8.1. Primer `push` a GitHub
+
+El repositorio local ya tiene tres commits y no tiene remoto. Para publicarlo:
+
+1. Crea un repositorio **vacío** en GitHub (sin README, sin `.gitignore`, sin
+   licencia) y, si quieres revisar antes, márcalo como **privado**.
+2. Conecta el remoto y sube la rama principal:
+
+   ```powershell
+   git remote add origin https://github.com/USUARIO/SeminarioMapaLLM.git
+   git branch -M main
+   git push -u origin main
+   ```
+
+3. En GitHub, comprueba que **no** aparecen `02_papers/`,
+   `07_presentaciones/`, `06_corpus/principito/ventanas.jsonl` ni
+   `05_implementacion/datos/reportes/principito*`. Solo debe estar
+   `06_corpus/principito/README.md`.
+4. Revisa que la página principal muestre el `README.md` y que los enlaces a
+   `docs/` funcionen.
+5. Cambia la visibilidad a pública solo después de la revisión y de decidir la
+   licencia del código.
+
+Si el remoto ya existe y cambiaste el historial local, usa `git push --force`
+solo en una rama de prueba y avisa a los colaboradores.
+
 ---
 
 ## 9. Cronograma sugerido

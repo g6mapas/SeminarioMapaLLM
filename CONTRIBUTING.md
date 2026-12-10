@@ -51,7 +51,7 @@ cd 05_implementacion
 cmd /c "python -X utf8 -m unittest discover -s pruebas"
 ```
 
-Resultado esperado: `Ran 277 tests ... OK`.
+Resultado esperado: `Ran 277 tests ... OK`. En un clon sin el texto de «El Principito» verás `OK (skipped=6)`; las omitidas son solo la regresión sobre ese libro.
 
 ---
 

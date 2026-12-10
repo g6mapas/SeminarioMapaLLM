@@ -67,7 +67,7 @@ Resultados esperados:
 
 | Paso | Resultado |
 |---|---|
-| Suite | `Ran 277 tests ... OK`, código 0 |
+| Suite | `Ran 277 tests ... OK`, código 0 (6 omitidas si falta el texto del libro) |
 | B0 | 50 documentos, 109 entidades, 18 relaciones, 23 rutas |
 | Validador | `50 documentos, 50 OK, 0 con errores, 0 errores, 0 advertencias` |
 

@@ -354,7 +354,7 @@ El guion `guion_b0.json` se deriva de la salida de B0 y cubre las 50 oraciones. 
 cmd /c "python -X utf8 -m unittest discover -s pruebas"
 ```
 
-Resultado esperado: `Ran 277 tests ... OK` y código de salida 0.
+Resultado esperado: `Ran 277 tests ... OK` y código de salida 0. En un clon sin el texto de «El Principito» aparecen 6 pruebas omitidas (`OK (skipped=6)`): son la regresión sobre ese libro.
 
 ### 6.9 Demostración sin gold
 

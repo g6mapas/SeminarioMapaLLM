@@ -54,7 +54,7 @@ python -X utf8 -m baselines.b0_reglas `
 cd ..
 ```
 
-Resultado esperado del paso 4: `Ran 277 tests ... OK`. Resultado esperado del paso 5: 50 documentos, 109 entidades, 18 relaciones y 23 rutas; los detalles quedan en `05_implementacion/datos/salidas/b0/`.
+Resultado esperado del paso 4: `Ran 277 tests ... OK (skipped=6)` si no está el texto de «El Principito». Resultado esperado del paso 5: 50 documentos, 109 entidades, 18 relaciones y 23 rutas; los detalles quedan en `05_implementacion/datos/salidas/b0/`.
 
 > En macOS/Linux, activa el entorno con `source .venv/bin/activate` y usa `python -X utf8 -m ...` con las rutas en `/`. Los comandos completos están en [`docs/ejecucion.md`](docs/ejecucion.md).
 
