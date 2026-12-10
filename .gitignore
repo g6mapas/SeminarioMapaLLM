@@ -67,3 +67,17 @@ $RECYCLE.BIN/
 *.zip
 *.7z
 *.rar
+
+# --- Material no redistribuible (permanece solo en local) ---
+# Papers de terceros: se conservan en la copia local, no se publican.
+02_papers/
+# Presentaciones: material de difusión y archivos pesados.
+07_presentaciones/
+# «El Principito»: licencia sin confirmar. No se publica el texto ni los
+# artefactos que lo reproducen. Solo se versiona el README que explica la ausencia.
+06_corpus/principito/*
+!06_corpus/principito/README.md
+05_implementacion/datos/salidas/principito/
+05_implementacion/datos/reportes/principito*
+05_implementacion/datos/reportes/portero_b0.*
+05_implementacion/datos/reportes/portero_b4.*

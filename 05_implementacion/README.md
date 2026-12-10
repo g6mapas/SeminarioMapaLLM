@@ -32,13 +32,17 @@
 
 **Resultado de la prueba de fontanería de B4:** con un guion derivado de B0, las 50 oraciones producen los mismos 109/18/23 elementos, 0 documentos inválidos y 50/50 documentos correctos en el validador de invariantes. La salida reproducible está en `datos/salidas/b4_demo/` y el guion en `datos/pruebas/guion_b0.json`. Al inyectar 50 incoherencias reparables (origen/destino invertidos, relaciones duplicadas y reflexivas), B4 las corrige todas y vuelve a F1 = 1,000 frente a B0; sin reparaciones, detecta 15 documentos inconsistentes. Esto verifica el flujo, no la calidad del extractor con un modelo real.
 
-**Resultado de la segmentación de «El Principito»:** 1 206 oraciones en 28 bloques, agrupadas en 305 ventanas de cinco oraciones con solape de uno, sin cruzar capítulos y con 0 problemas de verificación de offsets. B0 sobre las ventanas produce 61 entidades, 0 relaciones y 44 rutas; 80 ventanas quedan en `ok` y 225 en `no_spatial_content`, sin documentos inválidos. La salida está en `datos/salidas/principito/b0/` y el detalle en `06_corpus/principito/README.md`. No hay gold y la licencia del texto está pendiente de confirmación.
+**Resultado de la segmentación de «El Principito»:** 1 206 oraciones en 28 bloques, agrupadas en 305 ventanas de cinco oraciones con solape de uno, sin cruzar capítulos y con 0 problemas de verificación de offsets. B0 sobre las ventanas produce 61 entidades, 0 relaciones y 44 rutas; 80 ventanas quedan en `ok` y 225 en `no_spatial_content`, sin documentos inválidos. La salida local está en `datos/salidas/principito/b0/` (no versionada); para reproducirla, ver `06_corpus/principito/README.md`. No hay gold y la licencia del texto está pendiente de confirmación.
 
 **Resultado de B1 sobre «El Principito»:** 305 ventanas en 71,4 minutos; 424 entidades, 62 relaciones y 56 rutas; 204 `ok`, 98 `no_spatial_content` y 3 `error` (dos tiempos de espera y una cuota diaria agotada); tasa de extracción del 67,9 %. Los 305 documentos cumplen el esquema. En 17 ventanas el validador retiró un elemento; el runner ahora los cuenta como `con descartes` y no como inválidos, de modo que un descarte no aborta la ejecución. La concordancia B0↔B1 es baja (F1 de spans 0,161).
 
 **Resultado de B4 sobre «El Principito»:** 433 entidades, 47 relaciones y 58 rutas; 207 `ok`, 98 `no_spatial_content` y 0 `error`; 305/305 documentos con esquema válido, 17 con descartes y 40 reparaciones deterministas. La concordancia B1↔B4 es alta (spans 0,985; relaciones 0,833; pasos 0,978), lo que indica que el pipeline apenas altera la salida del modelo. La auditoría muestra que las 433 entidades son 440 spans y 141 cabezas únicas: 334 menciones `fictional`, 55 `real` y 51 `unknown`, con solo 54 nombres propios. El visor `datos/reportes/principito_visor.html` y la auditoría `datos/reportes/principito_auditoria.md` permiten revisar mención por mención y comparar los topónimos con sus apariciones literales en el libro; no miden precisión.
 
 **Resultado del portero sobre B4:** de las 433 entidades, 128 se proponen como `lugar`, 149 como `marco`, 37 como `generico`, 88 como `no_lugar` y 31 como `dudoso`. Se conservan 20 de 47 relaciones y 47 de 58 rutas. El portero no mide precisión ni modifica los documentos: registra cada decisión con su motivo y deja los casos ambiguos (`tierra` posesiva, `muro`, `farol`, deícticos sin antecedente) para adjudicación humana.
+
+> **Material local:** el texto de «El Principito» y sus salidas/reportes no se
+> publican en el repositorio. Los comandos de las secciones 6.10 y 6.11 siguen
+> siendo válidos si el texto está en local; ver `06_corpus/principito/README.md`.
 
 ---
 
@@ -122,7 +126,7 @@ Texto
     salidas/b0/               # 50 documentos de B0 + _validacion.json + _resumen.json
     salidas/b4_demo/          # 50 documentos de B4 con guion derivado de B0
     salidas/demo/             # B0, B1, B1 repetido, B2 y B4 sobre el cuento
-    salidas/principito/       # B0, B1 y B4 sobre las 305 ventanas
+    salidas/principito/       # local, no versionado: B0, B1 y B4 sobre el libro
     reportes/                 # reportes de evaluación, visor y auditoría
 ```
 

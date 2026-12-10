@@ -350,7 +350,8 @@ todavía no se ha ejecutado, se propone este orden relativo:
 - [ ] Resolver C1–C10 con el anotador B.
 - [ ] Hacer la prueba de 3 oraciones y corregir la configuración de INCEpTION.
 - [ ] Agendar dos sesiones de anotación de 60 minutos.
-- [ ] Confirmar la licencia de «El Principito» o excluirlo del repositorio público.
+- [x] Excluir «El Principito» del repositorio público (hecho en `.gitignore`).
+- [ ] Confirmar la licencia solo si se quiere distribuir el texto en el futuro.
 - [ ] Decidir la licencia del código.
 - [ ] Crear el repositorio remoto y subir una rama de prueba.
 

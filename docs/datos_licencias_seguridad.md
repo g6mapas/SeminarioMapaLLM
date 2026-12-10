@@ -19,11 +19,28 @@ es automáticamente software libre. Antes de publicarlo:
 3. Revisa que las dependencias y los materiales de terceros sean compatibles.
 
 Los textos, papers, imágenes y presentaciones de terceros **no** se relicencian
-por el simple hecho de estar en este repositorio. Conservan su licencia original.
+por el proyecto. Conservan su licencia original. Además, el repositorio excluye
+por defecto el material que no está autorizado a redistribuir: ver la sección 2.
 
 ---
 
 ## 2. Licencias de los materiales
+
+### Material excluido del repositorio
+
+Para no publicar material de terceros sin permiso, `.gitignore` excluye:
+
+| Ruta | Estado |
+|---|---|
+| `02_papers/` | papers de terceros; solo copia local |
+| `07_presentaciones/` | material de difusión; solo copia local |
+| `06_corpus/principito/*` | texto del libro y ventanas; solo se versiona el README |
+| `05_implementacion/datos/salidas/principito/` | salidas del libro; solo copia local |
+| `05_implementacion/datos/reportes/principito*` | informes, auditoría y visor; solo copia local |
+| `05_implementacion/datos/reportes/portero_b0.*` y `portero_b4.*` | portero aplicado al libro; solo copia local |
+
+Si en el futuro se confirma la licencia de un material, se puede quitar la regla
+correspondiente del `.gitignore` y volver a agregarlo con `git add`.
 
 ### Corpus piloto (`06_corpus/piloto/`)
 
@@ -63,28 +80,32 @@ La licencia **no está confirmada documentalmente**. El texto se usa como
 material de trabajo para resultados preliminares. Situación actual:
 
 - El campo `license` de las ventanas dice `pendiente de confirmación`.
-- El texto **no debe redistribuirse fuera del repositorio** hasta aclarar la
-  licencia.
-- Si el repositorio se hace público, la opción segura es **excluir**
-  `06_corpus/principito/fuentes/El_principito_texto_completo.txt` y el texto
-  canónico, y dejar solo las ventanas si su licencia lo permite. Si tienes
-  dudas, excluye ambos.
+- **El texto, las ventanas y los artefactos derivados están excluidos del
+  repositorio** mediante `.gitignore`.
+- Solo se versiona `06_corpus/principito/README.md`, que explica la ausencia y
+  cómo regenerar el material en una copia local.
+- No uses `git add -f` para forzar su publicación. Si la licencia se confirma,
+  actualiza esta sección y el `.gitignore` en el mismo cambio.
 
 ### Papers (`02_papers/`)
 
 Los 19 papers son obras de terceros. Muchos PDF están disponibles en abierto,
-pero **abierto no significa redistribuible**. Antes de publicar el repositorio:
+pero **abierto no significa redistribuible**. Decisión actual:
 
-- Revisa la licencia de cada PDF.
-- Si la licencia no permite redistribución, publica solo la ficha o el enlace,
-  no el PDF.
+- La carpeta completa está **excluida del repositorio** y se conserva solo en la
+  copia local.
 - No apliques una licencia del proyecto a los papers.
+- Si quieres citarlos, usa `03_informe_actual/Referencias.md` y los enlaces
+  originales, no una copia redistribuida.
 
 ### Presentaciones (`07_presentaciones/`)
 
-Pueden contener imágenes, mapas o figuras de terceros. Verifica los créditos
-antes de publicarlas. La presentación general en `.pptx` es grande; si GitHub
-la rechaza, publica solo el PDF o usa Git LFS.
+Pueden contener imágenes, mapas o figuras de terceros. Decisión actual:
+
+- La carpeta completa está **excluida del repositorio** por licencias y tamaño.
+- Se conserva solo en la copia local.
+- Si en el futuro se publican, revisa los créditos de cada imagen y usa PDF o
+  Git LFS para los archivos grandes.
 
 ---
 
@@ -176,6 +197,8 @@ cualquier cadena que parezca una credencial real.
 Antes del primer `git push`:
 
 - [ ] El repositorio no contiene `.env`, claves ni tokens.
+- [ ] El repositorio no incluye `02_papers/`, `07_presentaciones/` ni el texto
+      de «El Principito» y sus derivados.
 - [ ] `.gitignore` cubre `.venv`, `__pycache__`, cachés y secretos.
 - [ ] No hay rutas absolutas de tu máquina en la documentación.
 - [ ] Las licencias de textos y papers están revisadas.

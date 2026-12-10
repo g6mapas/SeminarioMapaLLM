@@ -133,12 +133,12 @@ La última búsqueda produce falsos positivos (por ejemplo, la palabra
 |---|---|
 | Contexto, reglas o estructura del informe | `00_instrucciones/` |
 | Formato PTICI, rúbrica o logo | `01_formato_informe/` |
-| Papers del marco teórico | `02_papers/` (no los edites sin registrar la fuente) |
+| Papers del marco teórico | `02_papers/` (solo local; no se publica; no los edites sin registrar la fuente) |
 | Informe vigente | `03_informe_actual/Informe_Avance.md` |
 | Esquema, guía de anotación o notas de diseño | `04_diseno/` |
 | Código, pruebas, baselines o evaluación | `05_implementacion/` |
 | Corpus, plantillas, herramientas o anotaciones | `06_corpus/` |
-| Presentaciones | `07_presentaciones/` |
+| Presentaciones | `07_presentaciones/` (solo local; no se publica) |
 | Guías para personas nuevas | `docs/` |
 
 Reglas específicas:
@@ -151,6 +151,8 @@ Reglas específicas:
   citarse ni actualizarse.
 - **El corpus** se numera 01–19 en `02_papers/`; no renombres un paper sin
   actualizar sus referencias.
+- **Los papers y las presentaciones** están fuera de Git: no los agregues con
+  `git add -f`. Si los necesitas, mantenlos en tu copia local.
 - **Las salidas** de `05_implementacion/datos/` son reproducibles. No las
   edites a mano: regenera el comando que las produce.
 - **Los archivos de `docs/_historico/`** no se actualizan salvo para corregir
@@ -212,6 +214,8 @@ Reglas específicas:
   Borrar el archivo en un commit posterior no es suficiente.
 - No subas datos personales, textos con licencia incompatible ni material de
   terceros sin permiso.
+- El repositorio excluye por defecto `02_papers/`, `07_presentaciones/` y el
+  texto de «El Principito» con sus derivados. No los fuerces con `git add -f`.
 - Antes de publicar, revisa [`docs/datos_licencias_seguridad.md`](docs/datos_licencias_seguridad.md).
 
 ---

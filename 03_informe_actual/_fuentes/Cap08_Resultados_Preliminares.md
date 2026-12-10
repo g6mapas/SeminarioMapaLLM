@@ -149,7 +149,7 @@ El pipeline B4 se ejecutó después, reutilizando la caché de B1: 295 de las 30
 | B1 · Gemini zero-shot | 305 | 424 | 62 | 56 | 204 | 98 | 3 | 305/305 | 17 |
 | B4 · pipeline lineal | 305 | 433 | 47 | 58 | 207 | 98 | 0 | 305/305 | 17 |
 
-![Cobertura de los sistemas sobre El Principito](figuras/figura_7_1_cobertura_principito.png)
+![Cobertura de los sistemas sobre El Principito](../figuras/figura_7_1_cobertura_principito.png)
 
 **Figura 7.1.** Cobertura de B0, B1 y B4 sobre las 305 ventanas de *El Principito*. Las cifras miden elementos extraídos, no lugares distintos ni calidad de extracción.
 
@@ -198,7 +198,7 @@ De las 47 relaciones de B4, el portero conservó 20 y descartó 27; de las 58 ru
 
 El conteo de la tabla corresponde a las cabezas normalizadas por el portero —minúsculas y artículo inicial suprimido—, de modo que algunos valores difieren en una unidad respecto del conteo directo de entidades.
 
-![Decisiones del portero sobre las entidades de B4](figuras/figura_7_2_portero.png)
+![Decisiones del portero sobre las entidades de B4](../figuras/figura_7_2_portero.png)
 
 **Figura 7.2.** Distribución de las decisiones del portero sobre las 433 entidades de B4 en *El Principito*. El portero es un prototipo determinista y no una anotación de referencia.
 

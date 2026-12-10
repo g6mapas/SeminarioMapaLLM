@@ -78,15 +78,24 @@ SeminarioMapaLLM/
 │   └── _historico/               ← documentos antiguos, solo referencia
 ├── 00_instrucciones/             ← contexto, reglas de trabajo, estructura del informe
 ├── 01_formato_informe/           ← plantilla PTICI, rúbrica y logo
-├── 02_papers/                    ← 19 papers del marco teórico (PDF + Markdown)
+├── 02_papers/                    ← local, no versionado (licencias de terceros)
 ├── 03_informe_actual/            ← informe de avance, fuentes, figuras y respaldos
 ├── 04_diseno/                    ← esquema de anotación, guía y notas de diseño
 ├── 05_implementacion/            ← código: baselines, evaluación, pruebas, salidas
-├── 06_corpus/                    ← corpus piloto, ampliación, demo, Principito y herramientas
-└── 07_presentaciones/            ← presentaciones del proyecto
+├── 06_corpus/                    ← corpus piloto, ampliación, demo y herramientas
+│   └── principito/               ← local, no versionado (solo README)
+└── 07_presentaciones/            ← local, no versionado (material de difusión)
 ```
 
 La explicación detallada de cada carpeta y de las convenciones de nombres está en [`docs/estructura_repositorio.md`](docs/estructura_repositorio.md).
+
+> **Material no distribuido:** por licencias y tamaño, el repositorio **no incluye**
+> `02_papers/`, `07_presentaciones/` ni el texto de «El Principito» con sus
+> derivados (`06_corpus/principito/` y las salidas/reportes del libro). Se
+> conservan en la copia local de trabajo y están cubiertos por `.gitignore`. Los
+> comandos para regenerar lo que dependa de ellos están en
+> [`docs/ejecucion.md`](docs/ejecucion.md); el detalle legal, en
+> [`docs/datos_licencias_seguridad.md`](docs/datos_licencias_seguridad.md).
 
 ---
 
@@ -133,11 +142,13 @@ Estas cifras están respaldadas por artefactos del repositorio, pero **no miden 
 | Validez de formato de B0 | 50 de 50 documentos válidos | `05_implementacion/datos/salidas/b0/_validacion.json` |
 | B4 sin red (guion derivado de B0) | 109/18/23, 0 reparaciones, 0 inconsistencias | `05_implementacion/datos/salidas/b4_demo/` |
 | Demo con Gemini (16 oraciones + 8 controles) | 33/10/8 en B1; 0/8 falsos positivos | `05_implementacion/datos/reportes/demo_gemini.md` |
-| «El Principito» · B4 | 433 entidades, 47 relaciones, 58 rutas; 305/305 válidos | `05_implementacion/datos/salidas/principito/b4_gemini/` |
-| «El Principito» · portero | 128 `lugar`, 149 `marco`, 37 `generico`, 88 `no_lugar`, 31 `dudoso` | `05_implementacion/datos/reportes/portero_b4.md` |
+| «El Principito» · B4 (local) | 433 entidades, 47 relaciones, 58 rutas; 305/305 válidos | `05_implementacion/datos/salidas/principito/b4_gemini/` (no versionado) |
+| «El Principito» · portero (local) | 128 `lugar`, 149 `marco`, 37 `generico`, 88 `no_lugar`, 31 `dudoso` | `05_implementacion/datos/reportes/portero_b4.md` (no versionado) |
 | Pruebas automatizadas | 277 pruebas correctas | `05_implementacion/pruebas/` |
 
 > **Advertencia:** el F1 = 1,000 de `b0_autoevaluacion.md` es B0 contra B0. Es una prueba de humo del arnés, no una medida de calidad. No debe presentarse como resultado de investigación.
+
+> **Filas de «El Principito»:** solo se pueden reproducir si el texto está en tu copia local. Sus salidas, reportes y visor no se publican en el repositorio.
 
 ---
 
@@ -146,7 +157,7 @@ Estas cifras están respaldadas por artefactos del repositorio, pero **no miden 
 - **Nunca** escribas una API key, contraseña o token en un archivo versionado. Usa variables de entorno o un archivo local fuera del repositorio.
 - El repositorio **no contiene claves reales**. `.gitignore` excluye `.env`, `*.key`, `gemini_api_key.txt` y archivos similares.
 - Para Gemini, el código lee `GEMINI_API_KEY`, `GOOGLE_API_KEY` o `--api-key-file`. Instrucciones exactas en [`docs/instalacion.md`](docs/instalacion.md) y [`docs/ejecucion.md`](docs/ejecucion.md).
-- Antes de hacer público el repositorio, revisa las licencias de los textos y de los papers: **no todos los materiales de terceros pueden redistribuirse**. Ver [`docs/datos_licencias_seguridad.md`](docs/datos_licencias_seguridad.md).
+- El repositorio excluye por defecto `02_papers/`, `07_presentaciones/` y el texto de «El Principito» con sus derivados. Si agregas material de terceros, revisa su licencia antes de publicarlo. Ver [`docs/datos_licencias_seguridad.md`](docs/datos_licencias_seguridad.md).
 - Si una clave se filtró por accidente: revócala, genera una nueva y limpia el historial de Git. No basta con borrar el archivo en un commit posterior.
 
 ---

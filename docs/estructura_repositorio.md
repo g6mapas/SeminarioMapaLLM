@@ -29,12 +29,13 @@ SeminarioMapaLLM/
 │
 ├── 00_instrucciones/                 # contexto, reglas y estructura del informe
 ├── 01_formato_informe/               # plantilla PTICI, rúbrica y logo
-├── 02_papers/                        # 19 papers del marco teórico (PDF + Markdown)
+├── 02_papers/                        # local, no versionado (licencias de terceros)
 ├── 03_informe_actual/                # informe vigente, fuentes, figuras y respaldos
 ├── 04_diseno/                        # esquema, guía de anotación y decisiones de diseño
 ├── 05_implementacion/                # código, pruebas, baselines y evaluación
 ├── 06_corpus/                        # corpus, plantillas, herramientas y demo
-└── 07_presentaciones/                # presentaciones del proyecto
+│   └── principito/                   # local, no versionado (solo README)
+└── 07_presentaciones/                # local, no versionado (difusión)
 ```
 
 ---
@@ -75,12 +76,14 @@ Plantilla y rúbrica del formato PTICI de la universidad, más el logo
 institucional. `formato_ptici.md` es la referencia completa;
 `formato_ptici_cheatsheet.md` es la versión rápida.
 
-### `02_papers/`
+### `02_papers/` (local, no versionado)
 
 19 papers del marco teórico, cada uno con su PDF y una transcripción o ficha en
 Markdown. El prefijo numérico (`01`–`19`) es el identificador del paper y debe
 coincidir con la primera línea del `.md`.
 
+- **No se distribuyen en el repositorio.** Se conservan en la copia local de
+  trabajo y `.gitignore` excluye la carpeta completa.
 - `Seleccion Papers Principales.md`: justificación de la selección.
 - Los PDF conservan la licencia original de sus autores. **No se relicencian**
   por este repositorio. Ver `docs/datos_licencias_seguridad.md`.
@@ -152,8 +155,11 @@ El corpus y su paquete de anotación.
 | `piloto/` | 50 oraciones, fichas de contexto y kit de anotación |
 | `ampliacion/` | 450 oraciones planificadas y selección provisional |
 | `demo/` | cuento original de 16 oraciones y 8 controles negativos |
-| `principito/` | texto canónico, 305 ventanas y metadatos del libro |
+| `principito/` | **local, no versionado**: solo el README que explica la ausencia |
 | `registros/` | decisiones, composición del piloto y *change log* |
+
+> El texto de «El Principito», sus ventanas y sus artefactos derivados no se
+> publican por licencia sin confirmar. Ver `docs/datos_licencias_seguridad.md`.
 
 Convenciones:
 
@@ -163,11 +169,11 @@ Convenciones:
 - Los IDs (`ent_NNN`, `rel_NNN`, `route_NNN`, `step_NNN`) se generan al exportar.
 - `piloto/anotaciones/pruebas/` contiene fixtures: **no son gold**.
 
-### `07_presentaciones/`
+### `07_presentaciones/` (local, no versionado)
 
 Presentaciones del proyecto en PDF y PowerPoint. Son material de difusión, no
-fuente de verdad. El `.pptx` de la presentación general es grande; si GitHub
-rechaza el archivo, usa Git LFS o publica solo el PDF.
+fuente de verdad. **No se distribuyen en el repositorio**: se conservan en la
+copia local y `.gitignore` excluye la carpeta completa.
 
 ---
 
@@ -176,7 +182,7 @@ rechaza el archivo, usa Git LFS o publica solo el PDF.
 | Tema | Fuente de verdad |
 |---|---|
 | Informe | `03_informe_actual/Informe_Avance.md` |
-| Bibliografía | `02_papers/` + `03_informe_actual/Referencias.md` |
+| Bibliografía | `02_papers/` (local, no versionado) + `03_informe_actual/Referencias.md` |
 | Esquema de anotación | `04_diseno/Esquema_Anotacion_v0.2.md` y su JSON Schema |
 | Reglas de anotación | `04_diseno/Guia_Anotacion.md` |
 | Corpus piloto | `06_corpus/piloto/oraciones_piloto.jsonl` |
@@ -214,11 +220,11 @@ las referencias y volver a ejecutar las pruebas.
 | Quiero agregar… | Va en… |
 |---|---|
 | Una guía para instalar o ejecutar | `docs/` |
-| Un paper o su ficha | `02_papers/` (con el siguiente número libre) |
+| Un paper o su ficha | `02_papers/` (solo local; no se publica) |
 | Una nota de diseño o un esquema nuevo | `04_diseno/` |
 | Un script, módulo o prueba | `05_implementacion/` |
 | Un texto, una oración o una plantilla | `06_corpus/` |
-| Una presentación | `07_presentaciones/` |
+| Una presentación | `07_presentaciones/` (solo local; no se publica) |
 | Un resultado generado | `05_implementacion/datos/` (y documenta el comando) |
 | Un documento histórico | `docs/_historico/` o `03_informe_actual/respaldos/` |
 
@@ -238,6 +244,10 @@ Se versiona:
 
 No se versiona (ver `.gitignore`):
 
+- `02_papers/` por licencias de terceros.
+- `07_presentaciones/` por tamaño y material de difusión.
+- El texto de «El Principito» y sus derivados (`06_corpus/principito/`,
+  `05_implementacion/datos/salidas/principito/` y los reportes del libro).
 - Entornos virtuales, `__pycache__`, `.pyc` y cachés de herramientas.
 - `.env`, claves, tokens y credenciales.
 - La caché de LLM, las respuestas crudas y los archivos temporales.

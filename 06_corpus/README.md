@@ -16,7 +16,9 @@ cálculo de acuerdo. Es el soporte operativo de `04_diseno/Propuesta_Extraccion_
 > todavía no se ha ejecutado; por tanto, no hay cifras de acuerdo reales ni un
 > corpus gold v1.0. El segmentador de textos largos está implementado y se ha
 > aplicado a «El Principito» (305 ventanas, 1 206 oraciones); esa salida sirve
-> para probar el pipeline, no como gold.
+> para probar el pipeline, no como gold. **El texto del libro y sus derivados no
+> se distribuyen en el repositorio** (licencia sin confirmar): solo se versiona
+> `06_corpus/principito/README.md`, que explica cómo regenerarlos en local.
 
 ---
 
@@ -81,10 +83,7 @@ cálculo de acuerdo. Es el soporte operativo de `04_diseno/Propuesta_Extraccion_
 │   ├── cuento_el_mapa_de_tomas.md    # cuento original de 16 oraciones (CC BY 4.0)
 │   ├── oraciones_demo.jsonl/.csv     # 16 oraciones + 8 controles negativos
 │   └── construir_demo.py             # generación reproducible del cuento y controles
-├── principito/
-│   ├── El_principito_texto_completo_canonico.txt  # texto de referencia de los offsets
-│   ├── ventanas.jsonl/.csv           # 305 ventanas de 5 oraciones con solape 1
-│   └── resumen.json                  # recuentos, bloques, SHA-256 y verificación
+├── principito/                       # local, no versionado (solo README)
 └── registros/
     ├── seleccion_piloto.md           # composición y criterios del piloto
     └── change_log.md                 # decisiones y cambios del paquete
@@ -213,9 +212,10 @@ python 06_corpus/herramientas/segmentar_ventanas.py \
 Las ventanas no cruzan capítulos. Cada fila guarda `base_offset`, el recorte
 exacto y las oraciones con offsets relativos, de modo que cualquier span del
 modelo se proyecta al libro sumando `base_offset`. La salida de «El Principito»
-—305 ventanas de 1 206 oraciones, con 0 problemas de verificación— se documenta
-en `principito/README.md`. La fusión de entidades entre ventanas todavía no está
-implementada.
+—305 ventanas de 1 206 oraciones, con 0 problemas de verificación— se reproduce
+con el comando anterior, pero **el texto, las ventanas y los artefactos derivados
+no se versionan**: ver `principito/README.md`. La fusión de entidades entre
+ventanas todavía no está implementada.
 
 ---
 
@@ -284,7 +284,7 @@ modifica los documentos.
 | Ampliación | verificación de particiones, cuotas, hashes y documentos | OK |
 | Segmentador | canonicalización, abreviaturas, diálogos y puntos suspensivos | OK |
 | Segmentador | bloques, ventanas 5/1, offsets y verificación | OK |
-| Segmentador | regresión sobre «El Principito»: 305 ventanas y 1 206 oraciones | OK |
+| Segmentador | regresión sobre «El Principito»: 305 ventanas y 1 206 oraciones | OK (se omite si falta el texto local) |
 | Visor y auditoría | menciones, cabezas, lugares reales y columna «En el libro» | OK |
 | Portero | léxico, decisiones, relaciones, rutas, CLI y no modificación | OK |
 

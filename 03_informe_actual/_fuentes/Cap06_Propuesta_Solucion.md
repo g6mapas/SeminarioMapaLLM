@@ -10,7 +10,7 @@ El alcance revisado deja fuera tres cosas. No se promete un mapa exacto de cualq
 
 La Figura 6.1 resume la arquitectura. El texto entra por un preprocesamiento determinista; la extracción produce una anotación conforme al esquema; la validación de esquema y la validación de reglas comprueban la forma y la coherencia; el portero de admisión geográfica decide qué entidades son lugares, marcos, clases genéricas o no lugares; y solo entonces se ejecuta la fase secundaria de anclaje, solver y mapa. La línea punteada indica el bucle de crítica y reparación que añade B5.
 
-![Arquitectura general del sistema](figuras/figura_6_1_arquitectura.png)
+![Arquitectura general del sistema](../figuras/figura_6_1_arquitectura.png)
 
 **Figura 6.1.** Arquitectura general del sistema. La extracción y la validación constituyen el núcleo; el anclaje, el solver y el mapa son una fase secundaria. La línea punteada representa el bucle Actor–Crítico de B5.
 
@@ -53,7 +53,7 @@ El pipeline lineal es el baseline principal de la propuesta porque aísla el efe
 
 El extractor iterativo añade dos nodos al pipeline lineal: `critique` y `repair`. El Actor es el LLM que produce o corrige la anotación; el Crítico es un componente mixto de reglas y LLM acotado que emite una lista estructurada de problemas con código y evidencia. La Figura 6.2 muestra el flujo.
 
-![Bucle Actor–Crítico del extractor](figuras/figura_6_2_actor_critico.png)
+![Bucle Actor–Crítico del extractor](../figuras/figura_6_2_actor_critico.png)
 
 **Figura 6.2.** Bucle Actor–Crítico de B5. La validación de esquema y la validación de reglas son deterministas; la crítica semántica se limita a afirmaciones concretas y la reparación solo modifica los elementos señalados.
 

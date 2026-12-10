@@ -454,7 +454,14 @@ python -X utf8 05_implementacion/demo/resumir_demo.py
 
 ---
 
-## 12. Textos largos: «El Principito»
+## 12. Textos largos: «El Principito» (material local)
+
+> **No distribuido:** el texto del libro, las ventanas y las salidas de esta
+> sección no se publican en el repositorio por licencia sin confirmar. Para
+> reproducirla, coloca el texto en
+> `06_corpus/principito/fuentes/El_principito_texto_completo.txt`. Si no lo
+> tienes, sáltate la sección 12 y la parte del libro de la sección 13; el resto
+> del repositorio funciona sin ella.
 
 ### 12.1. Segmentar en ventanas
 
@@ -473,7 +480,8 @@ Resultado esperado:
 - 305 ventanas de 5 oraciones con solape de 1.
 - 0 problemas de verificación de offsets.
 
-Salidas: `06_corpus/principito/ventanas.jsonl`, `.csv` y `resumen.json`.
+Salidas (locales, ignoradas por Git): `06_corpus/principito/ventanas.jsonl`,
+`.csv` y `resumen.json`.
 
 ### 12.2. B0 sobre las ventanas
 
@@ -484,8 +492,8 @@ python -X utf8 -m baselines.b0_reglas `
   --salida datos\salidas\principito\b0
 ```
 
-Resultado registrado: 61 entidades, 0 relaciones y 44 rutas; 80 ventanas `ok` y
-225 `no_spatial_content`.
+Resultado registrado (en la copia local): 61 entidades, 0 relaciones y 44
+rutas; 80 ventanas `ok` y 225 `no_spatial_content`. La salida no se versiona.
 
 ### 12.3. B1 con Gemini sobre las ventanas
 
@@ -532,7 +540,11 @@ Salida: `05_implementacion/datos/reportes/principito.md` y
 
 ---
 
-## 13. Visor y portero geográfico
+## 13. Visor y portero geográfico (requiere el material local del libro)
+
+> Los comandos de esta sección leen las salidas de la sección 12. Sin el texto
+> local de «El Principito», no hay nada que visualizar ni procesar. Los
+> resultados se escriben en rutas ignoradas por Git.
 
 ### 13.1. Visor HTML y auditoría
 
