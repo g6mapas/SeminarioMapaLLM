@@ -1,0 +1,263 @@
+{
+  "schema_version": "0.2",
+  "doc_id": "D107",
+  "source": {
+    "text_id": "camaras_propio",
+    "title": "Mapa de cámaras, pasillos y ventilaciones explicado en palabras (texto propio)",
+    "author": "Proyecto SeminarioMapaLLM",
+    "year": 2026,
+    "language": "es",
+    "genre": "fictional",
+    "reference_frame": "intrinsic",
+    "spatial_mode": "relative",
+    "license": "CC BY 4.0",
+    "url": null
+  },
+  "status": "ok",
+  "entities": [
+    {
+      "id": "ent_001",
+      "spans": [
+        {
+          "start": 8,
+          "end": 22,
+          "kind": "direct",
+          "text": "la ventilación"
+        }
+      ],
+      "head": "ventilación",
+      "surface_forms": [
+        "la ventilación"
+      ],
+      "type": "ROUTE",
+      "subtype": null,
+      "place_class": "fictional",
+      "mention_type": "literal",
+      "named": false,
+      "geometry_type": "line",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.9,
+      "notes": "Conducto por el que se puede pasar: ROUTE, línea. Las ventilaciones son entidades; las puertas no."
+    },
+    {
+      "id": "ent_002",
+      "spans": [
+        {
+          "start": 39,
+          "end": 50,
+          "kind": "direct",
+          "text": "la cámara 7"
+        }
+      ],
+      "head": "cámara 7",
+      "surface_forms": [
+        "la cámara 7"
+      ],
+      "type": "FACILITY",
+      "subtype": null,
+      "place_class": "fictional",
+      "mention_type": "literal",
+      "named": true,
+      "geometry_type": "point",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.9,
+      "notes": "Cada cámara nombra la zona que vigila: se anota como lugar."
+    },
+    {
+      "id": "ent_003",
+      "spans": [
+        {
+          "start": 105,
+          "end": 119,
+          "kind": "direct",
+          "text": "un punto ciego"
+        }
+      ],
+      "head": "punto",
+      "surface_forms": [
+        "un punto ciego"
+      ],
+      "type": "LOCATION",
+      "subtype": null,
+      "place_class": "fictional",
+      "mention_type": "literal",
+      "named": false,
+      "geometry_type": "point",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.9,
+      "notes": "Zona que la cámara 9 no ve, dentro de su mismo pasillo."
+    },
+    {
+      "id": "ent_004",
+      "spans": [
+        {
+          "start": 123,
+          "end": 134,
+          "kind": "direct",
+          "text": "la cámara 9"
+        }
+      ],
+      "head": "cámara 9",
+      "surface_forms": [
+        "la cámara 9"
+      ],
+      "type": "FACILITY",
+      "subtype": null,
+      "place_class": "fictional",
+      "mention_type": "literal",
+      "named": true,
+      "geometry_type": "point",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.9,
+      "notes": "Cada cámara nombra la zona que vigila: se anota como lugar."
+    },
+    {
+      "id": "ent_005",
+      "spans": [
+        {
+          "start": 138,
+          "end": 154,
+          "kind": "direct",
+          "text": "el mismo pasillo"
+        }
+      ],
+      "head": "pasillo",
+      "surface_forms": [
+        "el mismo pasillo"
+      ],
+      "type": "ROUTE",
+      "subtype": null,
+      "place_class": "fictional",
+      "mention_type": "literal",
+      "named": false,
+      "geometry_type": "line",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.9,
+      "notes": "«el mismo pasillo» = el de la cámara 9."
+    }
+  ],
+  "relations": [
+    {
+      "id": "rel_001",
+      "source": "ent_001",
+      "target": "ent_002",
+      "predicate": "connected_to",
+      "category": "connectivity",
+      "value": null,
+      "unit": null,
+      "distance_type": null,
+      "frame": "absolute",
+      "polarity": "positive",
+      "modality": "asserted",
+      "explicit": true,
+      "evidence": [
+        {
+          "start": 8,
+          "end": 50,
+          "kind": "direct",
+          "text": "la ventilación que conecta con la cámara 7"
+        }
+      ],
+      "confidence": 0.9,
+      "notes": null
+    },
+    {
+      "id": "rel_002",
+      "source": "ent_001",
+      "target": "ent_003",
+      "predicate": "connected_to",
+      "category": "connectivity",
+      "value": null,
+      "unit": null,
+      "distance_type": null,
+      "frame": "absolute",
+      "polarity": "positive",
+      "modality": "asserted",
+      "explicit": true,
+      "evidence": [
+        {
+          "start": 65,
+          "end": 119,
+          "kind": "direct",
+          "text": "una separación que lleva directamente a un punto ciego"
+        }
+      ],
+      "confidence": 0.85,
+      "notes": "La «separación» es un ramal de la ventilación y no se anota aparte."
+    },
+    {
+      "id": "rel_003",
+      "source": "ent_005",
+      "target": "ent_003",
+      "predicate": "contains",
+      "category": "connectivity",
+      "value": null,
+      "unit": null,
+      "distance_type": null,
+      "frame": "absolute",
+      "polarity": "positive",
+      "modality": "asserted",
+      "explicit": true,
+      "evidence": [
+        {
+          "start": 105,
+          "end": 154,
+          "kind": "direct",
+          "text": "un punto ciego de la cámara 9 en el mismo pasillo"
+        }
+      ],
+      "confidence": 0.85,
+      "notes": null
+    },
+    {
+      "id": "rel_004",
+      "source": "ent_005",
+      "target": "ent_004",
+      "predicate": "contains",
+      "category": "connectivity",
+      "value": null,
+      "unit": null,
+      "distance_type": null,
+      "frame": "absolute",
+      "polarity": "positive",
+      "modality": "asserted",
+      "explicit": true,
+      "evidence": [
+        {
+          "start": 123,
+          "end": 154,
+          "kind": "direct",
+          "text": "la cámara 9 en el mismo pasillo"
+        }
+      ],
+      "confidence": 0.8,
+      "notes": null
+    }
+  ],
+  "routes": [],
+  "events": [],
+  "uncertainty": {
+    "level": "low",
+    "sources": [],
+    "notes": null
+  },
+  "metadata": {
+    "annotator": "claude_preanotacion",
+    "extractor": "claude_chat",
+    "model": "claude-opus-5-5",
+    "timestamp": "2026-12-11T12:00:00Z",
+    "iteration": 0,
+    "warnings": [],
+    "history_ref": null
+  }
+}

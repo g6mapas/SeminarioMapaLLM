@@ -1,0 +1,263 @@
+{
+  "schema_version": "0.2",
+  "doc_id": "D100",
+  "source": {
+    "text_id": "camaras_propio",
+    "title": "Mapa de cámaras, pasillos y ventilaciones explicado en palabras (texto propio)",
+    "author": "Proyecto SeminarioMapaLLM",
+    "year": 2026,
+    "language": "es",
+    "genre": "fictional",
+    "reference_frame": "intrinsic",
+    "spatial_mode": "relative",
+    "license": "CC BY 4.0",
+    "url": null
+  },
+  "status": "ok",
+  "entities": [
+    {
+      "id": "ent_001",
+      "spans": [
+        {
+          "start": 0,
+          "end": 11,
+          "kind": "direct",
+          "text": "La cámara 2"
+        }
+      ],
+      "head": "cámara 2",
+      "surface_forms": [
+        "La cámara 2"
+      ],
+      "type": "FACILITY",
+      "subtype": null,
+      "place_class": "fictional",
+      "mention_type": "literal",
+      "named": true,
+      "geometry_type": "point",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.9,
+      "notes": "Cada cámara nombra la zona que vigila: se anota como lugar."
+    },
+    {
+      "id": "ent_002",
+      "spans": [
+        {
+          "start": 20,
+          "end": 30,
+          "kind": "direct",
+          "text": "un pasillo"
+        }
+      ],
+      "head": "pasillo",
+      "surface_forms": [
+        "un pasillo"
+      ],
+      "type": "ROUTE",
+      "subtype": null,
+      "place_class": "fictional",
+      "mention_type": "literal",
+      "named": false,
+      "geometry_type": "line",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.9,
+      "notes": null
+    },
+    {
+      "id": "ent_003",
+      "spans": [
+        {
+          "start": 49,
+          "end": 61,
+          "kind": "direct",
+          "text": "otro pasillo"
+        }
+      ],
+      "head": "pasillo",
+      "surface_forms": [
+        "otro pasillo"
+      ],
+      "type": "ROUTE",
+      "subtype": null,
+      "place_class": "fictional",
+      "mention_type": "literal",
+      "named": false,
+      "geometry_type": "line",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.9,
+      "notes": null
+    },
+    {
+      "id": "ent_004",
+      "spans": [
+        {
+          "start": 75,
+          "end": 86,
+          "kind": "direct",
+          "text": "la cámara 4"
+        }
+      ],
+      "head": "cámara 4",
+      "surface_forms": [
+        "la cámara 4"
+      ],
+      "type": "FACILITY",
+      "subtype": null,
+      "place_class": "fictional",
+      "mention_type": "literal",
+      "named": true,
+      "geometry_type": "point",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.9,
+      "notes": "Cada cámara nombra la zona que vigila: se anota como lugar."
+    },
+    {
+      "id": "ent_005",
+      "spans": [
+        {
+          "start": 89,
+          "end": 93,
+          "kind": "direct",
+          "text": "la 3"
+        }
+      ],
+      "head": "3",
+      "surface_forms": [
+        "la 3"
+      ],
+      "type": "FACILITY",
+      "subtype": null,
+      "place_class": "fictional",
+      "mention_type": "literal",
+      "named": true,
+      "geometry_type": "point",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.9,
+      "notes": "Elipsis de «cámara». Cada cámara nombra la zona que vigila: se anota como lugar."
+    }
+  ],
+  "relations": [
+    {
+      "id": "rel_001",
+      "source": "ent_002",
+      "target": "ent_001",
+      "predicate": "contains",
+      "category": "connectivity",
+      "value": null,
+      "unit": null,
+      "distance_type": null,
+      "frame": "absolute",
+      "polarity": "positive",
+      "modality": "asserted",
+      "explicit": true,
+      "evidence": [
+        {
+          "start": 0,
+          "end": 30,
+          "kind": "direct",
+          "text": "La cámara 2 está en un pasillo"
+        }
+      ],
+      "confidence": 0.95,
+      "notes": null
+    },
+    {
+      "id": "rel_002",
+      "source": "ent_002",
+      "target": "ent_003",
+      "predicate": "parallel_to",
+      "category": "orientation",
+      "value": null,
+      "unit": null,
+      "distance_type": null,
+      "frame": "absolute",
+      "polarity": "positive",
+      "modality": "asserted",
+      "explicit": true,
+      "evidence": [
+        {
+          "start": 20,
+          "end": 61,
+          "kind": "direct",
+          "text": "un pasillo que es paralelo a otro pasillo"
+        }
+      ],
+      "confidence": 0.95,
+      "notes": null
+    },
+    {
+      "id": "rel_003",
+      "source": "ent_003",
+      "target": "ent_004",
+      "predicate": "contains",
+      "category": "connectivity",
+      "value": null,
+      "unit": null,
+      "distance_type": null,
+      "frame": "absolute",
+      "polarity": "positive",
+      "modality": "asserted",
+      "explicit": true,
+      "evidence": [
+        {
+          "start": 49,
+          "end": 86,
+          "kind": "direct",
+          "text": "otro pasillo que contiene la cámara 4"
+        }
+      ],
+      "confidence": 0.95,
+      "notes": null
+    },
+    {
+      "id": "rel_004",
+      "source": "ent_003",
+      "target": "ent_005",
+      "predicate": "contains",
+      "category": "connectivity",
+      "value": null,
+      "unit": null,
+      "distance_type": null,
+      "frame": "absolute",
+      "polarity": "positive",
+      "modality": "asserted",
+      "explicit": true,
+      "evidence": [
+        {
+          "start": 49,
+          "end": 93,
+          "kind": "direct",
+          "text": "otro pasillo que contiene la cámara 4 y la 3"
+        }
+      ],
+      "confidence": 0.95,
+      "notes": null
+    }
+  ],
+  "routes": [],
+  "events": [],
+  "uncertainty": {
+    "level": "low",
+    "sources": [],
+    "notes": null
+  },
+  "metadata": {
+    "annotator": "claude_preanotacion",
+    "extractor": "claude_chat",
+    "model": "claude-opus-5-5",
+    "timestamp": "2026-12-11T12:00:00Z",
+    "iteration": 0,
+    "warnings": [],
+    "history_ref": null
+  }
+}

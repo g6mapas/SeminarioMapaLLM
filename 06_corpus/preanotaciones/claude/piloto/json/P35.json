@@ -1,0 +1,539 @@
+{
+  "schema_version": "0.2",
+  "doc_id": "P35",
+  "source": {
+    "text_id": "re2_recorrido_propio",
+    "title": "Recorrido para salir de Racoon City en Resident Evil 2 (texto propio)",
+    "author": "Proyecto SeminarioMapaLLM",
+    "year": 2026,
+    "language": "es",
+    "genre": "fictional",
+    "reference_frame": "mixed",
+    "spatial_mode": "relative",
+    "license": "CC BY 4.0",
+    "url": null
+  },
+  "status": "ok",
+  "entities": [
+    {
+      "id": "ent_001",
+      "spans": [
+        {
+          "start": 0,
+          "end": 6,
+          "kind": "direct",
+          "text": "La RPD"
+        }
+      ],
+      "head": "RPD",
+      "surface_forms": [
+        "La RPD"
+      ],
+      "type": "FACILITY",
+      "subtype": null,
+      "place_class": "fictional",
+      "mention_type": "literal",
+      "named": true,
+      "geometry_type": "point",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.9,
+      "notes": "Alias: «Racoon Police Department» y «la comisaría de la RPD» (misma entidad)."
+    },
+    {
+      "id": "ent_002",
+      "spans": [
+        {
+          "start": 40,
+          "end": 58,
+          "kind": "direct",
+          "text": "un estacionamiento"
+        }
+      ],
+      "head": "estacionamiento",
+      "surface_forms": [
+        "un estacionamiento"
+      ],
+      "type": "FACILITY",
+      "subtype": null,
+      "place_class": "fictional",
+      "mention_type": "literal",
+      "named": false,
+      "geometry_type": "polygon",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.9,
+      "notes": null
+    },
+    {
+      "id": "ent_003",
+      "spans": [
+        {
+          "start": 84,
+          "end": 100,
+          "kind": "direct",
+          "text": "la calle trasera"
+        }
+      ],
+      "head": "calle",
+      "surface_forms": [
+        "la calle trasera"
+      ],
+      "type": "ROUTE",
+      "subtype": null,
+      "place_class": "fictional",
+      "mention_type": "literal",
+      "named": false,
+      "geometry_type": "line",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.9,
+      "notes": null
+    },
+    {
+      "id": "ent_004",
+      "spans": [
+        {
+          "start": 127,
+          "end": 146,
+          "kind": "direct",
+          "text": "una tienda de armas"
+        }
+      ],
+      "head": "tienda",
+      "surface_forms": [
+        "una tienda de armas"
+      ],
+      "type": "FACILITY",
+      "subtype": null,
+      "place_class": "fictional",
+      "mention_type": "literal",
+      "named": false,
+      "geometry_type": "point",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.9,
+      "notes": "Segunda mención: «la tienda de armas»."
+    },
+    {
+      "id": "ent_005",
+      "spans": [
+        {
+          "start": 164,
+          "end": 181,
+          "kind": "direct",
+          "text": "las alcantarillas"
+        }
+      ],
+      "head": "alcantarillas",
+      "surface_forms": [
+        "las alcantarillas"
+      ],
+      "type": "FACILITY",
+      "subtype": null,
+      "place_class": "fictional",
+      "mention_type": "literal",
+      "named": false,
+      "geometry_type": "polygon",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.9,
+      "notes": "Red de túneles: se anota como área. Aparece tres veces; span = primera mención."
+    },
+    {
+      "id": "ent_006",
+      "spans": [
+        {
+          "start": 257,
+          "end": 275,
+          "kind": "direct",
+          "text": "un patio de juegos"
+        }
+      ],
+      "head": "patio",
+      "surface_forms": [
+        "un patio de juegos"
+      ],
+      "type": "FACILITY",
+      "subtype": null,
+      "place_class": "fictional",
+      "mention_type": "literal",
+      "named": false,
+      "geometry_type": "polygon",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.9,
+      "notes": null
+    },
+    {
+      "id": "ent_007",
+      "spans": [
+        {
+          "start": 280,
+          "end": 291,
+          "kind": "direct",
+          "text": "un orfanato"
+        }
+      ],
+      "head": "orfanato",
+      "surface_forms": [
+        "un orfanato"
+      ],
+      "type": "FACILITY",
+      "subtype": null,
+      "place_class": "fictional",
+      "mention_type": "literal",
+      "named": false,
+      "geometry_type": "point",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.9,
+      "notes": "Segunda mención: «el orfanato»."
+    },
+    {
+      "id": "ent_008",
+      "spans": [
+        {
+          "start": 371,
+          "end": 387,
+          "kind": "direct",
+          "text": "un camino oculto"
+        }
+      ],
+      "head": "camino",
+      "surface_forms": [
+        "un camino oculto"
+      ],
+      "type": "ROUTE",
+      "subtype": null,
+      "place_class": "fictional",
+      "mention_type": "literal",
+      "named": false,
+      "geometry_type": "line",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.9,
+      "notes": null
+    },
+    {
+      "id": "ent_009",
+      "spans": [
+        {
+          "start": 404,
+          "end": 418,
+          "kind": "direct",
+          "text": "sotano secreto"
+        }
+      ],
+      "head": "sotano",
+      "surface_forms": [
+        "sotano secreto"
+      ],
+      "type": "FACILITY",
+      "subtype": null,
+      "place_class": "fictional",
+      "mention_type": "literal",
+      "named": false,
+      "geometry_type": "point",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.9,
+      "notes": "«al» es contracción: el span empieza en el sustantivo. Grafía del texto («sotano», sin tilde), sin corregir."
+    }
+  ],
+  "relations": [
+    {
+      "id": "rel_001",
+      "source": "ent_001",
+      "target": "ent_002",
+      "predicate": "contains",
+      "category": "connectivity",
+      "value": null,
+      "unit": null,
+      "distance_type": null,
+      "frame": "absolute",
+      "polarity": "positive",
+      "modality": "asserted",
+      "explicit": true,
+      "evidence": [
+        {
+          "start": 0,
+          "end": 58,
+          "kind": "direct",
+          "text": "La RPD (Racoon Police Department) tenía un estacionamiento"
+        }
+      ],
+      "confidence": 0.6,
+      "notes": "«tenía» indica pertenencia: se interpreta como parte del recinto. También podría ser adjacent_to. Revisar en adjudicación."
+    },
+    {
+      "id": "rel_002",
+      "source": "ent_002",
+      "target": "ent_003",
+      "predicate": "connected_to",
+      "category": "connectivity",
+      "value": null,
+      "unit": null,
+      "distance_type": null,
+      "frame": "absolute",
+      "polarity": "positive",
+      "modality": "asserted",
+      "explicit": true,
+      "evidence": [
+        {
+          "start": 64,
+          "end": 100,
+          "kind": "direct",
+          "text": "su salida llevaba a la calle trasera"
+        }
+      ],
+      "confidence": 0.95,
+      "notes": "La salida del estacionamiento no se anota como entidad aparte."
+    },
+    {
+      "id": "rel_003",
+      "source": "ent_004",
+      "target": "ent_003",
+      "predicate": "adjacent_to",
+      "category": "connectivity",
+      "value": null,
+      "unit": null,
+      "distance_type": null,
+      "frame": "absolute",
+      "polarity": "positive",
+      "modality": "asserted",
+      "explicit": true,
+      "evidence": [
+        {
+          "start": 102,
+          "end": 146,
+          "kind": "direct",
+          "text": "donde a la derecha había una tienda de armas"
+        }
+      ],
+      "confidence": 0.85,
+      "notes": "«donde» = en la calle trasera."
+    },
+    {
+      "id": "rel_004",
+      "source": "ent_004",
+      "target": "ent_002",
+      "predicate": "right_of",
+      "category": "direction",
+      "value": null,
+      "unit": null,
+      "distance_type": null,
+      "frame": "relative",
+      "polarity": "positive",
+      "modality": "asserted",
+      "explicit": true,
+      "evidence": [
+        {
+          "start": 108,
+          "end": 120,
+          "kind": "direct",
+          "text": "a la derecha"
+        }
+      ],
+      "confidence": 0.6,
+      "notes": "Derecha de quien sale del estacionamiento a la calle: landmark elidido."
+    },
+    {
+      "id": "rel_005",
+      "source": "ent_005",
+      "target": "ent_003",
+      "predicate": "connected_to",
+      "category": "connectivity",
+      "value": null,
+      "unit": null,
+      "distance_type": null,
+      "frame": "absolute",
+      "polarity": "positive",
+      "modality": "asserted",
+      "explicit": true,
+      "evidence": [
+        {
+          "start": 150,
+          "end": 181,
+          "kind": "direct",
+          "text": "una entrada a las alcantarillas"
+        }
+      ],
+      "confidence": 0.75,
+      "notes": "La entrada también está en la calle trasera (coordinada con la tienda). La entrada no se anota como entidad."
+    },
+    {
+      "id": "rel_006",
+      "source": "ent_006",
+      "target": "ent_003",
+      "predicate": "connected_to",
+      "category": "connectivity",
+      "value": null,
+      "unit": null,
+      "distance_type": null,
+      "frame": "absolute",
+      "polarity": "positive",
+      "modality": "asserted",
+      "explicit": true,
+      "evidence": [
+        {
+          "start": 234,
+          "end": 275,
+          "kind": "direct",
+          "text": "una puerta que lleva a un patio de juegos"
+        }
+      ],
+      "confidence": 0.8,
+      "notes": "La puerta está en la calle trasera, antes de la tienda de armas. Ese orden a lo largo de la calle no tiene predicado en el inventario; queda en notas."
+    },
+    {
+      "id": "rel_007",
+      "source": "ent_007",
+      "target": "ent_003",
+      "predicate": "connected_to",
+      "category": "connectivity",
+      "value": null,
+      "unit": null,
+      "distance_type": null,
+      "frame": "absolute",
+      "polarity": "positive",
+      "modality": "asserted",
+      "explicit": true,
+      "evidence": [
+        {
+          "start": 234,
+          "end": 291,
+          "kind": "direct",
+          "text": "una puerta que lleva a un patio de juegos y a un orfanato"
+        }
+      ],
+      "confidence": 0.75,
+      "notes": "La misma puerta lleva también al orfanato."
+    },
+    {
+      "id": "rel_008",
+      "source": "ent_007",
+      "target": "ent_005",
+      "predicate": "connected_to",
+      "category": "connectivity",
+      "value": null,
+      "unit": null,
+      "distance_type": null,
+      "frame": "absolute",
+      "polarity": "positive",
+      "modality": "asserted",
+      "explicit": true,
+      "evidence": [
+        {
+          "start": 293,
+          "end": 334,
+          "kind": "direct",
+          "text": "el orfanato conecta con las alcantarillas"
+        }
+      ],
+      "confidence": 0.95,
+      "notes": null
+    },
+    {
+      "id": "rel_009",
+      "source": "ent_005",
+      "target": "ent_008",
+      "predicate": "contains",
+      "category": "connectivity",
+      "value": null,
+      "unit": null,
+      "distance_type": null,
+      "frame": "absolute",
+      "polarity": "positive",
+      "modality": "asserted",
+      "explicit": true,
+      "evidence": [
+        {
+          "start": 346,
+          "end": 387,
+          "kind": "direct",
+          "text": "las alcantarillas tienen un camino oculto"
+        }
+      ],
+      "confidence": 0.85,
+      "notes": "«tienen» = el camino está dentro de las alcantarillas."
+    },
+    {
+      "id": "rel_010",
+      "source": "ent_008",
+      "target": "ent_009",
+      "predicate": "connected_to",
+      "category": "connectivity",
+      "value": null,
+      "unit": null,
+      "distance_type": null,
+      "frame": "absolute",
+      "polarity": "positive",
+      "modality": "asserted",
+      "explicit": true,
+      "evidence": [
+        {
+          "start": 371,
+          "end": 418,
+          "kind": "direct",
+          "text": "un camino oculto que te lleva al sotano secreto"
+        }
+      ],
+      "confidence": 0.9,
+      "notes": "«te lleva» describe adónde da el camino; no hay un actor narrado: no es ruta."
+    },
+    {
+      "id": "rel_011",
+      "source": "ent_001",
+      "target": "ent_009",
+      "predicate": "contains",
+      "category": "connectivity",
+      "value": null,
+      "unit": null,
+      "distance_type": null,
+      "frame": "absolute",
+      "polarity": "positive",
+      "modality": "asserted",
+      "explicit": true,
+      "evidence": [
+        {
+          "start": 404,
+          "end": 444,
+          "kind": "direct",
+          "text": "sotano secreto de la comisaría de la RPD"
+        }
+      ],
+      "confidence": 0.85,
+      "notes": "El sótano es parte de la comisaría (= la RPD, ent_001)."
+    }
+  ],
+  "routes": [],
+  "events": [],
+  "uncertainty": {
+    "level": "medium",
+    "sources": [
+      "pertenencia",
+      "landmark elidido",
+      "correferencia"
+    ],
+    "notes": "rel_001 interpreta «tenía» como parte del recinto; rel_004 tiene el landmark elidido; «la comisaría de la RPD» correfiere con ent_001."
+  },
+  "metadata": {
+    "annotator": "claude_preanotacion",
+    "extractor": "claude_chat",
+    "model": "claude-opus-5-5",
+    "timestamp": "2026-12-11T12:00:00Z",
+    "iteration": 0,
+    "warnings": [],
+    "history_ref": null
+  }
+}

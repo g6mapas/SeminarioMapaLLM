@@ -1,0 +1,491 @@
+{
+  "schema_version": "0.2",
+  "doc_id": "P33",
+  "source": {
+    "text_id": "fnaf_mapa_propio",
+    "title": "Mapa de FNAF explicado en palabras (texto propio)",
+    "author": "Proyecto SeminarioMapaLLM",
+    "year": 2026,
+    "language": "es",
+    "genre": "fictional",
+    "reference_frame": "relative",
+    "spatial_mode": "relative",
+    "license": "CC BY 4.0",
+    "url": null
+  },
+  "status": "ok",
+  "entities": [
+    {
+      "id": "ent_001",
+      "spans": [
+        {
+          "start": 21,
+          "end": 33,
+          "kind": "direct",
+          "text": "la cámara 2A"
+        }
+      ],
+      "head": "cámara 2A",
+      "surface_forms": [
+        "la cámara 2A"
+      ],
+      "type": "FACILITY",
+      "subtype": null,
+      "place_class": "fictional",
+      "mention_type": "literal",
+      "named": true,
+      "geometry_type": "point",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.9,
+      "notes": "En el mapa del juego cada cámara nombra la zona que vigila: se anota como lugar (sala), no como objeto."
+    },
+    {
+      "id": "ent_002",
+      "spans": [
+        {
+          "start": 57,
+          "end": 62,
+          "kind": "direct",
+          "text": "la 2B"
+        }
+      ],
+      "head": "2B",
+      "surface_forms": [
+        "la 2B"
+      ],
+      "type": "FACILITY",
+      "subtype": null,
+      "place_class": "fictional",
+      "mention_type": "literal",
+      "named": true,
+      "geometry_type": "point",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.9,
+      "notes": "Elipsis de «cámara»: «la 2B» = la cámara 2B."
+    },
+    {
+      "id": "ent_003",
+      "spans": [
+        {
+          "start": 107,
+          "end": 111,
+          "kind": "direct",
+          "text": "la 3"
+        }
+      ],
+      "head": "3",
+      "surface_forms": [
+        "la 3"
+      ],
+      "type": "FACILITY",
+      "subtype": null,
+      "place_class": "fictional",
+      "mention_type": "literal",
+      "named": true,
+      "geometry_type": "point",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.9,
+      "notes": null
+    },
+    {
+      "id": "ent_004",
+      "spans": [
+        {
+          "start": 148,
+          "end": 153,
+          "kind": "direct",
+          "text": "la 1C"
+        }
+      ],
+      "head": "1C",
+      "surface_forms": [
+        "la 1C"
+      ],
+      "type": "FACILITY",
+      "subtype": null,
+      "place_class": "fictional",
+      "mention_type": "literal",
+      "named": true,
+      "geometry_type": "point",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.9,
+      "notes": null
+    },
+    {
+      "id": "ent_005",
+      "spans": [
+        {
+          "start": 182,
+          "end": 187,
+          "kind": "direct",
+          "text": "la 1B"
+        }
+      ],
+      "head": "1B",
+      "surface_forms": [
+        "la 1B"
+      ],
+      "type": "FACILITY",
+      "subtype": null,
+      "place_class": "fictional",
+      "mention_type": "literal",
+      "named": true,
+      "geometry_type": "point",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.9,
+      "notes": "Aparece cuatro veces; el span es la primera mención."
+    },
+    {
+      "id": "ent_006",
+      "spans": [
+        {
+          "start": 218,
+          "end": 222,
+          "kind": "direct",
+          "text": "la 5"
+        }
+      ],
+      "head": "5",
+      "surface_forms": [
+        "la 5"
+      ],
+      "type": "FACILITY",
+      "subtype": null,
+      "place_class": "fictional",
+      "mention_type": "literal",
+      "named": true,
+      "geometry_type": "point",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.9,
+      "notes": null
+    },
+    {
+      "id": "ent_007",
+      "spans": [
+        {
+          "start": 245,
+          "end": 250,
+          "kind": "direct",
+          "text": "la 1A"
+        }
+      ],
+      "head": "1A",
+      "surface_forms": [
+        "la 1A"
+      ],
+      "type": "FACILITY",
+      "subtype": null,
+      "place_class": "fictional",
+      "mention_type": "literal",
+      "named": true,
+      "geometry_type": "point",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.9,
+      "notes": null
+    },
+    {
+      "id": "ent_008",
+      "spans": [
+        {
+          "start": 297,
+          "end": 301,
+          "kind": "direct",
+          "text": "la 7"
+        }
+      ],
+      "head": "7",
+      "surface_forms": [
+        "la 7"
+      ],
+      "type": "FACILITY",
+      "subtype": null,
+      "place_class": "fictional",
+      "mention_type": "literal",
+      "named": true,
+      "geometry_type": "point",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.9,
+      "notes": "Aparece dos veces; «la habitación de la 7» se trata como la misma ubicación."
+    },
+    {
+      "id": "ent_009",
+      "spans": [
+        {
+          "start": 363,
+          "end": 374,
+          "kind": "direct",
+          "text": "la cámara 6"
+        }
+      ],
+      "head": "cámara 6",
+      "surface_forms": [
+        "la cámara 6"
+      ],
+      "type": "FACILITY",
+      "subtype": null,
+      "place_class": "fictional",
+      "mention_type": "literal",
+      "named": true,
+      "geometry_type": "point",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.9,
+      "notes": null
+    }
+  ],
+  "relations": [
+    {
+      "id": "rel_001",
+      "source": "ent_001",
+      "target": "ent_002",
+      "predicate": "above",
+      "category": "direction",
+      "value": null,
+      "unit": null,
+      "distance_type": null,
+      "frame": "relative",
+      "polarity": "positive",
+      "modality": "asserted",
+      "explicit": true,
+      "evidence": [
+        {
+          "start": 47,
+          "end": 62,
+          "kind": "direct",
+          "text": "encima de la 2B"
+        }
+      ],
+      "confidence": 0.95,
+      "notes": "«Arriba/abajo» del mapa visto desde arriba: se anota above/below, no north/south."
+    },
+    {
+      "id": "rel_002",
+      "source": "ent_003",
+      "target": "ent_001",
+      "predicate": "left_of",
+      "category": "direction",
+      "value": null,
+      "unit": null,
+      "distance_type": null,
+      "frame": "relative",
+      "polarity": "positive",
+      "modality": "asserted",
+      "explicit": true,
+      "evidence": [
+        {
+          "start": 64,
+          "end": 92,
+          "kind": "direct",
+          "text": "a la izquierda de la primera"
+        }
+      ],
+      "confidence": 0.85,
+      "notes": "«la primera» = la cámara 2A (la primera de las dos recién nombradas)."
+    },
+    {
+      "id": "rel_003",
+      "source": "ent_004",
+      "target": "ent_003",
+      "predicate": "above",
+      "category": "direction",
+      "value": null,
+      "unit": null,
+      "distance_type": null,
+      "frame": "relative",
+      "polarity": "positive",
+      "modality": "asserted",
+      "explicit": true,
+      "evidence": [
+        {
+          "start": 113,
+          "end": 134,
+          "kind": "direct",
+          "text": "arriba a la izquierda"
+        }
+      ],
+      "confidence": 0.5,
+      "notes": "Landmark elidido: se toma la 3 (última mencionada), aunque podría ser la 2A. «Arriba a la izquierda» se divide en above + left_of (rel_004)."
+    },
+    {
+      "id": "rel_004",
+      "source": "ent_004",
+      "target": "ent_003",
+      "predicate": "left_of",
+      "category": "direction",
+      "value": null,
+      "unit": null,
+      "distance_type": null,
+      "frame": "relative",
+      "polarity": "positive",
+      "modality": "asserted",
+      "explicit": true,
+      "evidence": [
+        {
+          "start": 113,
+          "end": 134,
+          "kind": "direct",
+          "text": "arriba a la izquierda"
+        }
+      ],
+      "confidence": 0.5,
+      "notes": "Segunda mitad de «arriba a la izquierda»; mismo landmark elidido que rel_003."
+    },
+    {
+      "id": "rel_005",
+      "source": "ent_005",
+      "target": "ent_004",
+      "predicate": "above",
+      "category": "direction",
+      "value": null,
+      "unit": null,
+      "distance_type": null,
+      "frame": "relative",
+      "polarity": "positive",
+      "modality": "asserted",
+      "explicit": true,
+      "evidence": [
+        {
+          "start": 155,
+          "end": 176,
+          "kind": "direct",
+          "text": "arriba de esta última"
+        }
+      ],
+      "confidence": 0.9,
+      "notes": "«esta última» = la 1C."
+    },
+    {
+      "id": "rel_006",
+      "source": "ent_006",
+      "target": "ent_005",
+      "predicate": "left_of",
+      "category": "direction",
+      "value": null,
+      "unit": null,
+      "distance_type": null,
+      "frame": "relative",
+      "polarity": "positive",
+      "modality": "asserted",
+      "explicit": true,
+      "evidence": [
+        {
+          "start": 189,
+          "end": 212,
+          "kind": "direct",
+          "text": "a la izquierda de la 1B"
+        }
+      ],
+      "confidence": 0.95,
+      "notes": null
+    },
+    {
+      "id": "rel_007",
+      "source": "ent_007",
+      "target": "ent_005",
+      "predicate": "above",
+      "category": "direction",
+      "value": null,
+      "unit": null,
+      "distance_type": null,
+      "frame": "relative",
+      "polarity": "positive",
+      "modality": "asserted",
+      "explicit": true,
+      "evidence": [
+        {
+          "start": 224,
+          "end": 239,
+          "kind": "direct",
+          "text": "arriba de la 1B"
+        }
+      ],
+      "confidence": 0.95,
+      "notes": null
+    },
+    {
+      "id": "rel_008",
+      "source": "ent_008",
+      "target": "ent_005",
+      "predicate": "right_of",
+      "category": "direction",
+      "value": null,
+      "unit": null,
+      "distance_type": null,
+      "frame": "relative",
+      "polarity": "positive",
+      "modality": "asserted",
+      "explicit": true,
+      "evidence": [
+        {
+          "start": 254,
+          "end": 291,
+          "kind": "direct",
+          "text": "a varios metros a la derecha de la 1B"
+        }
+      ],
+      "confidence": 0.9,
+      "notes": "«a varios metros» es una distancia vaga sin número: no se anota distance_of."
+    },
+    {
+      "id": "rel_009",
+      "source": "ent_009",
+      "target": "ent_008",
+      "predicate": "below",
+      "category": "direction",
+      "value": null,
+      "unit": null,
+      "distance_type": null,
+      "frame": "relative",
+      "polarity": "positive",
+      "modality": "asserted",
+      "explicit": true,
+      "evidence": [
+        {
+          "start": 305,
+          "end": 357,
+          "kind": "direct",
+          "text": "justo antes de entrar a la habitación de la 7, abajo"
+        }
+      ],
+      "confidence": 0.6,
+      "notes": "La cámara 6 queda abajo, junto a la entrada de la habitación de la 7. «Justo antes de entrar» sugiere cercanía, pero no se infiere near."
+    }
+  ],
+  "routes": [],
+  "events": [],
+  "uncertainty": {
+    "level": "medium",
+    "sources": [
+      "elipsis del landmark",
+      "correferencia",
+      "marco relativo"
+    ],
+    "notes": "rel_003 y rel_004 tienen el landmark elidido; «la primera» y «esta última» son anáforas; arriba/abajo/izquierda/derecha son del mapa, no cardinales."
+  },
+  "metadata": {
+    "annotator": "claude_preanotacion",
+    "extractor": "claude_chat",
+    "model": "claude-opus-5-5",
+    "timestamp": "2026-12-11T12:00:00Z",
+    "iteration": 0,
+    "warnings": [],
+    "history_ref": null
+  }
+}

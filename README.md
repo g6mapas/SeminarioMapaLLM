@@ -54,7 +54,7 @@ python -X utf8 -m baselines.b0_reglas `
 cd ..
 ```
 
-Resultado esperado del paso 4: `Ran 277 tests ... OK (skipped=6)` si no está el texto de «El Principito». Resultado esperado del paso 5: 50 documentos, 109 entidades, 18 relaciones y 23 rutas; los detalles quedan en `05_implementacion/datos/salidas/b0/`.
+Resultado esperado del paso 4: `Ran 277 tests ... OK (skipped=6)` si no está el texto de «El Principito». Resultado esperado del paso 5: 50 documentos, 98 entidades, 11 relaciones y 22 rutas; los detalles quedan en `05_implementacion/datos/salidas/b0/`.
 
 > En macOS/Linux, activa el entorno con `source .venv/bin/activate` y usa `python -X utf8 -m ...` con las rutas en `/`. Los comandos completos están en [`docs/ejecucion.md`](docs/ejecucion.md).
 
@@ -138,9 +138,9 @@ Estas cifras están respaldadas por artefactos del repositorio, pero **no miden 
 | Resultado | Cifra | Dónde verlo |
 |---|---|---|
 | Corpus total seleccionado | 500 oraciones (50 piloto + 450 ampliación) | `06_corpus/ampliacion/seleccion/corpus_500.csv` |
-| Baseline B0 sobre el piloto | 109 entidades, 18 relaciones, 23 rutas | `05_implementacion/datos/salidas/b0/` |
+| Baseline B0 sobre el piloto | 98 entidades, 11 relaciones, 22 rutas | `05_implementacion/datos/salidas/b0/` |
 | Validez de formato de B0 | 50 de 50 documentos válidos | `05_implementacion/datos/salidas/b0/_validacion.json` |
-| B4 sin red (guion derivado de B0) | 109/18/23, 0 reparaciones, 0 inconsistencias | `05_implementacion/datos/salidas/b4_demo/` |
+| B4 sin red (guion derivado de B0) | 98/11/22, 0 reparaciones, 0 inconsistencias | `05_implementacion/datos/salidas/b4_demo/` |
 | Demo con Gemini (16 oraciones + 8 controles) | 33/10/8 en B1; 0/8 falsos positivos | `05_implementacion/datos/reportes/demo_gemini.md` |
 | «El Principito» · B4 (local) | 433 entidades, 47 relaciones, 58 rutas; 305/305 válidos | `05_implementacion/datos/salidas/principito/b4_gemini/` (no versionado) |
 | «El Principito» · portero (local) | 128 `lugar`, 149 `marco`, 37 `generico`, 88 `no_lugar`, 31 `dudoso` | `05_implementacion/datos/reportes/portero_b4.md` (no versionado) |

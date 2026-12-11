@@ -11,13 +11,20 @@ débiles o sin anclaje solo se usan como relleno y se informan en los avisos.
 Dentro de cada grupo, el round-robin reparte la cuota entre los seis
 fenómenos espaciales nombrados; `otro` queda como último recurso.
 
+> **Reemplazo manual (2026-12-11, rama `Branch-Jean`).** D091–D108 (antes
+> `sintetico_desierto_vidrio`) se reemplazaron por dos textos propios S3 de la
+> partición dev: `quilpue_propio` (D091–D097) y `camaras_propio` (D098–D108).
+> D092 es débil y sin anclaje (creencia falsa, sin lugares). `seleccionar_corpus.py`
+> no conoce este reemplazo: si se vuelve a ejecutar, D091–D108 vuelven a la
+> selección automática. Detalle en `06_corpus/registros/change_log.md`.
+
 | Estrato | Partición | Cuota | Seleccionadas | Fuertes | Débiles | Con anclaje | Déficit | Fenómenos | Textos |
 |---|---|---:|---:|---:|---:|---:|---:|---|---:|
 | S1 | dev | 45 | 45 | 45 | 0 | 45 | 0 | conectividad: 8, direccion: 9, distancia: 9, orientacion: 3, ruta: 8, topologia: 8 | 5 |
 | S1 | test | 90 | 90 | 90 | 0 | 90 | 0 | conectividad: 15, direccion: 16, distancia: 15, orientacion: 14, ruta: 15, topologia: 15 | 9 |
 | S2 | dev | 45 | 45 | 45 | 0 | 45 | 0 | conectividad: 6, direccion: 8, distancia: 8, orientacion: 8, ruta: 7, topologia: 8 | 4 |
 | S2 | test | 90 | 90 | 90 | 0 | 90 | 0 | conectividad: 16, direccion: 6, distancia: 17, orientacion: 17, ruta: 17, topologia: 17 | 6 |
-| S3 | dev | 30 | 30 | 30 | 0 | 30 | 0 | conectividad: 1, direccion: 9, orientacion: 5, ruta: 7, topologia: 8 | 2 |
+| S3 | dev | 30 | 30 | 29 | 1 | 29 | 0 | conectividad: 8, direccion: 5, orientacion: 6, ruta: 6, topologia: 5 | 3 |
 | S3 | test | 60 | 60 | 60 | 0 | 60 | 0 | conectividad: 6, direccion: 14, orientacion: 13, ruta: 13, topologia: 14 | 3 |
 | S4 | dev | 30 | 30 | 30 | 0 | 30 | 0 | conectividad: 4, direccion: 6, distancia: 6, orientacion: 5, ruta: 4, topologia: 5 | 3 |
 | S4 | test | 60 | 60 | 60 | 0 | 60 | 0 | conectividad: 8, direccion: 11, distancia: 11, orientacion: 10, ruta: 10, topologia: 10 | 6 |

@@ -1,0 +1,364 @@
+{
+  "schema_version": "0.2",
+  "doc_id": "D102",
+  "source": {
+    "text_id": "camaras_propio",
+    "title": "Mapa de cámaras, pasillos y ventilaciones explicado en palabras (texto propio)",
+    "author": "Proyecto SeminarioMapaLLM",
+    "year": 2026,
+    "language": "es",
+    "genre": "fictional",
+    "reference_frame": "intrinsic",
+    "spatial_mode": "relative",
+    "license": "CC BY 4.0",
+    "url": null
+  },
+  "status": "ok",
+  "entities": [
+    {
+      "id": "ent_001",
+      "spans": [
+        {
+          "start": 0,
+          "end": 10,
+          "kind": "direct",
+          "text": "El pasillo"
+        }
+      ],
+      "head": "pasillo",
+      "surface_forms": [
+        "El pasillo"
+      ],
+      "type": "ROUTE",
+      "subtype": null,
+      "place_class": "fictional",
+      "mention_type": "literal",
+      "named": false,
+      "geometry_type": "line",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.9,
+      "notes": "Pasillo de la cámara 5."
+    },
+    {
+      "id": "ent_002",
+      "spans": [
+        {
+          "start": 14,
+          "end": 25,
+          "kind": "direct",
+          "text": "la cámara 5"
+        }
+      ],
+      "head": "cámara 5",
+      "surface_forms": [
+        "la cámara 5"
+      ],
+      "type": "FACILITY",
+      "subtype": null,
+      "place_class": "fictional",
+      "mention_type": "literal",
+      "named": true,
+      "geometry_type": "point",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.9,
+      "notes": "Cada cámara nombra la zona que vigila: se anota como lugar."
+    },
+    {
+      "id": "ent_003",
+      "spans": [
+        {
+          "start": 90,
+          "end": 105,
+          "kind": "direct",
+          "text": "una ventilación"
+        }
+      ],
+      "head": "ventilación",
+      "surface_forms": [
+        "una ventilación"
+      ],
+      "type": "ROUTE",
+      "subtype": null,
+      "place_class": "fictional",
+      "mention_type": "literal",
+      "named": false,
+      "geometry_type": "line",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.9,
+      "notes": "Une el pasillo de la cámara 5 con el pasillo en forma de L. Conducto por el que se puede pasar: ROUTE, línea. Las ventilaciones son entidades; las puertas no."
+    },
+    {
+      "id": "ent_004",
+      "spans": [
+        {
+          "start": 107,
+          "end": 119,
+          "kind": "direct",
+          "text": "uno paralelo"
+        }
+      ],
+      "head": "paralelo",
+      "surface_forms": [
+        "uno paralelo"
+      ],
+      "type": "ROUTE",
+      "subtype": null,
+      "place_class": "fictional",
+      "mention_type": "literal",
+      "named": false,
+      "geometry_type": "line",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.9,
+      "notes": "Elipsis: «uno [de los 3 pasillos] paralelo»; luego «el paralelo»."
+    },
+    {
+      "id": "ent_005",
+      "spans": [
+        {
+          "start": 121,
+          "end": 139,
+          "kind": "direct",
+          "text": "otro perpendicular"
+        }
+      ],
+      "head": "perpendicular",
+      "surface_forms": [
+        "otro perpendicular"
+      ],
+      "type": "ROUTE",
+      "subtype": null,
+      "place_class": "fictional",
+      "mention_type": "literal",
+      "named": false,
+      "geometry_type": "line",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.9,
+      "notes": "Elipsis: «otro [pasillo] perpendicular»; luego «perpendicular». El inventario no tiene perpendicular_to: la perpendicularidad queda en notas."
+    },
+    {
+      "id": "ent_006",
+      "spans": [
+        {
+          "start": 143,
+          "end": 152,
+          "kind": "direct",
+          "text": "el último"
+        }
+      ],
+      "head": "último",
+      "surface_forms": [
+        "el último"
+      ],
+      "type": "ROUTE",
+      "subtype": null,
+      "place_class": "fictional",
+      "mention_type": "literal",
+      "named": false,
+      "geometry_type": "line",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.9,
+      "notes": "El tercer pasillo, en forma de L; luego «el que tiene ambas». El inventario no tiene perpendicular_to: la perpendicularidad queda en notas."
+    }
+  ],
+  "relations": [
+    {
+      "id": "rel_001",
+      "source": "ent_001",
+      "target": "ent_002",
+      "predicate": "contains",
+      "category": "connectivity",
+      "value": null,
+      "unit": null,
+      "distance_type": null,
+      "frame": "absolute",
+      "polarity": "positive",
+      "modality": "asserted",
+      "explicit": true,
+      "evidence": [
+        {
+          "start": 0,
+          "end": 25,
+          "kind": "direct",
+          "text": "El pasillo de la cámara 5"
+        }
+      ],
+      "confidence": 0.9,
+      "notes": null
+    },
+    {
+      "id": "rel_002",
+      "source": "ent_003",
+      "target": "ent_001",
+      "predicate": "connected_to",
+      "category": "connectivity",
+      "value": null,
+      "unit": null,
+      "distance_type": null,
+      "frame": "absolute",
+      "polarity": "positive",
+      "modality": "asserted",
+      "explicit": true,
+      "evidence": [
+        {
+          "start": 74,
+          "end": 105,
+          "kind": "direct",
+          "text": "uno a traves de una ventilación"
+        }
+      ],
+      "confidence": 0.85,
+      "notes": "Grafía del texto («traves»), sin corregir."
+    },
+    {
+      "id": "rel_003",
+      "source": "ent_004",
+      "target": "ent_001",
+      "predicate": "parallel_to",
+      "category": "orientation",
+      "value": null,
+      "unit": null,
+      "distance_type": null,
+      "frame": "absolute",
+      "polarity": "positive",
+      "modality": "asserted",
+      "explicit": true,
+      "evidence": [
+        {
+          "start": 107,
+          "end": 119,
+          "kind": "direct",
+          "text": "uno paralelo"
+        }
+      ],
+      "confidence": 0.85,
+      "notes": "Paralelo al pasillo de la cámara 5 (referencia implícita)."
+    },
+    {
+      "id": "rel_004",
+      "source": "ent_006",
+      "target": "ent_001",
+      "predicate": "parallel_to",
+      "category": "orientation",
+      "value": null,
+      "unit": null,
+      "distance_type": null,
+      "frame": "absolute",
+      "polarity": "positive",
+      "modality": "asserted",
+      "explicit": true,
+      "evidence": [
+        {
+          "start": 143,
+          "end": 193,
+          "kind": "direct",
+          "text": "el último cumple con ambos ya que tiene forma de L"
+        }
+      ],
+      "confidence": 0.7,
+      "notes": "Un tramo de la L es paralelo y el otro perpendicular. El inventario no tiene perpendicular_to: la perpendicularidad queda en notas."
+    },
+    {
+      "id": "rel_005",
+      "source": "ent_004",
+      "target": "ent_001",
+      "predicate": "connected_to",
+      "category": "connectivity",
+      "value": null,
+      "unit": null,
+      "distance_type": null,
+      "frame": "absolute",
+      "polarity": "positive",
+      "modality": "asserted",
+      "explicit": true,
+      "evidence": [
+        {
+          "start": 209,
+          "end": 257,
+          "kind": "direct",
+          "text": "el paralelo y perpendicular conectan con puertas"
+        }
+      ],
+      "confidence": 0.9,
+      "notes": "«en ese orden» asigna una puerta a cada uno. Las puertas no son entidades."
+    },
+    {
+      "id": "rel_006",
+      "source": "ent_005",
+      "target": "ent_001",
+      "predicate": "connected_to",
+      "category": "connectivity",
+      "value": null,
+      "unit": null,
+      "distance_type": null,
+      "frame": "absolute",
+      "polarity": "positive",
+      "modality": "asserted",
+      "explicit": true,
+      "evidence": [
+        {
+          "start": 237,
+          "end": 257,
+          "kind": "direct",
+          "text": "conectan con puertas"
+        }
+      ],
+      "confidence": 0.9,
+      "notes": null
+    },
+    {
+      "id": "rel_007",
+      "source": "ent_003",
+      "target": "ent_006",
+      "predicate": "connected_to",
+      "category": "connectivity",
+      "value": null,
+      "unit": null,
+      "distance_type": null,
+      "frame": "absolute",
+      "polarity": "positive",
+      "modality": "asserted",
+      "explicit": true,
+      "evidence": [
+        {
+          "start": 261,
+          "end": 295,
+          "kind": "direct",
+          "text": "el que tiene ambas con ventilación"
+        }
+      ],
+      "confidence": 0.8,
+      "notes": "«el que tiene ambas» = el pasillo en forma de L."
+    }
+  ],
+  "routes": [],
+  "events": [],
+  "uncertainty": {
+    "level": "medium",
+    "sources": [
+      "elipsis",
+      "predicado ausente"
+    ],
+    "notes": "Tres pasillos se nombran por elipsis («uno», «otro», «el último»). Falta perpendicular_to en el inventario."
+  },
+  "metadata": {
+    "annotator": "claude_preanotacion",
+    "extractor": "claude_chat",
+    "model": "claude-opus-5-5",
+    "timestamp": "2026-12-11T12:00:00Z",
+    "iteration": 0,
+    "warnings": [],
+    "history_ref": null
+  }
+}

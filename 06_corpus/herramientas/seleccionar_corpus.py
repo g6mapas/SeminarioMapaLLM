@@ -39,6 +39,9 @@ import corpus_comun as comun
 
 SALIDA = comun.AMPLIACION / "seleccion"
 
+# AVISO (2026-12-11, rama Branch-Jean): D091-D108 se reemplazaron a mano por textos
+# propios S3 (quilpue_propio, camaras_propio; ver registros/change_log.md). Si este
+# script se vuelve a ejecutar, esas posiciones vuelven a la selección automática.
 CAMPOS_SELECCION = [
     "oracion_id", "doc_id", "origen", "particion", "estrato", "estrato_nombre",
     "fuente", "text_id", "obra_id", "grupo_fuga", "titulo", "autor", "anio",

@@ -1,0 +1,115 @@
+{
+  "schema_version": "0.2",
+  "doc_id": "D108",
+  "source": {
+    "text_id": "camaras_propio",
+    "title": "Mapa de cámaras, pasillos y ventilaciones explicado en palabras (texto propio)",
+    "author": "Proyecto SeminarioMapaLLM",
+    "year": 2026,
+    "language": "es",
+    "genre": "fictional",
+    "reference_frame": "intrinsic",
+    "spatial_mode": "relative",
+    "license": "CC BY 4.0",
+    "url": null
+  },
+  "status": "ok",
+  "entities": [
+    {
+      "id": "ent_001",
+      "spans": [
+        {
+          "start": 0,
+          "end": 11,
+          "kind": "direct",
+          "text": "La cámara 1"
+        }
+      ],
+      "head": "cámara 1",
+      "surface_forms": [
+        "La cámara 1"
+      ],
+      "type": "FACILITY",
+      "subtype": null,
+      "place_class": "fictional",
+      "mention_type": "literal",
+      "named": true,
+      "geometry_type": "point",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.9,
+      "notes": "Cada cámara nombra la zona que vigila: se anota como lugar."
+    },
+    {
+      "id": "ent_002",
+      "spans": [
+        {
+          "start": 64,
+          "end": 79,
+          "kind": "direct",
+          "text": "el protagonista"
+        }
+      ],
+      "head": "protagonista",
+      "surface_forms": [
+        "el protagonista"
+      ],
+      "type": "LOCATION",
+      "subtype": null,
+      "place_class": "fictional",
+      "mention_type": "literal",
+      "named": false,
+      "geometry_type": "point",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.7,
+      "notes": "Metonimia: el protagonista = la sala donde está. Revisar en adjudicación."
+    }
+  ],
+  "relations": [
+    {
+      "id": "rel_001",
+      "source": "ent_001",
+      "target": "ent_002",
+      "predicate": "connected_to",
+      "category": "connectivity",
+      "value": null,
+      "unit": null,
+      "distance_type": null,
+      "frame": "absolute",
+      "polarity": "positive",
+      "modality": "asserted",
+      "explicit": true,
+      "evidence": [
+        {
+          "start": 0,
+          "end": 79,
+          "kind": "direct",
+          "text": "La cámara 1 conecta con directamente a través de una puerta con el protagonista"
+        }
+      ],
+      "confidence": 0.9,
+      "notes": "Por una puerta. Se conserva «conecta con directamente» tal como está escrito."
+    }
+  ],
+  "routes": [],
+  "events": [],
+  "uncertainty": {
+    "level": "medium",
+    "sources": [
+      "metonimia"
+    ],
+    "notes": "«el protagonista» se anota como lugar por metonimia."
+  },
+  "metadata": {
+    "annotator": "claude_preanotacion",
+    "extractor": "claude_chat",
+    "model": "claude-opus-5-5",
+    "timestamp": "2026-12-11T12:00:00Z",
+    "iteration": 0,
+    "warnings": [],
+    "history_ref": null
+  }
+}

@@ -5,6 +5,13 @@ ficticio propio. La selección es determinista: los índices se refieren a
 `indice_estrato` en `06_corpus/piloto/candidatas.jsonl` y, para S3, a prefijos
 textuales del archivo `sintetico_ficcion.txt`.
 
+> **Reemplazo manual (2026-12-11, rama `Branch-Jean`).** P31–P38 ya no salen de
+> `sintetico_ficcion.txt`: se reemplazaron por cuatro textos propios del estrato S3
+> (`hogwarts_propio`, `fnaf_mapa_propio`, `re2_recorrido_propio` y `mitchell_propio`).
+> P39 y P40 siguen saliendo de `sintetico_ficcion.txt`. `seleccionar_piloto.py` no
+> conoce este reemplazo: si se vuelve a ejecutar, P31–P38 vuelven al texto sintético.
+> Detalle en `registros/change_log.md`.
+
 | ID | Estrato | Fuente | Palabras | Oración |
 |---|---|---|---|---|
 | P01 | S1 | wiki_biobio.txt | 17 | El río Biobío nace en la ribera este de la laguna Galletué, en la reserva nacional homónima. |
@@ -37,14 +44,14 @@ textuales del archivo `sintetico_ficcion.txt`.
 | P28 | S2 | quijote.txt | 48 | Estando, pues, los dos allí, sosegados y a la sombra, llegó a sus oídos una voz que, sin acompañarla son de algún otro instrumento, dulce y regaladamente sonaba, de que no poco se admiraron, por parecerles que aquél no era lugar donde pudiese haber quien tan bien cantase. |
 | P29 | S2 | quijote.txt | 42 | De allí a un poco, salió de una recámara Luscinda, acompañada de su madre y de dos doncellas suyas, tan bien aderezada y compuesta como su calidad y hermosura merecían, y como quien era la perfeción de la gala y bizarría cortesana. |
 | P30 | S2 | quijote.txt | 24 | Llegó el desposado a abrazar a su esposa, y ella, poniéndose la mano sobre el corazón, cayó desmayada en los brazos de su madre. |
-| P31 | S3 | sintetico_ficcion.txt | 18 | El camino de Vardhal salía de la aldea de Bruma y ascendía hacia el norte durante tres leguas. |
-| P32 | S3 | sintetico_ficcion.txt | 16 | A medio camino, el sendero bordeaba un lago oscuro y luego cruzaba el bosque de Ceniza. |
-| P33 | S3 | sintetico_ficcion.txt | 19 | Al otro lado del bosque se alzaba la torre de Obsidiana, frente a la muralla este de la ciudad. |
-| P34 | S3 | sintetico_ficcion.txt | 13 | Los viajeros que llegaban al amanecer solían detenerse junto al puente de piedra. |
-| P35 | S3 | sintetico_ficcion.txt | 12 | La ciudad de Alderán se extendía a ambas orillas del río Sereno. |
-| P36 | S3 | sintetico_ficcion.txt | 21 | Al oeste del río se encontraba el barrio de los artesanos, mientras que al este se alzaba el palacio del consejo. |
-| P37 | S3 | sintetico_ficcion.txt | 13 | Una muralla baja rodeaba el barrio antiguo y se abría en cuatro puertas. |
-| P38 | S3 | sintetico_ficcion.txt | 17 | Cerca de la puerta norte había una posada, y detrás de ella, un pequeño jardín de hierbas. |
+| P31 | S3 | hogwarts_propio.txt | 42 | Saliendo por la salida sur de Hogwarts se encontraba el lago, al suroeste estaba el campo de quiditch, por la salida oeste se encontraba la cabaña de Hagrid, y un poco más al norte de esta última se encontraba el sauce boxeador. |
+| P32 | S3 | hogwarts_propio.txt | 13 | Y al sur de todo lo anterior, se encontraba el pueblo de Hogsmade. |
+| P33 | S3 | fnaf_mapa_propio.txt | 83 | Visto desde un mapa, la cámara 2A se encuentra encima de la 2B, a la izquierda de la primera, se encuentra la 3, arriba a la izquierda se encuentra la 1C, arriba de esta última está la 1B, a la izquierda de la 1B está la 5, arriba de la 1B está la 1A, y a varios metros a la derecha de la 1B está la 7, y justo antes de entrar a la habitación de la 7, abajo está la cámara 6. |
+| P34 | S3 | re2_recorrido_propio.txt | 15 | El recorrido que hacen los protagonistas de Resident Evil 2, para salir de Racoon City. |
+| P35 | S3 | re2_recorrido_propio.txt | 80 | La RPD (Racoon Police Department) tenía un estacionamiento, que su salida llevaba a la calle trasera, donde a la derecha había una tienda de armas, y una entrada a las alcantarillas, antes de llegar siquiera a la tienda de armas, hay una puerta que lleva a un patio de juegos y a un orfanato, el orfanato conecta con las alcantarillas también, y las alcantarillas tienen un camino oculto que te lleva al sotano secreto de la comisaría de la RPD. |
+| P36 | S3 | re2_recorrido_propio.txt | 41 | Dentro de las alcantarillas te llevan a un tren que solo se puede acceder con permisos que te llevan a los laboratorios secretos de Umbrella, donde bajando por el ascensor te manda a un tren que te saca de Racoon City. |
+| P37 | S3 | mitchell_propio.txt | 46 | Mitchell y su grupo viajaron por 5 kilometros hacia el pueblo desde la base, donde llegaron y recogieron suministros y volvieron a la base, unos días después, viajaron por el mismo camino, pero siguieron una ruta distinta, llegando a un bosque, en el cual se perdieron. |
+| P38 | S3 | mitchell_propio.txt | 21 | Después de 2 días de viaje, encontraron un lago, y a un par de metros un templo de los dioses griegos. |
 | P39 | S3 | sintetico_ficcion.txt | 19 | El reino de Elyria limitaba al norte con las montañas Grises y al sur con el desierto de Sal. |
 | P40 | S3 | sintetico_ficcion.txt | 17 | Los contrabandistas cruzaban el río por un vado estrecho, a dos días de camino de la capital. |
 | P41 | S4 | bernal_diaz.txt | 71 | En 8 dias del mes de Febrero del año de 1517 años salimos de la Habana, y nos hicimos á la vela en el puerto de Jaruco, que ansí se llama entre los indios, y es la banda del Norte, y en doce dias doblamos la de San Anton, que por otro nombre en la isla de Cuba se llama la tierra de los Guanataveis, que son unos indios como salvajes. |

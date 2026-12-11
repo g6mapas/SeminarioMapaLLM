@@ -1,0 +1,249 @@
+{
+  "schema_version": "0.2",
+  "doc_id": "P36",
+  "source": {
+    "text_id": "re2_recorrido_propio",
+    "title": "Recorrido para salir de Racoon City en Resident Evil 2 (texto propio)",
+    "author": "Proyecto SeminarioMapaLLM",
+    "year": 2026,
+    "language": "es",
+    "genre": "fictional",
+    "reference_frame": "mixed",
+    "spatial_mode": "relative",
+    "license": "CC BY 4.0",
+    "url": null
+  },
+  "status": "ok",
+  "entities": [
+    {
+      "id": "ent_001",
+      "spans": [
+        {
+          "start": 10,
+          "end": 27,
+          "kind": "direct",
+          "text": "las alcantarillas"
+        }
+      ],
+      "head": "alcantarillas",
+      "surface_forms": [
+        "las alcantarillas"
+      ],
+      "type": "FACILITY",
+      "subtype": null,
+      "place_class": "fictional",
+      "mention_type": "literal",
+      "named": false,
+      "geometry_type": "polygon",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.9,
+      "notes": null
+    },
+    {
+      "id": "ent_002",
+      "spans": [
+        {
+          "start": 40,
+          "end": 47,
+          "kind": "direct",
+          "text": "un tren"
+        }
+      ],
+      "head": "tren",
+      "surface_forms": [
+        "un tren"
+      ],
+      "type": "ROUTE",
+      "subtype": null,
+      "place_class": "fictional",
+      "mention_type": "literal",
+      "named": false,
+      "geometry_type": "line",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.9,
+      "notes": "Se anota la línea del tren como lugar de paso; el vehículo no es entidad."
+    },
+    {
+      "id": "ent_003",
+      "spans": [
+        {
+          "start": 103,
+          "end": 140,
+          "kind": "direct",
+          "text": "los laboratorios secretos de Umbrella"
+        }
+      ],
+      "head": "laboratorios",
+      "surface_forms": [
+        "los laboratorios secretos de Umbrella"
+      ],
+      "type": "FACILITY",
+      "subtype": null,
+      "place_class": "fictional",
+      "mention_type": "literal",
+      "named": false,
+      "geometry_type": "point",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.9,
+      "notes": "«de Umbrella» indica pertenencia; no se anota relación."
+    },
+    {
+      "id": "ent_004",
+      "spans": [
+        {
+          "start": 183,
+          "end": 190,
+          "kind": "direct",
+          "text": "un tren"
+        }
+      ],
+      "head": "tren",
+      "surface_forms": [
+        "un tren"
+      ],
+      "type": "ROUTE",
+      "subtype": null,
+      "place_class": "fictional",
+      "mention_type": "literal",
+      "named": false,
+      "geometry_type": "line",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.9,
+      "notes": "Segundo tren, distinto del primero."
+    },
+    {
+      "id": "ent_005",
+      "spans": [
+        {
+          "start": 206,
+          "end": 217,
+          "kind": "direct",
+          "text": "Racoon City"
+        }
+      ],
+      "head": "Racoon City",
+      "surface_forms": [
+        "Racoon City"
+      ],
+      "type": "GPE",
+      "subtype": null,
+      "place_class": "fictional",
+      "mention_type": "literal",
+      "named": true,
+      "geometry_type": "point",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.9,
+      "notes": "Grafía del texto («Racoon»), sin corregir."
+    }
+  ],
+  "relations": [],
+  "routes": [
+    {
+      "id": "route_001",
+      "actor": "los protagonistas",
+      "actor_entity": null,
+      "steps": [
+        {
+          "order": 1,
+          "action": "arrive",
+          "landmark": "ent_002",
+          "path": null,
+          "explicit": true,
+          "evidence": [
+            {
+              "start": 0,
+              "end": 47,
+              "kind": "direct",
+              "text": "Dentro de las alcantarillas te llevan a un tren"
+            }
+          ],
+          "notes": "Parte desde las alcantarillas (origin)."
+        },
+        {
+          "order": 2,
+          "action": "arrive",
+          "landmark": "ent_003",
+          "path": "ent_002",
+          "explicit": true,
+          "evidence": [
+            {
+              "start": 91,
+              "end": 140,
+              "kind": "direct",
+              "text": "te llevan a los laboratorios secretos de Umbrella"
+            }
+          ],
+          "notes": "El tren lleva a los laboratorios. «solo se puede acceder con permisos» es una condición de acceso, no espacial."
+        },
+        {
+          "order": 3,
+          "action": "arrive",
+          "landmark": "ent_004",
+          "path": null,
+          "explicit": true,
+          "evidence": [
+            {
+              "start": 148,
+              "end": 190,
+              "kind": "direct",
+              "text": "bajando por el ascensor te manda a un tren"
+            }
+          ],
+          "notes": "«bajando por el ascensor»: movimiento vertical sin valor en el enum de direcciones; el ascensor no se anota como entidad."
+        },
+        {
+          "order": 4,
+          "action": "depart",
+          "landmark": "ent_005",
+          "path": "ent_004",
+          "explicit": true,
+          "evidence": [
+            {
+              "start": 195,
+              "end": 217,
+              "kind": "direct",
+              "text": "te saca de Racoon City"
+            }
+          ],
+          "notes": "Salida de la ciudad en el segundo tren."
+        }
+      ],
+      "origin": "ent_001",
+      "destination": null,
+      "direction": null,
+      "distance_total": null,
+      "distance_unit": null,
+      "means": "vehicle",
+      "confidence": 0.8,
+      "notes": "«te» es el tú genérico de una guía de juego; el actor se resuelve con R01. El destino queda fuera de la ciudad y no se nombra."
+    }
+  ],
+  "events": [],
+  "uncertainty": {
+    "level": "medium",
+    "sources": [
+      "actor genérico",
+      "entidades vehículo/lugar"
+    ],
+    "notes": "El actor «te» se resuelve con el contexto (R01). Los trenes se anotan como líneas (ROUTE), decisión a revisar en adjudicación."
+  },
+  "metadata": {
+    "annotator": "claude_preanotacion",
+    "extractor": "claude_chat",
+    "model": "claude-opus-5-5",
+    "timestamp": "2026-12-11T12:00:00Z",
+    "iteration": 0,
+    "warnings": [],
+    "history_ref": null
+  }
+}

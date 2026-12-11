@@ -1,0 +1,266 @@
+{
+  "schema_version": "0.2",
+  "doc_id": "P31",
+  "source": {
+    "text_id": "hogwarts_propio",
+    "title": "Alrededores de Hogwarts (texto propio)",
+    "author": "Proyecto SeminarioMapaLLM",
+    "year": 2026,
+    "language": "es",
+    "genre": "fictional",
+    "reference_frame": "absolute",
+    "spatial_mode": "relative",
+    "license": "CC BY 4.0",
+    "url": null
+  },
+  "status": "ok",
+  "entities": [
+    {
+      "id": "ent_001",
+      "spans": [
+        {
+          "start": 30,
+          "end": 38,
+          "kind": "direct",
+          "text": "Hogwarts"
+        }
+      ],
+      "head": "Hogwarts",
+      "surface_forms": [
+        "Hogwarts"
+      ],
+      "type": "FACILITY",
+      "subtype": null,
+      "place_class": "fictional",
+      "mention_type": "literal",
+      "named": true,
+      "geometry_type": "point",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.9,
+      "notes": "Castillo-colegio: FACILITY. Topónimos del universo de Harry Potter; el texto es propio."
+    },
+    {
+      "id": "ent_002",
+      "spans": [
+        {
+          "start": 53,
+          "end": 60,
+          "kind": "direct",
+          "text": "el lago"
+        }
+      ],
+      "head": "lago",
+      "surface_forms": [
+        "el lago"
+      ],
+      "type": "LOCATION",
+      "subtype": null,
+      "place_class": "fictional",
+      "mention_type": "literal",
+      "named": false,
+      "geometry_type": "polygon",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.9,
+      "notes": "Sin nombre propio, pero pertenece al mundo inventado del texto."
+    },
+    {
+      "id": "ent_003",
+      "spans": [
+        {
+          "start": 81,
+          "end": 101,
+          "kind": "direct",
+          "text": "el campo de quiditch"
+        }
+      ],
+      "head": "campo",
+      "surface_forms": [
+        "el campo de quiditch"
+      ],
+      "type": "FACILITY",
+      "subtype": null,
+      "place_class": "fictional",
+      "mention_type": "literal",
+      "named": false,
+      "geometry_type": "polygon",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.9,
+      "notes": "Instalación deportiva extensa: FACILITY con geometría de área."
+    },
+    {
+      "id": "ent_004",
+      "spans": [
+        {
+          "start": 137,
+          "end": 156,
+          "kind": "direct",
+          "text": "la cabaña de Hagrid"
+        }
+      ],
+      "head": "cabaña",
+      "surface_forms": [
+        "la cabaña de Hagrid"
+      ],
+      "type": "FACILITY",
+      "subtype": null,
+      "place_class": "fictional",
+      "mention_type": "literal",
+      "named": false,
+      "geometry_type": "point",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.9,
+      "notes": "«de Hagrid» es posesión: no se anota como relación."
+    },
+    {
+      "id": "ent_005",
+      "spans": [
+        {
+          "start": 210,
+          "end": 227,
+          "kind": "direct",
+          "text": "el sauce boxeador"
+        }
+      ],
+      "head": "sauce",
+      "surface_forms": [
+        "el sauce boxeador"
+      ],
+      "type": "LANDMARK",
+      "subtype": null,
+      "place_class": "fictional",
+      "mention_type": "literal",
+      "named": false,
+      "geometry_type": "point",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.9,
+      "notes": "Árbol aislado usado como punto de referencia: LANDMARK."
+    }
+  ],
+  "relations": [
+    {
+      "id": "rel_001",
+      "source": "ent_002",
+      "target": "ent_001",
+      "predicate": "south_of",
+      "category": "direction",
+      "value": null,
+      "unit": null,
+      "distance_type": null,
+      "frame": "absolute",
+      "polarity": "positive",
+      "modality": "asserted",
+      "explicit": true,
+      "evidence": [
+        {
+          "start": 9,
+          "end": 38,
+          "kind": "direct",
+          "text": "por la salida sur de Hogwarts"
+        }
+      ],
+      "confidence": 0.9,
+      "notes": "La dirección se expresa con «la salida sur»: el lago queda al sur de Hogwarts. La salida no se anota como entidad aparte."
+    },
+    {
+      "id": "rel_002",
+      "source": "ent_003",
+      "target": "ent_001",
+      "predicate": "southwest_of",
+      "category": "direction",
+      "value": null,
+      "unit": null,
+      "distance_type": null,
+      "frame": "absolute",
+      "polarity": "positive",
+      "modality": "asserted",
+      "explicit": true,
+      "evidence": [
+        {
+          "start": 62,
+          "end": 73,
+          "kind": "direct",
+          "text": "al suroeste"
+        }
+      ],
+      "confidence": 0.7,
+      "notes": "Landmark elidido. Se interpreta Hogwarts (el punto de referencia de toda la oración); también podría leerse respecto del lago. Revisar en adjudicación."
+    },
+    {
+      "id": "rel_003",
+      "source": "ent_004",
+      "target": "ent_001",
+      "predicate": "west_of",
+      "category": "direction",
+      "value": null,
+      "unit": null,
+      "distance_type": null,
+      "frame": "absolute",
+      "polarity": "positive",
+      "modality": "asserted",
+      "explicit": true,
+      "evidence": [
+        {
+          "start": 103,
+          "end": 122,
+          "kind": "direct",
+          "text": "por la salida oeste"
+        }
+      ],
+      "confidence": 0.85,
+      "notes": "«la salida oeste» se entiende de Hogwarts por elipsis."
+    },
+    {
+      "id": "rel_004",
+      "source": "ent_005",
+      "target": "ent_004",
+      "predicate": "north_of",
+      "category": "direction",
+      "value": null,
+      "unit": null,
+      "distance_type": null,
+      "frame": "absolute",
+      "polarity": "positive",
+      "modality": "asserted",
+      "explicit": true,
+      "evidence": [
+        {
+          "start": 160,
+          "end": 195,
+          "kind": "direct",
+          "text": "un poco más al norte de esta última"
+        }
+      ],
+      "confidence": 0.9,
+      "notes": "«esta última» correfiere con la cabaña de Hagrid (ent_004). «un poco más» indica cercanía, pero no se infiere una relación near aparte."
+    }
+  ],
+  "routes": [],
+  "events": [],
+  "uncertainty": {
+    "level": "medium",
+    "sources": [
+      "elipsis del landmark",
+      "correferencia"
+    ],
+    "notes": "rel_002 tiene el landmark elidido; rel_004 usa la anáfora «esta última»."
+  },
+  "metadata": {
+    "annotator": "claude_preanotacion",
+    "extractor": "claude_chat",
+    "model": "claude-opus-5-5",
+    "timestamp": "2026-12-11T12:00:00Z",
+    "iteration": 0,
+    "warnings": [],
+    "history_ref": null
+  }
+}

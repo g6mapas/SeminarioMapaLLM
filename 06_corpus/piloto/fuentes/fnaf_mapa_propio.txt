@@ -1,0 +1,7 @@
+Texto escrito para el proyecto SeminarioMapaLLM.
+Licencia: CC BY 4.0. Autor: Proyecto SeminarioMapaLLM (2026).
+Contexto: mapa de cámaras de Five Nights at Freddy's explicado en palabras; no reproduce material del juego.
+
+=== Pasaje 1: mapa de cámaras ===
+
+Visto desde un mapa, la cámara 2A se encuentra encima de la 2B, a la izquierda de la primera, se encuentra la 3, arriba a la izquierda se encuentra la 1C, arriba de esta última está la 1B, a la izquierda de la 1B está la 5, arriba de la 1B está la 1A, y a varios metros a la derecha de la 1B está la 7, y justo antes de entrar a la habitación de la 7, abajo está la cámara 6.

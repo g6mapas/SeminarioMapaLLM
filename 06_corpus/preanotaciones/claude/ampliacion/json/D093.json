@@ -1,0 +1,155 @@
+{
+  "schema_version": "0.2",
+  "doc_id": "D093",
+  "source": {
+    "text_id": "quilpue_propio",
+    "title": "El regreso de P a Quilpué (texto propio)",
+    "author": "Proyecto SeminarioMapaLLM",
+    "year": 2026,
+    "language": "es",
+    "genre": "fictional",
+    "reference_frame": "mixed",
+    "spatial_mode": "mixed",
+    "license": "CC BY 4.0",
+    "url": null
+  },
+  "status": "ok",
+  "entities": [
+    {
+      "id": "ent_001",
+      "spans": [
+        {
+          "start": 59,
+          "end": 66,
+          "kind": "direct",
+          "text": "Quilpué"
+        }
+      ],
+      "head": "Quilpué",
+      "surface_forms": [
+        "Quilpué"
+      ],
+      "type": "GPE",
+      "subtype": null,
+      "place_class": "mixed",
+      "mention_type": "literal",
+      "named": true,
+      "geometry_type": "point",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.9,
+      "notes": "Ciudad real transformada por la ficción («lo que solía ser»): mixed (guía §5.3, como «el Santiago de 2050»)."
+    },
+    {
+      "id": "ent_002",
+      "spans": [
+        {
+          "start": 178,
+          "end": 185,
+          "kind": "direct",
+          "text": "su casa"
+        }
+      ],
+      "head": "casa",
+      "surface_forms": [
+        "su casa"
+      ],
+      "type": "FACILITY",
+      "subtype": null,
+      "place_class": "unknown",
+      "mention_type": "literal",
+      "named": false,
+      "geometry_type": "point",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.9,
+      "notes": "«la que alguna vez fue su casa»: la casa de P. Sin indicios de un lugar real identificable: place_class = unknown."
+    }
+  ],
+  "relations": [],
+  "routes": [
+    {
+      "id": "route_001",
+      "actor": "P",
+      "actor_entity": null,
+      "steps": [
+        {
+          "order": 1,
+          "action": "arrive",
+          "landmark": "ent_001",
+          "path": null,
+          "explicit": true,
+          "evidence": [
+            {
+              "start": 34,
+              "end": 66,
+              "kind": "direct",
+              "text": "llegó a lo que solía ser Quilpué"
+            }
+          ],
+          "notes": null
+        },
+        {
+          "order": 2,
+          "action": "stop",
+          "landmark": "ent_001",
+          "path": null,
+          "explicit": true,
+          "evidence": [
+            {
+              "start": 68,
+              "end": 79,
+              "kind": "direct",
+              "text": "P se detuvo"
+            }
+          ],
+          "notes": "Se detiene en Quilpué (landmark del paso anterior)."
+        },
+        {
+          "order": 3,
+          "action": "move_towards",
+          "landmark": "ent_002",
+          "path": null,
+          "explicit": true,
+          "evidence": [
+            {
+              "start": 131,
+              "end": 185,
+              "kind": "direct",
+              "text": "estaba yendo de vuelta a la que alguna vez fue su casa"
+            }
+          ],
+          "notes": "«estaba yendo» sin llegada: move_towards, no return. «había girado» explica el desvío, pero no hay acción de giro en el enum."
+        }
+      ],
+      "origin": null,
+      "destination": "ent_001",
+      "direction": null,
+      "distance_total": null,
+      "distance_unit": null,
+      "means": "walk",
+      "confidence": 0.8,
+      "notes": "Orden narrativo: el paso 3 describe lo que venía ocurriendo antes de llegar (guía §7.3). Actor en singular («llegó», «se detuvo»)."
+    }
+  ],
+  "events": [],
+  "uncertainty": {
+    "level": "medium",
+    "sources": [
+      "orden temporal",
+      "lugar transformado"
+    ],
+    "notes": "El paso 3 es anterior en el tiempo a los pasos 1 y 2."
+  },
+  "metadata": {
+    "annotator": "claude_preanotacion",
+    "extractor": "claude_chat",
+    "model": "claude-opus-5-5",
+    "timestamp": "2026-12-11T12:00:00Z",
+    "iteration": 0,
+    "warnings": [],
+    "history_ref": null
+  }
+}

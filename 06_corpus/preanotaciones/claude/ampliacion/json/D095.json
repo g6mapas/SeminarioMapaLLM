@@ -1,0 +1,139 @@
+{
+  "schema_version": "0.2",
+  "doc_id": "D095",
+  "source": {
+    "text_id": "quilpue_propio",
+    "title": "El regreso de P a Quilpué (texto propio)",
+    "author": "Proyecto SeminarioMapaLLM",
+    "year": 2026,
+    "language": "es",
+    "genre": "fictional",
+    "reference_frame": "mixed",
+    "spatial_mode": "mixed",
+    "license": "CC BY 4.0",
+    "url": null
+  },
+  "status": "ok",
+  "entities": [
+    {
+      "id": "ent_001",
+      "spans": [
+        {
+          "start": 14,
+          "end": 27,
+          "kind": "direct",
+          "text": "el lado norte"
+        }
+      ],
+      "head": "lado",
+      "surface_forms": [
+        "el lado norte"
+      ],
+      "type": "LOCATION",
+      "subtype": null,
+      "place_class": "unknown",
+      "mention_type": "deictic",
+      "named": false,
+      "geometry_type": "polygon",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.8,
+      "notes": "Parte de la estación de metro (Q04): depende de un antecedente fuera del documento."
+    },
+    {
+      "id": "ent_002",
+      "spans": [
+        {
+          "start": 87,
+          "end": 115,
+          "kind": "direct",
+          "text": "una calle de nombre Pasaje 1"
+        }
+      ],
+      "head": "calle",
+      "surface_forms": [
+        "una calle de nombre Pasaje 1"
+      ],
+      "type": "ROUTE",
+      "subtype": null,
+      "place_class": "unknown",
+      "mention_type": "literal",
+      "named": true,
+      "geometry_type": "line",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.9,
+      "notes": "Nombre propio «Pasaje 1». Sin indicios de un lugar real identificable: place_class = unknown."
+    }
+  ],
+  "relations": [],
+  "routes": [
+    {
+      "id": "route_001",
+      "actor": "P y su gente",
+      "actor_entity": null,
+      "steps": [
+        {
+          "order": 1,
+          "action": "pass_through",
+          "landmark": "ent_001",
+          "path": null,
+          "explicit": true,
+          "evidence": [
+            {
+              "start": 0,
+              "end": 27,
+              "kind": "direct",
+              "text": "Los llevó por el lado norte"
+            }
+          ],
+          "notes": null
+        },
+        {
+          "order": 2,
+          "action": "arrive",
+          "landmark": "ent_002",
+          "path": null,
+          "explicit": true,
+          "evidence": [
+            {
+              "start": 76,
+              "end": 115,
+              "kind": "direct",
+              "text": "llegando a una calle de nombre Pasaje 1"
+            }
+          ],
+          "notes": null
+        }
+      ],
+      "origin": null,
+      "destination": "ent_002",
+      "direction": null,
+      "distance_total": 15,
+      "distance_unit": "minutos",
+      "means": "walk",
+      "confidence": 0.85,
+      "notes": "«unos 15 minutos» es aproximado: se guarda como tiempo de viaje, sin convertir. Los zombis no son lugares."
+    }
+  ],
+  "events": [],
+  "uncertainty": {
+    "level": "medium",
+    "sources": [
+      "antecedente fuera del documento",
+      "distancia aproximada"
+    ],
+    "notes": "«el lado norte» se resuelve con Q04 (la estación)."
+  },
+  "metadata": {
+    "annotator": "claude_preanotacion",
+    "extractor": "claude_chat",
+    "model": "claude-opus-5-5",
+    "timestamp": "2026-12-11T12:00:00Z",
+    "iteration": 0,
+    "warnings": [],
+    "history_ref": null
+  }
+}

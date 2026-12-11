@@ -1,0 +1,94 @@
+{
+  "schema_version": "0.2",
+  "doc_id": "D094",
+  "source": {
+    "text_id": "quilpue_propio",
+    "title": "El regreso de P a Quilpué (texto propio)",
+    "author": "Proyecto SeminarioMapaLLM",
+    "year": 2026,
+    "language": "es",
+    "genre": "fictional",
+    "reference_frame": "mixed",
+    "spatial_mode": "mixed",
+    "license": "CC BY 4.0",
+    "url": null
+  },
+  "status": "ok",
+  "entities": [
+    {
+      "id": "ent_001",
+      "spans": [
+        {
+          "start": 40,
+          "end": 60,
+          "kind": "direct",
+          "text": "la estación de metro"
+        }
+      ],
+      "head": "estación",
+      "surface_forms": [
+        "la estación de metro"
+      ],
+      "type": "FACILITY",
+      "subtype": null,
+      "place_class": "unknown",
+      "mention_type": "literal",
+      "named": false,
+      "geometry_type": "point",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.9,
+      "notes": "«lo que solía ser»: en ruinas. Por contexto estaría en Quilpué, pero la oración no lo dice. Sin indicios de un lugar real identificable: place_class = unknown."
+    }
+  ],
+  "relations": [],
+  "routes": [
+    {
+      "id": "route_001",
+      "actor": "P y su gente",
+      "actor_entity": null,
+      "steps": [
+        {
+          "order": 1,
+          "action": "pass_through",
+          "landmark": "ent_001",
+          "path": null,
+          "explicit": true,
+          "evidence": [
+            {
+              "start": 2,
+              "end": 60,
+              "kind": "direct",
+              "text": "llevó a su gente por lo que solía ser la estación de metro"
+            }
+          ],
+          "notes": null
+        }
+      ],
+      "origin": null,
+      "destination": null,
+      "direction": null,
+      "distance_total": null,
+      "distance_unit": null,
+      "means": "walk",
+      "confidence": 0.9,
+      "notes": "Rejas, paredes y pintura describen el estado del lugar; no son lugares."
+    }
+  ],
+  "events": [],
+  "uncertainty": {
+    "level": "low",
+    "sources": [],
+    "notes": null
+  },
+  "metadata": {
+    "annotator": "claude_preanotacion",
+    "extractor": "claude_chat",
+    "model": "claude-opus-5-5",
+    "timestamp": "2026-12-11T12:00:00Z",
+    "iteration": 0,
+    "warnings": [],
+    "history_ref": null
+  }
+}

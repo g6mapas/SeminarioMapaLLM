@@ -2,14 +2,14 @@
   "schema_version": "0.2",
   "doc_id": "P38",
   "source": {
-    "text_id": "sintetico_ficcion",
-    "title": "Pasajes de Vardhal, Alderán y Elyria",
+    "text_id": "mitchell_propio",
+    "title": "Los viajes de Mitchell (texto propio)",
     "author": "Proyecto SeminarioMapaLLM",
     "year": 2026,
     "language": "es",
     "genre": "fictional",
-    "reference_frame": "mixed",
-    "spatial_mode": "mixed",
+    "reference_frame": "absolute",
+    "spatial_mode": "relative",
     "license": "CC BY 4.0",
     "url": null
   },
@@ -19,48 +19,22 @@
       "id": "ent_001",
       "spans": [
         {
-          "start": 31,
-          "end": 41,
+          "start": 40,
+          "end": 47,
           "kind": "direct",
-          "text": "una posada"
+          "text": "un lago"
         }
       ],
-      "head": "posada",
+      "head": "lago",
       "surface_forms": [
-        "una posada"
+        "un lago"
       ],
-      "type": "FACILITY",
+      "type": "LOCATION",
       "subtype": null,
       "place_class": "unknown",
       "mention_type": "literal",
       "named": false,
-      "geometry_type": "point",
-      "referent": null,
-      "position": null,
-      "attributes": {},
-      "confidence": 0.6,
-      "notes": null
-    },
-    {
-      "id": "ent_002",
-      "spans": [
-        {
-          "start": 61,
-          "end": 78,
-          "kind": "direct",
-          "text": "un pequeño jardín"
-        }
-      ],
-      "head": "jardín",
-      "surface_forms": [
-        "un pequeño jardín"
-      ],
-      "type": "FACILITY",
-      "subtype": null,
-      "place_class": "unknown",
-      "mention_type": "literal",
-      "named": false,
-      "geometry_type": "point",
+      "geometry_type": "polygon",
       "referent": null,
       "position": null,
       "attributes": {},
@@ -68,32 +42,7 @@
       "notes": null
     }
   ],
-  "relations": [
-    {
-      "id": "rel_001",
-      "source": "ent_001",
-      "target": "ent_002",
-      "predicate": "behind",
-      "category": "orientation",
-      "value": null,
-      "unit": null,
-      "distance_type": null,
-      "frame": "absolute",
-      "polarity": "positive",
-      "modality": "asserted",
-      "explicit": true,
-      "evidence": [
-        {
-          "start": 45,
-          "end": 55,
-          "kind": "direct",
-          "text": "detrás de "
-        }
-      ],
-      "confidence": 0.55,
-      "notes": null
-    }
-  ],
+  "relations": [],
   "routes": [],
   "events": [],
   "uncertainty": {
@@ -105,7 +54,7 @@
     "annotator": "b4_lineal_zero_shot",
     "extractor": "b4_lineal_zero_shot",
     "model": "modelo-demo",
-    "timestamp": "2026-11-17T18:13:07Z",
+    "timestamp": "2026-12-11T12:59:11Z",
     "iteration": 0,
     "warnings": [],
     "history_ref": null

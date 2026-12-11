@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.2",
+  "doc_id": "D092",
+  "source": {
+    "text_id": "quilpue_propio",
+    "title": "El regreso de P a Quilpué (texto propio)",
+    "author": "Proyecto SeminarioMapaLLM",
+    "year": 2026,
+    "language": "es",
+    "genre": "fictional",
+    "reference_frame": "mixed",
+    "spatial_mode": "mixed",
+    "license": "CC BY 4.0",
+    "url": null
+  },
+  "status": "no_spatial_content",
+  "entities": [],
+  "relations": [],
+  "routes": [],
+  "events": [],
+  "uncertainty": {
+    "level": "high",
+    "sources": [
+      "creencia falsa"
+    ],
+    "notes": "Única información espacial: P cree ir al sur, pero el texto dice que se equivoca. Una ruta no tiene polaridad ni modalidad en el esquema v0.2, así que no se anota direction = south. No hay lugares: el documento queda sin contenido espacial."
+  },
+  "metadata": {
+    "annotator": "claude_preanotacion",
+    "extractor": "claude_chat",
+    "model": "claude-opus-5-5",
+    "timestamp": "2026-12-11T12:00:00Z",
+    "iteration": 0,
+    "warnings": [],
+    "history_ref": null
+  }
+}

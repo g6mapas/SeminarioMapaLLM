@@ -1,0 +1,148 @@
+{
+  "schema_version": "0.2",
+  "doc_id": "P38",
+  "source": {
+    "text_id": "mitchell_propio",
+    "title": "Los viajes de Mitchell (texto propio)",
+    "author": "Proyecto SeminarioMapaLLM",
+    "year": 2026,
+    "language": "es",
+    "genre": "fictional",
+    "reference_frame": "absolute",
+    "spatial_mode": "relative",
+    "license": "CC BY 4.0",
+    "url": null
+  },
+  "status": "ok",
+  "entities": [
+    {
+      "id": "ent_001",
+      "spans": [
+        {
+          "start": 40,
+          "end": 47,
+          "kind": "direct",
+          "text": "un lago"
+        }
+      ],
+      "head": "lago",
+      "surface_forms": [
+        "un lago"
+      ],
+      "type": "LOCATION",
+      "subtype": null,
+      "place_class": "unknown",
+      "mention_type": "literal",
+      "named": false,
+      "geometry_type": "polygon",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.9,
+      "notes": null
+    },
+    {
+      "id": "ent_002",
+      "spans": [
+        {
+          "start": 70,
+          "end": 101,
+          "kind": "direct",
+          "text": "un templo de los dioses griegos"
+        }
+      ],
+      "head": "templo",
+      "surface_forms": [
+        "un templo de los dioses griegos"
+      ],
+      "type": "FACILITY",
+      "subtype": null,
+      "place_class": "unknown",
+      "mention_type": "literal",
+      "named": false,
+      "geometry_type": "point",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.9,
+      "notes": "«de los dioses griegos» dice a quién está dedicado, no dónde está: no implica Grecia ni ficción. Sin indicios textuales de ficción: place_class = unknown (guía §5.3)."
+    }
+  ],
+  "relations": [
+    {
+      "id": "rel_001",
+      "source": "ent_002",
+      "target": "ent_001",
+      "predicate": "near",
+      "category": "distance",
+      "value": null,
+      "unit": null,
+      "distance_type": "qualitative",
+      "frame": "absolute",
+      "polarity": "positive",
+      "modality": "asserted",
+      "explicit": true,
+      "evidence": [
+        {
+          "start": 51,
+          "end": 79,
+          "kind": "direct",
+          "text": "a un par de metros un templo"
+        }
+      ],
+      "confidence": 0.85,
+      "notes": "«un par de metros» es una distancia vaga: near con distancia cualitativa (guía §11, ejemplo 22), sin valor numérico."
+    }
+  ],
+  "routes": [
+    {
+      "id": "route_001",
+      "actor": "Mitchell y su grupo",
+      "actor_entity": null,
+      "steps": [
+        {
+          "order": 1,
+          "action": "arrive",
+          "landmark": "ent_001",
+          "path": null,
+          "explicit": true,
+          "evidence": [
+            {
+              "start": 28,
+              "end": 47,
+              "kind": "direct",
+              "text": "encontraron un lago"
+            }
+          ],
+          "notes": "«encontraron» = llegaron hasta el lago tras el viaje."
+        }
+      ],
+      "origin": null,
+      "destination": "ent_001",
+      "direction": null,
+      "distance_total": 2,
+      "distance_unit": "días de viaje",
+      "means": "unknown",
+      "confidence": 0.75,
+      "notes": "Sujeto implícito: Mitchell y su grupo (oración anterior). Continúa el viaje desde el bosque de M01, que está fuera de este documento. La distancia es tiempo de viaje y no se convierte a km."
+    }
+  ],
+  "events": [],
+  "uncertainty": {
+    "level": "medium",
+    "sources": [
+      "actor implícito",
+      "origen fuera del documento"
+    ],
+    "notes": "El actor y el origen (el bosque) se resuelven con M01."
+  },
+  "metadata": {
+    "annotator": "claude_preanotacion",
+    "extractor": "claude_chat",
+    "model": "claude-opus-5-5",
+    "timestamp": "2026-12-11T12:00:00Z",
+    "iteration": 0,
+    "warnings": [],
+    "history_ref": null
+  }
+}

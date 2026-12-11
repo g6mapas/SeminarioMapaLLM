@@ -2,14 +2,14 @@
   "schema_version": "0.2",
   "doc_id": "P31",
   "source": {
-    "text_id": "sintetico_ficcion",
-    "title": "Pasajes de Vardhal, Alderán y Elyria",
+    "text_id": "hogwarts_propio",
+    "title": "Alrededores de Hogwarts (texto propio)",
     "author": "Proyecto SeminarioMapaLLM",
     "year": 2026,
     "language": "es",
     "genre": "fictional",
-    "reference_frame": "mixed",
-    "spatial_mode": "mixed",
+    "reference_frame": "absolute",
+    "spatial_mode": "relative",
     "license": "CC BY 4.0",
     "url": null
   },
@@ -19,48 +19,22 @@
       "id": "ent_001",
       "spans": [
         {
-          "start": 0,
-          "end": 20,
+          "start": 53,
+          "end": 60,
           "kind": "direct",
-          "text": "El camino de Vardhal"
+          "text": "el lago"
         }
       ],
-      "head": "camino",
+      "head": "lago",
       "surface_forms": [
-        "El camino de Vardhal"
+        "el lago"
       ],
-      "type": "ROUTE",
+      "type": "LOCATION",
       "subtype": null,
       "place_class": "unknown",
       "mention_type": "literal",
-      "named": true,
-      "geometry_type": "line",
-      "referent": null,
-      "position": null,
-      "attributes": {},
-      "confidence": 0.6,
-      "notes": null
-    },
-    {
-      "id": "ent_002",
-      "spans": [
-        {
-          "start": 30,
-          "end": 47,
-          "kind": "direct",
-          "text": "la aldea de Bruma"
-        }
-      ],
-      "head": "aldea",
-      "surface_forms": [
-        "la aldea de Bruma"
-      ],
-      "type": "GPE",
-      "subtype": null,
-      "place_class": "unknown",
-      "mention_type": "literal",
-      "named": true,
-      "geometry_type": "point",
+      "named": false,
+      "geometry_type": "polygon",
       "referent": null,
       "position": null,
       "attributes": {},
@@ -69,53 +43,7 @@
     }
   ],
   "relations": [],
-  "routes": [
-    {
-      "id": "route_001",
-      "actor": "protagonista",
-      "actor_entity": null,
-      "steps": [
-        {
-          "order": 1,
-          "action": "depart",
-          "landmark": "ent_002",
-          "path": null,
-          "explicit": true,
-          "evidence": [
-            {
-              "start": 21,
-              "end": 26,
-              "text": "salía"
-            }
-          ],
-          "notes": null
-        },
-        {
-          "order": 2,
-          "action": "move_towards",
-          "landmark": "ent_002",
-          "path": null,
-          "explicit": true,
-          "evidence": [
-            {
-              "start": 50,
-              "end": 58,
-              "text": "ascendía"
-            }
-          ],
-          "notes": null
-        }
-      ],
-      "origin": "ent_002",
-      "destination": null,
-      "direction": "north",
-      "distance_total": null,
-      "distance_unit": null,
-      "means": "unknown",
-      "confidence": 0.5,
-      "notes": null
-    }
-  ],
+  "routes": [],
   "events": [],
   "uncertainty": {
     "level": "unknown",
@@ -126,7 +54,7 @@
     "annotator": "b0_reglas",
     "extractor": "b0_reglas",
     "model": null,
-    "timestamp": "2026-12-09T23:36:22Z",
+    "timestamp": "2026-12-11T12:58:52Z",
     "iteration": 0,
     "warnings": [],
     "history_ref": null

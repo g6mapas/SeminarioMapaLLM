@@ -1,0 +1,213 @@
+{
+  "schema_version": "0.2",
+  "doc_id": "D101",
+  "source": {
+    "text_id": "camaras_propio",
+    "title": "Mapa de cámaras, pasillos y ventilaciones explicado en palabras (texto propio)",
+    "author": "Proyecto SeminarioMapaLLM",
+    "year": 2026,
+    "language": "es",
+    "genre": "fictional",
+    "reference_frame": "intrinsic",
+    "spatial_mode": "relative",
+    "license": "CC BY 4.0",
+    "url": null
+  },
+  "status": "ok",
+  "entities": [
+    {
+      "id": "ent_001",
+      "spans": [
+        {
+          "start": 0,
+          "end": 10,
+          "kind": "direct",
+          "text": "El pasillo"
+        }
+      ],
+      "head": "pasillo",
+      "surface_forms": [
+        "El pasillo"
+      ],
+      "type": "ROUTE",
+      "subtype": null,
+      "place_class": "fictional",
+      "mention_type": "literal",
+      "named": false,
+      "geometry_type": "line",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.9,
+      "notes": "Se identifica por la oración de relativo que sigue."
+    },
+    {
+      "id": "ent_002",
+      "spans": [
+        {
+          "start": 30,
+          "end": 41,
+          "kind": "direct",
+          "text": "la cámara 2"
+        }
+      ],
+      "head": "cámara 2",
+      "surface_forms": [
+        "la cámara 2"
+      ],
+      "type": "FACILITY",
+      "subtype": null,
+      "place_class": "fictional",
+      "mention_type": "literal",
+      "named": true,
+      "geometry_type": "point",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.9,
+      "notes": "Cada cámara nombra la zona que vigila: se anota como lugar."
+    },
+    {
+      "id": "ent_003",
+      "spans": [
+        {
+          "start": 61,
+          "end": 73,
+          "kind": "direct",
+          "text": "otro pasillo"
+        }
+      ],
+      "head": "pasillo",
+      "surface_forms": [
+        "otro pasillo"
+      ],
+      "type": "ROUTE",
+      "subtype": null,
+      "place_class": "fictional",
+      "mention_type": "literal",
+      "named": false,
+      "geometry_type": "line",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.9,
+      "notes": null
+    },
+    {
+      "id": "ent_004",
+      "spans": [
+        {
+          "start": 90,
+          "end": 101,
+          "kind": "direct",
+          "text": "la cámara 5"
+        }
+      ],
+      "head": "cámara 5",
+      "surface_forms": [
+        "la cámara 5"
+      ],
+      "type": "FACILITY",
+      "subtype": null,
+      "place_class": "fictional",
+      "mention_type": "literal",
+      "named": true,
+      "geometry_type": "point",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.9,
+      "notes": "Cada cámara nombra la zona que vigila: se anota como lugar."
+    }
+  ],
+  "relations": [
+    {
+      "id": "rel_001",
+      "source": "ent_001",
+      "target": "ent_002",
+      "predicate": "contains",
+      "category": "connectivity",
+      "value": null,
+      "unit": null,
+      "distance_type": null,
+      "frame": "absolute",
+      "polarity": "positive",
+      "modality": "asserted",
+      "explicit": true,
+      "evidence": [
+        {
+          "start": 0,
+          "end": 41,
+          "kind": "direct",
+          "text": "El pasillo en el que se ubica la cámara 2"
+        }
+      ],
+      "confidence": 0.95,
+      "notes": null
+    },
+    {
+      "id": "rel_002",
+      "source": "ent_001",
+      "target": "ent_003",
+      "predicate": "connected_to",
+      "category": "connectivity",
+      "value": null,
+      "unit": null,
+      "distance_type": null,
+      "frame": "absolute",
+      "polarity": "positive",
+      "modality": "asserted",
+      "explicit": true,
+      "evidence": [
+        {
+          "start": 42,
+          "end": 73,
+          "kind": "direct",
+          "text": "está conectado con otro pasillo"
+        }
+      ],
+      "confidence": 0.95,
+      "notes": null
+    },
+    {
+      "id": "rel_003",
+      "source": "ent_003",
+      "target": "ent_004",
+      "predicate": "connected_to",
+      "category": "connectivity",
+      "value": null,
+      "unit": null,
+      "distance_type": null,
+      "frame": "absolute",
+      "polarity": "positive",
+      "modality": "asserted",
+      "explicit": true,
+      "evidence": [
+        {
+          "start": 61,
+          "end": 101,
+          "kind": "direct",
+          "text": "otro pasillo que conecta con la cámara 5"
+        }
+      ],
+      "confidence": 0.9,
+      "notes": null
+    }
+  ],
+  "routes": [],
+  "events": [],
+  "uncertainty": {
+    "level": "low",
+    "sources": [],
+    "notes": null
+  },
+  "metadata": {
+    "annotator": "claude_preanotacion",
+    "extractor": "claude_chat",
+    "model": "claude-opus-5-5",
+    "timestamp": "2026-12-11T12:00:00Z",
+    "iteration": 0,
+    "warnings": [],
+    "history_ref": null
+  }
+}

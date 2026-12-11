@@ -1,0 +1,7 @@
+Texto escrito para el proyecto SeminarioMapaLLM.
+Licencia: CC BY 4.0. Autor: Proyecto SeminarioMapaLLM (2026).
+Usa topónimos del universo de Harry Potter (J. K. Rowling); no reproduce texto de las novelas.
+
+=== Pasaje 1: alrededores de Hogwarts ===
+
+Saliendo por la salida sur de Hogwarts se encontraba el lago, al suroeste estaba el campo de quiditch, por la salida oeste se encontraba la cabaña de Hagrid, y un poco más al norte de esta última se encontraba el sauce boxeador. Y al sur de todo lo anterior, se encontraba el pueblo de Hogsmade.

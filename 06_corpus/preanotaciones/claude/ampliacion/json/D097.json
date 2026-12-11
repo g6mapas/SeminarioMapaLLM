@@ -1,0 +1,113 @@
+{
+  "schema_version": "0.2",
+  "doc_id": "D097",
+  "source": {
+    "text_id": "quilpue_propio",
+    "title": "El regreso de P a Quilpué (texto propio)",
+    "author": "Proyecto SeminarioMapaLLM",
+    "year": 2026,
+    "language": "es",
+    "genre": "fictional",
+    "reference_frame": "mixed",
+    "spatial_mode": "mixed",
+    "license": "CC BY 4.0",
+    "url": null
+  },
+  "status": "ok",
+  "entities": [
+    {
+      "id": "ent_001",
+      "spans": [
+        {
+          "start": 11,
+          "end": 17,
+          "kind": "direct",
+          "text": "pasaje"
+        }
+      ],
+      "head": "pasaje",
+      "surface_forms": [
+        "pasaje"
+      ],
+      "type": "ROUTE",
+      "subtype": null,
+      "place_class": "unknown",
+      "mention_type": "literal",
+      "named": false,
+      "geometry_type": "line",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.9,
+      "notes": "«del» es contracción: el span empieza en el sustantivo. Correfiere con «el pasaje» de Q06."
+    },
+    {
+      "id": "ent_002",
+      "spans": [
+        {
+          "start": 36,
+          "end": 53,
+          "kind": "direct",
+          "text": "casas abandonadas"
+        }
+      ],
+      "head": "casas",
+      "surface_forms": [
+        "casas abandonadas"
+      ],
+      "type": "FACILITY",
+      "subtype": null,
+      "place_class": "unknown",
+      "mention_type": "literal",
+      "named": false,
+      "geometry_type": "polygon",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.9,
+      "notes": "Conjunto de casas dentro del pasaje: se anota como un área."
+    }
+  ],
+  "relations": [
+    {
+      "id": "rel_001",
+      "source": "ent_001",
+      "target": "ent_002",
+      "predicate": "contains",
+      "category": "connectivity",
+      "value": null,
+      "unit": null,
+      "distance_type": null,
+      "frame": "absolute",
+      "polarity": "positive",
+      "modality": "asserted",
+      "explicit": true,
+      "evidence": [
+        {
+          "start": 0,
+          "end": 17,
+          "kind": "direct",
+          "text": "Dentro del pasaje"
+        }
+      ],
+      "confidence": 0.95,
+      "notes": "«no había más que» significa «solo había»: no es negación, polarity = positive."
+    }
+  ],
+  "routes": [],
+  "events": [],
+  "uncertainty": {
+    "level": "low",
+    "sources": [],
+    "notes": null
+  },
+  "metadata": {
+    "annotator": "claude_preanotacion",
+    "extractor": "claude_chat",
+    "model": "claude-opus-5-5",
+    "timestamp": "2026-12-11T12:00:00Z",
+    "iteration": 0,
+    "warnings": [],
+    "history_ref": null
+  }
+}

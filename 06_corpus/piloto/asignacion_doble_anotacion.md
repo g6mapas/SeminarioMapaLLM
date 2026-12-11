@@ -58,14 +58,14 @@
 | P28 | S2 | si | Estando, pues, los dos allí, sosegados y a la sombra, llegó a sus oídos una voz que, sin acompañarla son de… |
 | P29 | S2 | no | De allí a un poco, salió de una recámara Luscinda, acompañada de su madre y de dos doncellas suyas, tan bie… |
 | P30 | S2 | no | Llegó el desposado a abrazar a su esposa, y ella, poniéndose la mano sobre el corazón, cayó desmayada en lo… |
-| P31 | S3 | no | El camino de Vardhal salía de la aldea de Bruma y ascendía hacia el norte durante tres leguas. |
-| P32 | S3 | no | A medio camino, el sendero bordeaba un lago oscuro y luego cruzaba el bosque de Ceniza. |
-| P33 | S3 | si | Al otro lado del bosque se alzaba la torre de Obsidiana, frente a la muralla este de la ciudad. |
-| P34 | S3 | no | Los viajeros que llegaban al amanecer solían detenerse junto al puente de piedra. |
-| P35 | S3 | no | La ciudad de Alderán se extendía a ambas orillas del río Sereno. |
-| P36 | S3 | no | Al oeste del río se encontraba el barrio de los artesanos, mientras que al este se alzaba el palacio del co… |
-| P37 | S3 | no | Una muralla baja rodeaba el barrio antiguo y se abría en cuatro puertas. |
-| P38 | S3 | si | Cerca de la puerta norte había una posada, y detrás de ella, un pequeño jardín de hierbas. |
+| P31 | S3 | no | Saliendo por la salida sur de Hogwarts se encontraba el lago, al suroeste estaba el campo de quiditch, por … |
+| P32 | S3 | no | Y al sur de todo lo anterior, se encontraba el pueblo de Hogsmade. |
+| P33 | S3 | si | Visto desde un mapa, la cámara 2A se encuentra encima de la 2B, a la izquierda de la primera, se encuentra … |
+| P34 | S3 | no | El recorrido que hacen los protagonistas de Resident Evil 2, para salir de Racoon City. |
+| P35 | S3 | no | La RPD (Racoon Police Department) tenía un estacionamiento, que su salida llevaba a la calle trasera, donde… |
+| P36 | S3 | no | Dentro de las alcantarillas te llevan a un tren que solo se puede acceder con permisos que te llevan a los … |
+| P37 | S3 | no | Mitchell y su grupo viajaron por 5 kilometros hacia el pueblo desde la base, donde llegaron y recogieron su… |
+| P38 | S3 | si | Después de 2 días de viaje, encontraron un lago, y a un par de metros un templo de los dioses griegos. |
 | P39 | S3 | no | El reino de Elyria limitaba al norte con las montañas Grises y al sur con el desierto de Sal. |
 | P40 | S3 | no | Los contrabandistas cruzaban el río por un vado estrecho, a dos días de camino de la capital. |
 | P41 | S4 | no | En 8 dias del mes de Febrero del año de 1517 años salimos de la Habana, y nos hicimos á la vela en el puert… |

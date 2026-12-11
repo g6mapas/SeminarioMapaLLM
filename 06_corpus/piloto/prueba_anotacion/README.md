@@ -22,7 +22,7 @@ Las tres oraciones cubren fenómenos distintos:
 | doc_id | Estrato | Qué prueba |
 |---|---|---|
 | `P01` | S1 (Wikipedia) | lugares reales, relación de localización |
-| `P31` | S3 (ficción) | ruta, lugares inventados, movimiento |
+| `P31` | S3 (ficción) | lugares de un mundo inventado, direcciones cardinales, landmark elidido y anáfora |
 | `P41` | S4 (crónica) | ruta histórica, topónimos y variación ortográfica |
 
 Si el paquete no existe o quedó incompleto, se regenera con:
@@ -69,11 +69,15 @@ Anotar los tres documentos siguiendo la guía rápida. Puntos de atención:
 - La relación espacial se expresa con “nace en”; decide si es `connected_to` u otro predicado del inventario y justifica en `notes` si hace falta.
 - La evidencia de la relación es el predicado con su argumento contiguo, no la oración completa.
 
-### P31 — ruta y ficción
+### P31 — ficción, direcciones y referencias
 
-- “El camino de Vardhal” es una ruta; “la aldea de Bruma” es un lugar ficticio.
-- La ruta tiene un paso de salida (`depart`) y un paso de movimiento (`move_towards` o `follow`, según la guía).
-- `place_class` debe ser `fictional` solo si el texto da indicios claros; en caso de duda, `unknown`.
+- Oración: «Saliendo por la salida sur de Hogwarts se encontraba el lago, al suroeste estaba el campo de quiditch, …».
+- Hay cinco lugares: Hogwarts, el lago, el campo de quiditch, la cabaña de Hagrid y el sauce boxeador. Son de un mundo inventado conocido, así que `place_class = fictional`.
+- No hay ruta: «Saliendo» no tiene actor; ubica el lago, no narra un viaje.
+- «al suroeste» no dice respecto de qué (landmark elidido): decide el landmark, baja la confianza y explícalo en `notes`.
+- «esta última» es una anáfora de «la cabaña de Hagrid»: la relación apunta a la cabaña.
+- Las salidas («la salida sur», «la salida oeste») son evidencia de la dirección, no entidades.
+- Se conserva la grafía del texto («quiditch»).
 
 ### P41 — crónica histórica
 

@@ -1,0 +1,215 @@
+{
+  "schema_version": "0.2",
+  "doc_id": "D099",
+  "source": {
+    "text_id": "camaras_propio",
+    "title": "Mapa de cámaras, pasillos y ventilaciones explicado en palabras (texto propio)",
+    "author": "Proyecto SeminarioMapaLLM",
+    "year": 2026,
+    "language": "es",
+    "genre": "fictional",
+    "reference_frame": "intrinsic",
+    "spatial_mode": "relative",
+    "license": "CC BY 4.0",
+    "url": null
+  },
+  "status": "ok",
+  "entities": [
+    {
+      "id": "ent_001",
+      "spans": [
+        {
+          "start": 0,
+          "end": 9,
+          "kind": "direct",
+          "text": "Cámara 10"
+        }
+      ],
+      "head": "Cámara 10",
+      "surface_forms": [
+        "Cámara 10"
+      ],
+      "type": "FACILITY",
+      "subtype": null,
+      "place_class": "fictional",
+      "mention_type": "literal",
+      "named": true,
+      "geometry_type": "point",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.9,
+      "notes": "Cada cámara nombra la zona que vigila: se anota como lugar."
+    },
+    {
+      "id": "ent_002",
+      "spans": [
+        {
+          "start": 16,
+          "end": 31,
+          "kind": "direct",
+          "text": "una ventilación"
+        }
+      ],
+      "head": "ventilación",
+      "surface_forms": [
+        "una ventilación"
+      ],
+      "type": "ROUTE",
+      "subtype": null,
+      "place_class": "fictional",
+      "mention_type": "literal",
+      "named": false,
+      "geometry_type": "line",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.9,
+      "notes": "Conducto por el que se puede pasar: ROUTE, línea. Las ventilaciones son entidades; las puertas no."
+    },
+    {
+      "id": "ent_003",
+      "spans": [
+        {
+          "start": 48,
+          "end": 63,
+          "kind": "direct",
+          "text": "el protagonista"
+        }
+      ],
+      "head": "protagonista",
+      "surface_forms": [
+        "el protagonista"
+      ],
+      "type": "LOCATION",
+      "subtype": null,
+      "place_class": "fictional",
+      "mention_type": "literal",
+      "named": false,
+      "geometry_type": "point",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.7,
+      "notes": "Metonimia: el protagonista = la sala donde está. Se anota como lugar porque el texto lo usa como nodo del mapa. Revisar en adjudicación."
+    },
+    {
+      "id": "ent_004",
+      "spans": [
+        {
+          "start": 70,
+          "end": 81,
+          "kind": "direct",
+          "text": "la cámara 2"
+        }
+      ],
+      "head": "cámara 2",
+      "surface_forms": [
+        "la cámara 2"
+      ],
+      "type": "FACILITY",
+      "subtype": null,
+      "place_class": "fictional",
+      "mention_type": "literal",
+      "named": true,
+      "geometry_type": "point",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.9,
+      "notes": "Cada cámara nombra la zona que vigila: se anota como lugar."
+    }
+  ],
+  "relations": [
+    {
+      "id": "rel_001",
+      "source": "ent_001",
+      "target": "ent_002",
+      "predicate": "contains",
+      "category": "connectivity",
+      "value": null,
+      "unit": null,
+      "distance_type": null,
+      "frame": "absolute",
+      "polarity": "positive",
+      "modality": "asserted",
+      "explicit": true,
+      "evidence": [
+        {
+          "start": 0,
+          "end": 31,
+          "kind": "direct",
+          "text": "Cámara 10 tiene una ventilación"
+        }
+      ],
+      "confidence": 0.8,
+      "notes": "«tiene» = la ventilación sale de la zona de la cámara 10."
+    },
+    {
+      "id": "rel_002",
+      "source": "ent_002",
+      "target": "ent_003",
+      "predicate": "connected_to",
+      "category": "connectivity",
+      "value": null,
+      "unit": null,
+      "distance_type": null,
+      "frame": "absolute",
+      "polarity": "positive",
+      "modality": "asserted",
+      "explicit": true,
+      "evidence": [
+        {
+          "start": 16,
+          "end": 63,
+          "kind": "direct",
+          "text": "una ventilación que conecta con el protagonista"
+        }
+      ],
+      "confidence": 0.9,
+      "notes": null
+    },
+    {
+      "id": "rel_003",
+      "source": "ent_002",
+      "target": "ent_004",
+      "predicate": "connected_to",
+      "category": "connectivity",
+      "value": null,
+      "unit": null,
+      "distance_type": null,
+      "frame": "absolute",
+      "polarity": "positive",
+      "modality": "asserted",
+      "explicit": true,
+      "evidence": [
+        {
+          "start": 36,
+          "end": 81,
+          "kind": "direct",
+          "text": "conecta con el protagonista y con la cámara 2"
+        }
+      ],
+      "confidence": 0.9,
+      "notes": null
+    }
+  ],
+  "routes": [],
+  "events": [],
+  "uncertainty": {
+    "level": "medium",
+    "sources": [
+      "metonimia"
+    ],
+    "notes": "«el protagonista» se anota como lugar por metonimia."
+  },
+  "metadata": {
+    "annotator": "claude_preanotacion",
+    "extractor": "claude_chat",
+    "model": "claude-opus-5-5",
+    "timestamp": "2026-12-11T12:00:00Z",
+    "iteration": 0,
+    "warnings": [],
+    "history_ref": null
+  }
+}

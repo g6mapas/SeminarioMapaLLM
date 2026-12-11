@@ -1,0 +1,147 @@
+{
+  "schema_version": "0.2",
+  "doc_id": "D096",
+  "source": {
+    "text_id": "quilpue_propio",
+    "title": "El regreso de P a Quilpué (texto propio)",
+    "author": "Proyecto SeminarioMapaLLM",
+    "year": 2026,
+    "language": "es",
+    "genre": "fictional",
+    "reference_frame": "mixed",
+    "spatial_mode": "mixed",
+    "license": "CC BY 4.0",
+    "url": null
+  },
+  "status": "ok",
+  "entities": [
+    {
+      "id": "ent_001",
+      "spans": [
+        {
+          "start": 10,
+          "end": 19,
+          "kind": "direct",
+          "text": "una calle"
+        }
+      ],
+      "head": "calle",
+      "surface_forms": [
+        "una calle"
+      ],
+      "type": "ROUTE",
+      "subtype": null,
+      "place_class": "unknown",
+      "mention_type": "literal",
+      "named": false,
+      "geometry_type": "line",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.9,
+      "notes": "Sin indicios de un lugar real identificable: place_class = unknown."
+    },
+    {
+      "id": "ent_002",
+      "spans": [
+        {
+          "start": 50,
+          "end": 59,
+          "kind": "direct",
+          "text": "el pasaje"
+        }
+      ],
+      "head": "pasaje",
+      "surface_forms": [
+        "el pasaje"
+      ],
+      "type": "ROUTE",
+      "subtype": null,
+      "place_class": "unknown",
+      "mention_type": "literal",
+      "named": false,
+      "geometry_type": "line",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.9,
+      "notes": "En Chile, un pasaje es una calle corta residencial, a veces con reja o puerta. Es donde P vivió («en el que vivió…»); no es el «Pasaje 1» de Q05. Sin indicios de un lugar real identificable: place_class = unknown."
+    }
+  ],
+  "relations": [
+    {
+      "id": "rel_001",
+      "source": "ent_001",
+      "target": "ent_002",
+      "predicate": "connected_to",
+      "category": "connectivity",
+      "value": null,
+      "unit": null,
+      "distance_type": null,
+      "frame": "absolute",
+      "polarity": "positive",
+      "modality": "asserted",
+      "explicit": true,
+      "evidence": [
+        {
+          "start": 10,
+          "end": 59,
+          "kind": "direct",
+          "text": "una calle que llevaba al que había sido el pasaje"
+        }
+      ],
+      "confidence": 0.9,
+      "notes": "«llevaba al» = la calle da al pasaje."
+    }
+  ],
+  "routes": [
+    {
+      "id": "route_001",
+      "actor": "P",
+      "actor_entity": null,
+      "steps": [
+        {
+          "order": 1,
+          "action": "follow",
+          "landmark": null,
+          "path": "ent_001",
+          "explicit": true,
+          "evidence": [
+            {
+              "start": 0,
+              "end": 19,
+              "kind": "direct",
+              "text": "Subió por una calle"
+            }
+          ],
+          "notes": "«Subió» indica pendiente; no hay valor vertical en el enum de direcciones."
+        }
+      ],
+      "origin": null,
+      "destination": null,
+      "direction": null,
+      "distance_total": null,
+      "distance_unit": null,
+      "means": "walk",
+      "confidence": 0.85,
+      "notes": "La llegada al pasaje no se narra (se infiere por «donde la puerta se había roto» y por Q07): no se inventa un paso arrive (guía §7.4). La puerta no es un lugar."
+    }
+  ],
+  "events": [],
+  "uncertainty": {
+    "level": "low",
+    "sources": [
+      "llegada implícita"
+    ],
+    "notes": "La llegada al pasaje se deduce, pero no se anota."
+  },
+  "metadata": {
+    "annotator": "claude_preanotacion",
+    "extractor": "claude_chat",
+    "model": "claude-opus-5-5",
+    "timestamp": "2026-12-11T12:00:00Z",
+    "iteration": 0,
+    "warnings": [],
+    "history_ref": null
+  }
+}

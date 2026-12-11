@@ -1,0 +1,110 @@
+{
+  "schema_version": "0.2",
+  "doc_id": "D091",
+  "source": {
+    "text_id": "quilpue_propio",
+    "title": "El regreso de P a Quilpué (texto propio)",
+    "author": "Proyecto SeminarioMapaLLM",
+    "year": 2026,
+    "language": "es",
+    "genre": "fictional",
+    "reference_frame": "mixed",
+    "spatial_mode": "mixed",
+    "license": "CC BY 4.0",
+    "url": null
+  },
+  "status": "ok",
+  "entities": [
+    {
+      "id": "ent_001",
+      "spans": [
+        {
+          "start": 21,
+          "end": 31,
+          "kind": "direct",
+          "text": "un granero"
+        }
+      ],
+      "head": "granero",
+      "surface_forms": [
+        "un granero"
+      ],
+      "type": "FACILITY",
+      "subtype": null,
+      "place_class": "unknown",
+      "mention_type": "literal",
+      "named": false,
+      "geometry_type": "point",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.9,
+      "notes": "Sin indicios de un lugar real identificable: place_class = unknown."
+    }
+  ],
+  "relations": [],
+  "routes": [
+    {
+      "id": "route_001",
+      "actor": "P y su gente",
+      "actor_entity": null,
+      "steps": [
+        {
+          "order": 1,
+          "action": "arrive",
+          "landmark": "ent_001",
+          "path": null,
+          "explicit": true,
+          "evidence": [
+            {
+              "start": 2,
+              "end": 31,
+              "kind": "direct",
+              "text": "llevó a su gente a un granero"
+            }
+          ],
+          "notes": null
+        },
+        {
+          "order": 2,
+          "action": "stop",
+          "landmark": "ent_001",
+          "path": null,
+          "explicit": true,
+          "evidence": [
+            {
+              "start": 33,
+              "end": 67,
+              "kind": "direct",
+              "text": "donde durmieron por un par de días"
+            }
+          ],
+          "notes": "Pausa de «un par de días» en el granero."
+        }
+      ],
+      "origin": null,
+      "destination": "ent_001",
+      "direction": null,
+      "distance_total": null,
+      "distance_unit": null,
+      "means": "walk",
+      "confidence": 0.9,
+      "notes": "P guía al grupo: el actor es el grupo completo. Medio: a pie (no se dice otro)."
+    }
+  ],
+  "events": [],
+  "uncertainty": {
+    "level": "low",
+    "sources": [],
+    "notes": null
+  },
+  "metadata": {
+    "annotator": "claude_preanotacion",
+    "extractor": "claude_chat",
+    "model": "claude-opus-5-5",
+    "timestamp": "2026-12-11T12:00:00Z",
+    "iteration": 0,
+    "warnings": [],
+    "history_ref": null
+  }
+}

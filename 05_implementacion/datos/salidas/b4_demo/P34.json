@@ -2,80 +2,21 @@
   "schema_version": "0.2",
   "doc_id": "P34",
   "source": {
-    "text_id": "sintetico_ficcion",
-    "title": "Pasajes de Vardhal, Alderán y Elyria",
+    "text_id": "re2_recorrido_propio",
+    "title": "Recorrido para salir de Racoon City en Resident Evil 2 (texto propio)",
     "author": "Proyecto SeminarioMapaLLM",
     "year": 2026,
     "language": "es",
     "genre": "fictional",
     "reference_frame": "mixed",
-    "spatial_mode": "mixed",
+    "spatial_mode": "relative",
     "license": "CC BY 4.0",
     "url": null
   },
-  "status": "ok",
-  "entities": [
-    {
-      "id": "ent_001",
-      "spans": [
-        {
-          "start": 64,
-          "end": 70,
-          "kind": "direct",
-          "text": "puente"
-        }
-      ],
-      "head": "puente",
-      "surface_forms": [
-        "puente"
-      ],
-      "type": "FACILITY",
-      "subtype": null,
-      "place_class": "unknown",
-      "mention_type": "literal",
-      "named": false,
-      "geometry_type": "point",
-      "referent": null,
-      "position": null,
-      "attributes": {},
-      "confidence": 0.6,
-      "notes": null
-    }
-  ],
+  "status": "no_spatial_content",
+  "entities": [],
   "relations": [],
-  "routes": [
-    {
-      "id": "route_001",
-      "actor": "Los viajeros",
-      "actor_entity": null,
-      "steps": [
-        {
-          "order": 1,
-          "action": "arrive",
-          "landmark": "ent_001",
-          "path": null,
-          "explicit": true,
-          "evidence": [
-            {
-              "start": 17,
-              "end": 25,
-              "kind": "direct",
-              "text": "llegaban"
-            }
-          ],
-          "notes": null
-        }
-      ],
-      "origin": null,
-      "destination": "ent_001",
-      "direction": null,
-      "distance_total": null,
-      "distance_unit": null,
-      "means": "unknown",
-      "confidence": 0.5,
-      "notes": null
-    }
-  ],
+  "routes": [],
   "events": [],
   "uncertainty": {
     "level": "unknown",
@@ -86,7 +27,7 @@
     "annotator": "b4_lineal_zero_shot",
     "extractor": "b4_lineal_zero_shot",
     "model": "modelo-demo",
-    "timestamp": "2026-11-17T18:13:07Z",
+    "timestamp": "2026-12-11T12:59:11Z",
     "iteration": 0,
     "warnings": [],
     "history_ref": null

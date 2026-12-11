@@ -1,0 +1,295 @@
+{
+  "schema_version": "0.2",
+  "doc_id": "P37",
+  "source": {
+    "text_id": "mitchell_propio",
+    "title": "Los viajes de Mitchell (texto propio)",
+    "author": "Proyecto SeminarioMapaLLM",
+    "year": 2026,
+    "language": "es",
+    "genre": "fictional",
+    "reference_frame": "absolute",
+    "spatial_mode": "relative",
+    "license": "CC BY 4.0",
+    "url": null
+  },
+  "status": "ok",
+  "entities": [
+    {
+      "id": "ent_001",
+      "spans": [
+        {
+          "start": 52,
+          "end": 61,
+          "kind": "direct",
+          "text": "el pueblo"
+        }
+      ],
+      "head": "pueblo",
+      "surface_forms": [
+        "el pueblo"
+      ],
+      "type": "GPE",
+      "subtype": null,
+      "place_class": "unknown",
+      "mention_type": "literal",
+      "named": false,
+      "geometry_type": "point",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.9,
+      "notes": "Sin indicios textuales de ficción: place_class = unknown (guía §5.3)."
+    },
+    {
+      "id": "ent_002",
+      "spans": [
+        {
+          "start": 68,
+          "end": 75,
+          "kind": "direct",
+          "text": "la base"
+        }
+      ],
+      "head": "base",
+      "surface_forms": [
+        "la base"
+      ],
+      "type": "FACILITY",
+      "subtype": null,
+      "place_class": "unknown",
+      "mention_type": "literal",
+      "named": false,
+      "geometry_type": "point",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.9,
+      "notes": "Aparece dos veces; span = primera mención."
+    },
+    {
+      "id": "ent_003",
+      "spans": [
+        {
+          "start": 172,
+          "end": 187,
+          "kind": "direct",
+          "text": "el mismo camino"
+        }
+      ],
+      "head": "camino",
+      "surface_forms": [
+        "el mismo camino"
+      ],
+      "type": "ROUTE",
+      "subtype": null,
+      "place_class": "unknown",
+      "mention_type": "literal",
+      "named": false,
+      "geometry_type": "line",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.9,
+      "notes": "Remite al camino del primer viaje (base → pueblo)."
+    },
+    {
+      "id": "ent_004",
+      "spans": [
+        {
+          "start": 204,
+          "end": 221,
+          "kind": "direct",
+          "text": "una ruta distinta"
+        }
+      ],
+      "head": "ruta",
+      "surface_forms": [
+        "una ruta distinta"
+      ],
+      "type": "ROUTE",
+      "subtype": null,
+      "place_class": "unknown",
+      "mention_type": "literal",
+      "named": false,
+      "geometry_type": "line",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.9,
+      "notes": "Desvío desde «el mismo camino»; no se dice dónde se separa."
+    },
+    {
+      "id": "ent_005",
+      "spans": [
+        {
+          "start": 234,
+          "end": 243,
+          "kind": "direct",
+          "text": "un bosque"
+        }
+      ],
+      "head": "bosque",
+      "surface_forms": [
+        "un bosque"
+      ],
+      "type": "LOCATION",
+      "subtype": null,
+      "place_class": "unknown",
+      "mention_type": "literal",
+      "named": false,
+      "geometry_type": "polygon",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.9,
+      "notes": null
+    }
+  ],
+  "relations": [],
+  "routes": [
+    {
+      "id": "route_001",
+      "actor": "Mitchell y su grupo",
+      "actor_entity": null,
+      "steps": [
+        {
+          "order": 1,
+          "action": "depart",
+          "landmark": "ent_002",
+          "path": null,
+          "explicit": true,
+          "evidence": [
+            {
+              "start": 20,
+              "end": 75,
+              "kind": "direct",
+              "text": "viajaron por 5 kilometros hacia el pueblo desde la base"
+            }
+          ],
+          "notes": "«hacia el pueblo» da el destino; la llegada es el paso 2."
+        },
+        {
+          "order": 2,
+          "action": "arrive",
+          "landmark": "ent_001",
+          "path": null,
+          "explicit": true,
+          "evidence": [
+            {
+              "start": 77,
+              "end": 91,
+              "kind": "direct",
+              "text": "donde llegaron"
+            }
+          ],
+          "notes": "«donde» = el pueblo. «recogieron suministros» no es espacial."
+        },
+        {
+          "order": 3,
+          "action": "return",
+          "landmark": "ent_002",
+          "path": null,
+          "explicit": true,
+          "evidence": [
+            {
+              "start": 119,
+              "end": 138,
+              "kind": "direct",
+              "text": "volvieron a la base"
+            }
+          ],
+          "notes": null
+        }
+      ],
+      "origin": "ent_002",
+      "destination": "ent_002",
+      "direction": null,
+      "distance_total": 5,
+      "distance_unit": "kilometros",
+      "means": "unknown",
+      "confidence": 0.9,
+      "notes": "Los 5 km son el tramo base → pueblo; no se suma la vuelta (no se calculan distancias que el texto no da). Unidad con la grafía del texto."
+    },
+    {
+      "id": "route_002",
+      "actor": "Mitchell y su grupo",
+      "actor_entity": null,
+      "steps": [
+        {
+          "order": 1,
+          "action": "follow",
+          "landmark": null,
+          "path": "ent_003",
+          "explicit": true,
+          "evidence": [
+            {
+              "start": 159,
+              "end": 187,
+              "kind": "direct",
+              "text": "viajaron por el mismo camino"
+            }
+          ],
+          "notes": null
+        },
+        {
+          "order": 2,
+          "action": "follow",
+          "landmark": null,
+          "path": "ent_004",
+          "explicit": true,
+          "evidence": [
+            {
+              "start": 194,
+              "end": 221,
+              "kind": "direct",
+              "text": "siguieron una ruta distinta"
+            }
+          ],
+          "notes": null
+        },
+        {
+          "order": 3,
+          "action": "arrive",
+          "landmark": "ent_005",
+          "path": null,
+          "explicit": true,
+          "evidence": [
+            {
+              "start": 223,
+              "end": 243,
+              "kind": "direct",
+              "text": "llegando a un bosque"
+            }
+          ],
+          "notes": "«en el cual se perdieron» no es un movimiento con destino: no se anota como paso."
+        }
+      ],
+      "origin": null,
+      "destination": "ent_005",
+      "direction": null,
+      "distance_total": null,
+      "distance_unit": null,
+      "means": "unknown",
+      "confidence": 0.8,
+      "notes": "Segundo viaje («unos días después»). El origen no se repite; por «el mismo camino» se infiere la base, pero no se anota."
+    }
+  ],
+  "events": [],
+  "uncertainty": {
+    "level": "low",
+    "sources": [
+      "origen implícito"
+    ],
+    "notes": "route_002 no declara su origen; los 5 km solo valen para la ida de route_001."
+  },
+  "metadata": {
+    "annotator": "claude_preanotacion",
+    "extractor": "claude_chat",
+    "model": "claude-opus-5-5",
+    "timestamp": "2026-12-11T12:00:00Z",
+    "iteration": 0,
+    "warnings": [],
+    "history_ref": null
+  }
+}

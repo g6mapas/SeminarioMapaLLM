@@ -1,0 +1,24 @@
+#FORMAT=WebAnno TSV 3.3
+#T_SP=webanno.custom.entity|type|subtype|place_class|mention_type|named|geometry_type|referent|head|confidence|notes
+#T_SP=webanno.custom.spatial_relation|predicate|category|frame|polarity|modality|explicit|value|unit|distance_type|confidence|notes
+#T_SP=webanno.custom.route|actor|actor_entity|origin|destination|direction|distance_total|distance_unit|means|confidence|notes
+#T_SP=webanno.custom.route_step|order|action|explicit|confidence|notes
+#T_RL=webanno.custom.role_source|value|BT_webanno.custom.spatial_relation
+#T_RL=webanno.custom.role_target|value|BT_webanno.custom.spatial_relation
+#T_RL=webanno.custom.role_target_2|value|BT_webanno.custom.spatial_relation
+#T_RL=webanno.custom.has_step|value|BT_webanno.custom.route
+#T_RL=webanno.custom.step_landmark|value|BT_webanno.custom.route_step
+#T_RL=webanno.custom.step_path|value|BT_webanno.custom.route_step
+
+#Text=Dentro del pasaje, no había más que casas abandonadas.
+1-1	0-6	Dentro	_	_	_	_	_	_	_	_	_	_	contains[1]	connectivity[1]	absolute[1]	positive[1]	asserted[1]	true[1]	*[1]	*[1]	*[1]	0.95[1]	«no había más que» significa «solo había»: no es negación, polarity = positive.[1]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-2	7-10	del	_	_	_	_	_	_	_	_	_	_	contains[1]	connectivity[1]	absolute[1]	positive[1]	asserted[1]	true[1]	*[1]	*[1]	*[1]	0.95[1]	«no había más que» significa «solo había»: no es negación, polarity = positive.[1]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-3	11-17	pasaje	ROUTE	*	unknown	literal	false	line	*	pasaje	0.9	«del» es contracción: el span empieza en el sustantivo. Correfiere con «el pasaje» de Q06.	contains[1]	connectivity[1]	absolute[1]	positive[1]	asserted[1]	true[1]	*[1]	*[1]	*[1]	0.95[1]	«no había más que» significa «solo había»: no es negación, polarity = positive.[1]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	*	1-1[1_0]	_	_	_	_	_	_	_	_	_	_
+1-4	17-18	,	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-5	19-21	no	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-6	22-27	había	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-7	28-31	más	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-8	32-35	que	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-9	36-41	casas	FACILITY[2]	*[2]	unknown[2]	literal[2]	false[2]	polygon[2]	*[2]	casas[2]	0.9[2]	Conjunto de casas dentro del pasaje: se anota como un área.[2]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	*	1-1[1_2]	_	_	_	_	_	_	_	_
+1-10	42-53	abandonadas	FACILITY[2]	*[2]	unknown[2]	literal[2]	false[2]	polygon[2]	*[2]	casas[2]	0.9[2]	Conjunto de casas dentro del pasaje: se anota como un área.[2]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-11	53-54	.	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_

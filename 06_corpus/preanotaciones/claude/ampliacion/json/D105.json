@@ -1,0 +1,213 @@
+{
+  "schema_version": "0.2",
+  "doc_id": "D105",
+  "source": {
+    "text_id": "camaras_propio",
+    "title": "Mapa de cámaras, pasillos y ventilaciones explicado en palabras (texto propio)",
+    "author": "Proyecto SeminarioMapaLLM",
+    "year": 2026,
+    "language": "es",
+    "genre": "fictional",
+    "reference_frame": "intrinsic",
+    "spatial_mode": "relative",
+    "license": "CC BY 4.0",
+    "url": null
+  },
+  "status": "ok",
+  "entities": [
+    {
+      "id": "ent_001",
+      "spans": [
+        {
+          "start": 0,
+          "end": 10,
+          "kind": "direct",
+          "text": "El pasillo"
+        }
+      ],
+      "head": "pasillo",
+      "surface_forms": [
+        "El pasillo"
+      ],
+      "type": "ROUTE",
+      "subtype": null,
+      "place_class": "fictional",
+      "mention_type": "literal",
+      "named": false,
+      "geometry_type": "line",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.9,
+      "notes": "Pasillo de la cámara 8 (el pasillo paralelo)."
+    },
+    {
+      "id": "ent_002",
+      "spans": [
+        {
+          "start": 14,
+          "end": 25,
+          "kind": "direct",
+          "text": "la cámara 8"
+        }
+      ],
+      "head": "cámara 8",
+      "surface_forms": [
+        "la cámara 8"
+      ],
+      "type": "FACILITY",
+      "subtype": null,
+      "place_class": "fictional",
+      "mention_type": "literal",
+      "named": true,
+      "geometry_type": "point",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.9,
+      "notes": "Cada cámara nombra la zona que vigila: se anota como lugar."
+    },
+    {
+      "id": "ent_003",
+      "spans": [
+        {
+          "start": 70,
+          "end": 81,
+          "kind": "direct",
+          "text": "la cámara 9"
+        }
+      ],
+      "head": "cámara 9",
+      "surface_forms": [
+        "la cámara 9"
+      ],
+      "type": "FACILITY",
+      "subtype": null,
+      "place_class": "fictional",
+      "mention_type": "literal",
+      "named": true,
+      "geometry_type": "point",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.9,
+      "notes": "Cada cámara nombra la zona que vigila: se anota como lugar."
+    },
+    {
+      "id": "ent_004",
+      "spans": [
+        {
+          "start": 96,
+          "end": 112,
+          "kind": "direct",
+          "text": "el mismo pasillo"
+        }
+      ],
+      "head": "pasillo",
+      "surface_forms": [
+        "el mismo pasillo"
+      ],
+      "type": "ROUTE",
+      "subtype": null,
+      "place_class": "fictional",
+      "mention_type": "literal",
+      "named": false,
+      "geometry_type": "line",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.9,
+      "notes": "«el mismo pasillo» = el de la cámara 9."
+    }
+  ],
+  "relations": [
+    {
+      "id": "rel_001",
+      "source": "ent_001",
+      "target": "ent_002",
+      "predicate": "contains",
+      "category": "connectivity",
+      "value": null,
+      "unit": null,
+      "distance_type": null,
+      "frame": "absolute",
+      "polarity": "positive",
+      "modality": "asserted",
+      "explicit": true,
+      "evidence": [
+        {
+          "start": 0,
+          "end": 25,
+          "kind": "direct",
+          "text": "El pasillo de la cámara 8"
+        }
+      ],
+      "confidence": 0.9,
+      "notes": null
+    },
+    {
+      "id": "rel_002",
+      "source": "ent_001",
+      "target": "ent_004",
+      "predicate": "connected_to",
+      "category": "connectivity",
+      "value": null,
+      "unit": null,
+      "distance_type": null,
+      "frame": "absolute",
+      "polarity": "positive",
+      "modality": "asserted",
+      "explicit": true,
+      "evidence": [
+        {
+          "start": 26,
+          "end": 112,
+          "kind": "direct",
+          "text": "conecta por una puerta que es visible desde la cámara 9, es decir, en el mismo pasillo"
+        }
+      ],
+      "confidence": 0.85,
+      "notes": "Por una puerta que está en el pasillo de la cámara 9."
+    },
+    {
+      "id": "rel_003",
+      "source": "ent_004",
+      "target": "ent_003",
+      "predicate": "contains",
+      "category": "connectivity",
+      "value": null,
+      "unit": null,
+      "distance_type": null,
+      "frame": "absolute",
+      "polarity": "positive",
+      "modality": "asserted",
+      "explicit": true,
+      "evidence": [
+        {
+          "start": 70,
+          "end": 112,
+          "kind": "direct",
+          "text": "la cámara 9, es decir, en el mismo pasillo"
+        }
+      ],
+      "confidence": 0.8,
+      "notes": "«es decir, en el mismo pasillo» ubica la puerta en el pasillo de la cámara 9."
+    }
+  ],
+  "routes": [],
+  "events": [],
+  "uncertainty": {
+    "level": "low",
+    "sources": [],
+    "notes": null
+  },
+  "metadata": {
+    "annotator": "claude_preanotacion",
+    "extractor": "claude_chat",
+    "model": "claude-opus-5-5",
+    "timestamp": "2026-12-11T12:00:00Z",
+    "iteration": 0,
+    "warnings": [],
+    "history_ref": null
+  }
+}

@@ -1091,10 +1091,97 @@ de entrada.
 
 ---
 
+## 2026-12-11 — Textos propios S3 en el piloto y la ampliación (rama `Branch-Jean`)
+
+**Decisión.** Reemplazar casos S3 (ficción, texto propio) del piloto y de la
+ampliación por seis textos escritos por el autor del proyecto, y añadir sus
+preanotaciones como apoyo, no como gold.
+
+| Posiciones | Antes | Ahora | Texto |
+|---|---|---|---|
+| P31–P32 | `sintetico_ficcion` | `hogwarts_propio` | alrededores de Hogwarts |
+| P33 | `sintetico_ficcion` | `fnaf_mapa_propio` | mapa de cámaras de FNAF |
+| P34–P36 | `sintetico_ficcion` | `re2_recorrido_propio` | salida de Racoon City (Resident Evil 2) |
+| P37–P38 | `sintetico_ficcion` | `mitchell_propio` | los viajes de Mitchell |
+| D091–D097 (dev) | `sintetico_desierto_vidrio` | `quilpue_propio` | el regreso de P a Quilpué |
+| D098–D108 (dev) | `sintetico_desierto_vidrio` | `camaras_propio` | red de cámaras, pasillos y ventilaciones |
+
+P39 y P40 siguen saliendo de `sintetico_ficcion`.
+
+**Motivo.** Los textos cubren fenómenos que el texto sintético no tenía: marco
+relativo de un mapa (arriba, abajo, izquierda, derecha), redes de conexión con
+pasillos y ventilaciones, lugar real transformado por la ficción (`mixed`),
+creencia falsa sobre una dirección, distancias en tiempo de viaje, anáforas y
+landmarks elididos.
+
+**Criterios.**
+
+- Cada texto queda completo en una sola partición: los cuatro primeros
+  (8 oraciones) en el piloto y los dos últimos (18 oraciones) en dev. Así
+  ninguna fuente del piloto aparece en la ampliación ni al revés. Por eso el
+  piloto recibe 8 y no 10 oraciones.
+- Las 18 oraciones de dev ocupan las 18 primeras S3 de la ampliación, que eran
+  todas de `sintetico_desierto_vidrio`. Esa fuente sigue registrada en
+  `particiones.csv`, pero ya no aporta oraciones a la selección.
+- El texto de cámaras se dividió en 11 oraciones (solo cambios de puntuación,
+  más la palabra «pasillo» dos veces en D103) para que cada documento se pueda
+  anotar sin cadenas de referencias de más de una oración.
+- La grafía de los textos se conserva («quiditch», «Hogsmade», «Racoon»,
+  «sotano», «pásillo», «traves», «kilometros»).
+- D092 («aunque él juraba que los estaba llevando al sur…») queda como `debil` /
+  `sin_anclaje`: su única información espacial es una creencia que el texto
+  declara falsa.
+
+**Preanotaciones.** `06_corpus/preanotaciones/claude/` guarda JSON y TSV de las
+26 oraciones hechos por Claude en una conversación de apoyo
+(`metadata.annotator = "claude_preanotacion"`). No son gold: sirven para
+importarlas en INCEpTION y revisarlas, siguiendo las reglas de preanotación de
+`04_diseno/Propuesta_Extraccion_Robusta.md` (el anotador B no las ve). La carpeta
+de la selección sigue sin anotaciones.
+
+**Derivados regenerados.** `asignacion_doble_anotacion.*`, el paquete
+`piloto/prueba_anotacion/` (P31 ahora es la oración de Hogwarts; se actualizó su
+README) y `revision_prioritaria.*`. B0 sobre el piloto pasa de 109/18/23 a
+**98 entidades, 11 relaciones y 22 rutas**: el gazetteer no contiene los lugares
+de los textos nuevos. Se actualizaron las salidas de P31–P38 en `salidas/b0/` y
+`salidas/b4_demo/`, `guion_b0.json`, `b0_autoevaluacion.*` y las cifras de
+`README.md`, `05_implementacion/README.md`, `docs/ejecucion.md` y
+`docs/instalacion.md`. El informe y los registros históricos no se tocaron.
+
+**Advertencia.** `seleccionar_piloto.py` y `seleccionar_corpus.py` no conocen
+este reemplazo: si se vuelven a ejecutar, P31–P38 y D091–D108 vuelven a la
+selección automática. Ambos scripts tienen un aviso en el código.
+
+**Pendiente de decidir.** Los textos de Hogwarts, FNAF y Resident Evil 2 son
+propios, pero usan nombres de lugares de obras de terceros. No copian texto de
+esas obras; conviene confirmar con el profesor guía si se aceptan en el corpus.
+
+**Verificación.** `validar_anotaciones.py` sobre las preanotaciones: 8 + 18
+documentos OK, 0 errores, 0 advertencias. Conversión JSON → TSV → JSON idéntica
+en los paquetes originales. Suite: 277 pruebas OK (6 omitidas).
+`verificar_paquete.py`: 7 comprobaciones, 0 fallos.
+`verificar_ejemplos_diseno.py`: 3 comprobaciones, 0 fallos.
+`verificar_particiones.py`: los mismos 74 errores de hash que antes del cambio
+(fuentes de la ampliación cuyo archivo local difiere del registro), ninguno
+nuevo; las dos fuentes nuevas pasan la comprobación de hash. Validador sobre B0:
+50 documentos OK.
+
+**Archivos.** `piloto/` (documentos, fichas, `oraciones_piloto.*`, `fuentes.csv`,
+`fuentes/` + 4 textos, `asignacion_doble_anotacion.*`, `prueba_anotacion/`),
+`ampliacion/` (`fuentes.csv`, `particiones.csv`, `candidatas.jsonl`,
+`fuentes/` + 2 textos, `seleccion/`), `preanotaciones/`,
+`registros/seleccion_piloto.md`, `herramientas/seleccionar_piloto.py`,
+`herramientas/seleccionar_corpus.py`, `README.md`, y en
+`05_implementacion/datos/` las salidas de B0/B4, el guion y la autoevaluación.
+
+---
+
 ## Pendientes
 
 - Ejecutar la prueba manual de 3 oraciones en INCEpTION y corregir la configuración si falla.
 - Ejecutar la anotación manual del piloto y calcular el acuerdo real.
+- Revisar en INCEpTION las preanotaciones de `preanotaciones/claude/` (P31–P38 y D091–D108).
+- Proponer `perpendicular_to` y polaridad en rutas para el esquema v1.0 (casos D102 y D092).
 - Ajustar la guía si no se alcanzan los umbrales de §13.
 - Adjudicar desacuerdos y congelar el esquema v1.0.
 - Revisar las 450 oraciones de la ampliación, empezando por

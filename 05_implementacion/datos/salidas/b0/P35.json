@@ -2,14 +2,14 @@
   "schema_version": "0.2",
   "doc_id": "P35",
   "source": {
-    "text_id": "sintetico_ficcion",
-    "title": "Pasajes de Vardhal, Alderán y Elyria",
+    "text_id": "re2_recorrido_propio",
+    "title": "Recorrido para salir de Racoon City en Resident Evil 2 (texto propio)",
     "author": "Proyecto SeminarioMapaLLM",
     "year": 2026,
     "language": "es",
     "genre": "fictional",
     "reference_frame": "mixed",
-    "spatial_mode": "mixed",
+    "spatial_mode": "relative",
     "license": "CC BY 4.0",
     "url": null
   },
@@ -19,47 +19,21 @@
       "id": "ent_001",
       "spans": [
         {
-          "start": 0,
-          "end": 20,
+          "start": 346,
+          "end": 380,
           "kind": "direct",
-          "text": "La ciudad de Alderán"
+          "text": "las alcantarillas tienen un camino"
         }
       ],
-      "head": "ciudad",
+      "head": "camino",
       "surface_forms": [
-        "La ciudad de Alderán"
+        "las alcantarillas tienen un camino"
       ],
-      "type": "GPE",
+      "type": "ROUTE",
       "subtype": null,
       "place_class": "unknown",
       "mention_type": "literal",
-      "named": true,
-      "geometry_type": "point",
-      "referent": null,
-      "position": null,
-      "attributes": {},
-      "confidence": 0.6,
-      "notes": null
-    },
-    {
-      "id": "ent_002",
-      "spans": [
-        {
-          "start": 53,
-          "end": 63,
-          "kind": "direct",
-          "text": "río Sereno"
-        }
-      ],
-      "head": "río",
-      "surface_forms": [
-        "río Sereno"
-      ],
-      "type": "LOCATION",
-      "subtype": null,
-      "place_class": "unknown",
-      "mention_type": "literal",
-      "named": true,
+      "named": false,
       "geometry_type": "line",
       "referent": null,
       "position": null,
@@ -68,31 +42,7 @@
       "notes": null
     }
   ],
-  "relations": [
-    {
-      "id": "rel_001",
-      "source": "ent_001",
-      "target": "ent_002",
-      "predicate": "adjacent_to",
-      "category": "connectivity",
-      "value": null,
-      "unit": null,
-      "distance_type": null,
-      "frame": "absolute",
-      "polarity": "positive",
-      "modality": "asserted",
-      "explicit": true,
-      "evidence": [
-        {
-          "start": 33,
-          "end": 53,
-          "text": "a ambas orillas del "
-        }
-      ],
-      "confidence": 0.55,
-      "notes": null
-    }
-  ],
+  "relations": [],
   "routes": [],
   "events": [],
   "uncertainty": {
@@ -104,7 +54,7 @@
     "annotator": "b0_reglas",
     "extractor": "b0_reglas",
     "model": null,
-    "timestamp": "2026-12-09T23:36:22Z",
+    "timestamp": "2026-12-11T12:58:52Z",
     "iteration": 0,
     "warnings": [],
     "history_ref": null

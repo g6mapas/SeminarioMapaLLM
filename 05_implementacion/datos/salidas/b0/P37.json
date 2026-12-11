@@ -2,14 +2,14 @@
   "schema_version": "0.2",
   "doc_id": "P37",
   "source": {
-    "text_id": "sintetico_ficcion",
-    "title": "Pasajes de Vardhal, Alderán y Elyria",
+    "text_id": "mitchell_propio",
+    "title": "Los viajes de Mitchell (texto propio)",
     "author": "Proyecto SeminarioMapaLLM",
     "year": 2026,
     "language": "es",
     "genre": "fictional",
-    "reference_frame": "mixed",
-    "spatial_mode": "mixed",
+    "reference_frame": "absolute",
+    "spatial_mode": "relative",
     "license": "CC BY 4.0",
     "url": null
   },
@@ -19,17 +19,43 @@
       "id": "ent_001",
       "spans": [
         {
-          "start": 0,
-          "end": 11,
+          "start": 52,
+          "end": 61,
           "kind": "direct",
-          "text": "Una muralla"
+          "text": "el pueblo"
         }
       ],
-      "head": "muralla",
+      "head": "pueblo",
       "surface_forms": [
-        "Una muralla"
+        "el pueblo"
       ],
-      "type": "FACILITY",
+      "type": "GPE",
+      "subtype": null,
+      "place_class": "unknown",
+      "mention_type": "literal",
+      "named": false,
+      "geometry_type": "point",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.6,
+      "notes": null
+    },
+    {
+      "id": "ent_002",
+      "spans": [
+        {
+          "start": 172,
+          "end": 187,
+          "kind": "direct",
+          "text": "el mismo camino"
+        }
+      ],
+      "head": "camino",
+      "surface_forms": [
+        "el mismo camino"
+      ],
+      "type": "ROUTE",
       "subtype": null,
       "place_class": "unknown",
       "mention_type": "literal",
@@ -42,25 +68,51 @@
       "notes": null
     },
     {
-      "id": "ent_002",
+      "id": "ent_003",
       "spans": [
         {
-          "start": 25,
-          "end": 34,
+          "start": 204,
+          "end": 212,
           "kind": "direct",
-          "text": "el barrio"
+          "text": "una ruta"
         }
       ],
-      "head": "barrio",
+      "head": "ruta",
       "surface_forms": [
-        "el barrio"
+        "una ruta"
+      ],
+      "type": "ROUTE",
+      "subtype": null,
+      "place_class": "unknown",
+      "mention_type": "literal",
+      "named": false,
+      "geometry_type": "line",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.6,
+      "notes": null
+    },
+    {
+      "id": "ent_004",
+      "spans": [
+        {
+          "start": 234,
+          "end": 243,
+          "kind": "direct",
+          "text": "un bosque"
+        }
+      ],
+      "head": "bosque",
+      "surface_forms": [
+        "un bosque"
       ],
       "type": "LOCATION",
       "subtype": null,
       "place_class": "unknown",
       "mention_type": "literal",
       "named": false,
-      "geometry_type": "point",
+      "geometry_type": "polygon",
       "referent": null,
       "position": null,
       "attributes": {},
@@ -68,32 +120,69 @@
       "notes": null
     }
   ],
-  "relations": [
+  "relations": [],
+  "routes": [
     {
-      "id": "rel_001",
-      "source": "ent_001",
-      "target": "ent_002",
-      "predicate": "surrounds",
-      "category": "topology",
-      "value": null,
-      "unit": null,
-      "distance_type": null,
-      "frame": "absolute",
-      "polarity": "positive",
-      "modality": "asserted",
-      "explicit": true,
-      "evidence": [
+      "id": "route_001",
+      "actor": "Mitchell",
+      "actor_entity": null,
+      "steps": [
         {
-          "start": 17,
-          "end": 25,
-          "text": "rodeaba "
+          "order": 1,
+          "action": "arrive",
+          "landmark": "ent_001",
+          "path": null,
+          "explicit": true,
+          "evidence": [
+            {
+              "start": 83,
+              "end": 91,
+              "text": "llegaron"
+            }
+          ],
+          "notes": null
+        },
+        {
+          "order": 2,
+          "action": "return",
+          "landmark": "ent_002",
+          "path": "ent_002",
+          "explicit": true,
+          "evidence": [
+            {
+              "start": 119,
+              "end": 128,
+              "text": "volvieron"
+            }
+          ],
+          "notes": null
+        },
+        {
+          "order": 3,
+          "action": "follow",
+          "landmark": "ent_003",
+          "path": "ent_003",
+          "explicit": true,
+          "evidence": [
+            {
+              "start": 194,
+              "end": 203,
+              "text": "siguieron"
+            }
+          ],
+          "notes": null
         }
       ],
-      "confidence": 0.55,
+      "origin": null,
+      "destination": null,
+      "direction": null,
+      "distance_total": null,
+      "distance_unit": null,
+      "means": "unknown",
+      "confidence": 0.5,
       "notes": null
     }
   ],
-  "routes": [],
   "events": [],
   "uncertainty": {
     "level": "unknown",
@@ -104,7 +193,7 @@
     "annotator": "b0_reglas",
     "extractor": "b0_reglas",
     "model": null,
-    "timestamp": "2026-12-09T23:36:22Z",
+    "timestamp": "2026-12-11T12:58:52Z",
     "iteration": 0,
     "warnings": [],
     "history_ref": null
