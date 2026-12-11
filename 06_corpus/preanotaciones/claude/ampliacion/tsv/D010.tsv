@@ -1,0 +1,39 @@
+#FORMAT=WebAnno TSV 3.3
+#T_SP=webanno.custom.entity|type|subtype|place_class|mention_type|named|geometry_type|referent|head|confidence|notes
+#T_SP=webanno.custom.spatial_relation|predicate|category|frame|polarity|modality|explicit|value|unit|distance_type|confidence|notes
+#T_SP=webanno.custom.route|actor|actor_entity|origin|destination|direction|distance_total|distance_unit|means|confidence|notes
+#T_SP=webanno.custom.route_step|order|action|explicit|confidence|notes
+#T_RL=webanno.custom.role_source|value|BT_webanno.custom.spatial_relation
+#T_RL=webanno.custom.role_target|value|BT_webanno.custom.spatial_relation
+#T_RL=webanno.custom.role_target_2|value|BT_webanno.custom.spatial_relation
+#T_RL=webanno.custom.has_step|value|BT_webanno.custom.route
+#T_RL=webanno.custom.step_landmark|value|BT_webanno.custom.route_step
+#T_RL=webanno.custom.step_path|value|BT_webanno.custom.route_step
+
+#Text=Al sur de la autopista, frente al centro, se encuentra Colinas de Oro, y al sureste de este sector, Los Pinos.
+1-1	0-2	Al	_	_	_	_	_	_	_	_	_	_	south\_of[1]	direction[1]	absolute[1]	positive[1]	asserted[1]	true[1]	*[1]	*[1]	*[1]	0.95[1]	*[1]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-2	3-6	sur	_	_	_	_	_	_	_	_	_	_	south\_of[1]	direction[1]	absolute[1]	positive[1]	asserted[1]	true[1]	*[1]	*[1]	*[1]	0.95[1]	*[1]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-3	7-9	de	_	_	_	_	_	_	_	_	_	_	south\_of[1]	direction[1]	absolute[1]	positive[1]	asserted[1]	true[1]	*[1]	*[1]	*[1]	0.95[1]	*[1]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-4	10-12	la	ROUTE[2]	*[2]	real[2]	literal[2]	false[2]	line[2]	*[2]	autopista[2]	0.9[2]	= la Autopista Troncal Sur.[2]	south\_of[1]	direction[1]	absolute[1]	positive[1]	asserted[1]	true[1]	*[1]	*[1]	*[1]	0.95[1]	*[1]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	*	1-1[1_2]	_	_	_	_	_	_	_	_
+1-5	13-22	autopista	ROUTE[2]	*[2]	real[2]	literal[2]	false[2]	line[2]	*[2]	autopista[2]	0.9[2]	= la Autopista Troncal Sur.[2]	south\_of[1]	direction[1]	absolute[1]	positive[1]	asserted[1]	true[1]	*[1]	*[1]	*[1]	0.95[1]	*[1]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-6	22-23	,	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-7	24-30	frente	_	_	_	_	_	_	_	_	_	_	facing[3]	orientation[3]	absolute[3]	positive[3]	asserted[3]	true[3]	*[3]	*[3]	*[3]	0.7[3]	«frente a» = al otro lado (de la autopista), enfrente del centro.[3]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-8	31-33	al	_	_	_	_	_	_	_	_	_	_	facing[3]	orientation[3]	absolute[3]	positive[3]	asserted[3]	true[3]	*[3]	*[3]	*[3]	0.7[3]	«frente a» = al otro lado (de la autopista), enfrente del centro.[3]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-9	34-40	centro	REGION	*	real	literal	false	polygon	*	centro	0.9	«al» es contracción: el span empieza en el sustantivo.	facing[3]	orientation[3]	absolute[3]	positive[3]	asserted[3]	true[3]	*[3]	*[3]	*[3]	0.7[3]	«frente a» = al otro lado (de la autopista), enfrente del centro.[3]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	*	1-7[3_0]	_	_	_	_	_	_	_	_
+1-10	40-41	,	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-11	42-44	se	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-12	45-54	encuentra	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-13	55-62	Colinas	REGION[4]	*[4]	real[4]	literal[4]	true[4]	polygon[4]	*[4]	Colinas[4]	0.9[4]	*[4]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	*|*	1-1[1_4]|1-7[3_4]	*	1-18[5_4]	_	_	_	_	_	_	_	_
+1-14	63-65	de	REGION[4]	*[4]	real[4]	literal[4]	true[4]	polygon[4]	*[4]	Colinas[4]	0.9[4]	*[4]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-15	66-69	Oro	REGION[4]	*[4]	real[4]	literal[4]	true[4]	polygon[4]	*[4]	Colinas[4]	0.9[4]	*[4]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-16	69-70	,	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-17	71-72	y	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-18	73-75	al	_	_	_	_	_	_	_	_	_	_	southeast\_of[5]	direction[5]	absolute[5]	positive[5]	asserted[5]	true[5]	*[5]	*[5]	*[5]	0.9[5]	«este sector» = Colinas de Oro.[5]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-19	76-83	sureste	_	_	_	_	_	_	_	_	_	_	southeast\_of[5]	direction[5]	absolute[5]	positive[5]	asserted[5]	true[5]	*[5]	*[5]	*[5]	0.9[5]	«este sector» = Colinas de Oro.[5]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-20	84-86	de	_	_	_	_	_	_	_	_	_	_	southeast\_of[5]	direction[5]	absolute[5]	positive[5]	asserted[5]	true[5]	*[5]	*[5]	*[5]	0.9[5]	«este sector» = Colinas de Oro.[5]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-21	87-91	este	_	_	_	_	_	_	_	_	_	_	southeast\_of[5]	direction[5]	absolute[5]	positive[5]	asserted[5]	true[5]	*[5]	*[5]	*[5]	0.9[5]	«este sector» = Colinas de Oro.[5]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-22	92-98	sector	_	_	_	_	_	_	_	_	_	_	southeast\_of[5]	direction[5]	absolute[5]	positive[5]	asserted[5]	true[5]	*[5]	*[5]	*[5]	0.9[5]	«este sector» = Colinas de Oro.[5]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-23	98-99	,	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-24	100-103	Los	REGION[6]	*[6]	real[6]	literal[6]	true[6]	polygon[6]	*[6]	Pinos[6]	0.9[6]	*[6]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	*	1-18[5_6]	_	_	_	_	_	_	_	_	_	_
+1-25	104-109	Pinos	REGION[6]	*[6]	real[6]	literal[6]	true[6]	polygon[6]	*[6]	Pinos[6]	0.9[6]	*[6]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-26	109-110	.	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_

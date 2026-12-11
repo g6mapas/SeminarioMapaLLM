@@ -3,7 +3,7 @@
 - **Referencia:** `datos\salidas\b0`
 - **Predicción:** `datos\salidas\b0`
 - **Documentos comunes:** 50
-- **Fecha:** 2026-12-11T12:59:26Z
+- **Fecha:** 2026-12-11T19:10:07Z
 - **Bootstrap:** 200 réplicas, semilla 13
 
 ## Métricas globales
@@ -39,9 +39,9 @@
 
 ## Conteos
 
-- Entidades: gold 98, pred 98
-- Relaciones: gold 11, pred 11
-- Rutas: gold 22, pred 22
+- Entidades: gold 87, pred 87
+- Relaciones: gold 8, pred 8
+- Rutas: gold 23, pred 23
 - Documentos exactos: 50 de 50
 - Predicciones válidas: 50 de 50
 

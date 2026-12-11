@@ -60,7 +60,7 @@ cálculo de acuerdo. Es el soporte operativo de `04_diseno/Propuesta_Extraccion_
 │   ├── verificar_particiones.py      # coherencia de particiones y selección
 │   └── segmentar_ventanas.py         # textos largos en ventanas con offsets
 ├── ampliacion/
-│   ├── fuentes.csv                   # registro de 60 fuentes planificadas
+│   ├── fuentes.csv                   # registro de 61 fuentes planificadas
 │   ├── cuotas.csv                    # cuotas por estrato y partición
 │   ├── fuentes/                      # textos descargados o escritos
 │   ├── candidatas.jsonl              # pool de oraciones candidatas
@@ -68,7 +68,7 @@ cálculo de acuerdo. Es el soporte operativo de `04_diseno/Propuesta_Extraccion_
 │   └── seleccion/                    # selección provisional, sin anotar
 ├── piloto/
 │   ├── fuentes/                      # textos de dominio público y CC BY-SA
-│   ├── fuentes.csv                   # 16 fuentes con licencia y URL
+│   ├── fuentes.csv                   # 17 fuentes con licencia y URL
 │   ├── candidatas.jsonl              # 763 oraciones candidatas con contexto
 │   ├── revision/                     # volcados legibles del pool por género
 │   ├── oraciones_piloto.csv/.jsonl   # las 50 oraciones seleccionadas
@@ -79,7 +79,7 @@ cálculo de acuerdo. Es el soporte operativo de `04_diseno/Propuesta_Extraccion_
 │   ├── documentos/P01.txt … P50.txt  # un documento = una oración
 │   ├── fichas/P01.md … P50.md        # contexto anterior y posterior
 │   └── anotaciones/pruebas/          # fixtures del conversor (no son gold)
-├── preanotaciones/claude/           # preanotaciones de P31–P38 y D091–D108 (no son gold)
+├── preanotaciones/claude/           # preanotaciones de P01–P03, P31–P38, D001–D012 y D091–D108 (no son gold)
 ├── demo/
 │   ├── cuento_el_mapa_de_tomas.md    # cuento original de 16 oraciones (CC BY 4.0)
 │   ├── oraciones_demo.jsonl/.csv     # 16 oraciones + 8 controles negativos

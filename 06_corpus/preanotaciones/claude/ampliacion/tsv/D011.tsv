@@ -1,0 +1,37 @@
+#FORMAT=WebAnno TSV 3.3
+#T_SP=webanno.custom.entity|type|subtype|place_class|mention_type|named|geometry_type|referent|head|confidence|notes
+#T_SP=webanno.custom.spatial_relation|predicate|category|frame|polarity|modality|explicit|value|unit|distance_type|confidence|notes
+#T_SP=webanno.custom.route|actor|actor_entity|origin|destination|direction|distance_total|distance_unit|means|confidence|notes
+#T_SP=webanno.custom.route_step|order|action|explicit|confidence|notes
+#T_RL=webanno.custom.role_source|value|BT_webanno.custom.spatial_relation
+#T_RL=webanno.custom.role_target|value|BT_webanno.custom.spatial_relation
+#T_RL=webanno.custom.role_target_2|value|BT_webanno.custom.spatial_relation
+#T_RL=webanno.custom.has_step|value|BT_webanno.custom.route
+#T_RL=webanno.custom.step_landmark|value|BT_webanno.custom.route_step
+#T_RL=webanno.custom.step_path|value|BT_webanno.custom.route_step
+
+#Text=El Estero Marga-Marga corre al sur de la autopista y forma meandros al oeste y al sur de Colinas de Oro.
+1-1	0-2	El	LOCATION[1]	*[1]	real[1]	literal[1]	true[1]	line[1]	*[1]	Estero[1]	0.9[1]	*[1]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	*|*|*	1-7[2_1]|1-15[4_1]|1-18[5_1]	_	_	_	_	_	_	_	_	_	_
+1-2	3-9	Estero	LOCATION[1]	*[1]	real[1]	literal[1]	true[1]	line[1]	*[1]	Estero[1]	0.9[1]	*[1]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-3	10-15	Marga	LOCATION[1]	*[1]	real[1]	literal[1]	true[1]	line[1]	*[1]	Estero[1]	0.9[1]	*[1]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-4	15-16	-	LOCATION[1]	*[1]	real[1]	literal[1]	true[1]	line[1]	*[1]	Estero[1]	0.9[1]	*[1]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-5	16-21	Marga	LOCATION[1]	*[1]	real[1]	literal[1]	true[1]	line[1]	*[1]	Estero[1]	0.9[1]	*[1]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-6	22-27	corre	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-7	28-30	al	_	_	_	_	_	_	_	_	_	_	south\_of[2]	direction[2]	absolute[2]	positive[2]	asserted[2]	true[2]	*[2]	*[2]	*[2]	0.95[2]	*[2]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-8	31-34	sur	_	_	_	_	_	_	_	_	_	_	south\_of[2]	direction[2]	absolute[2]	positive[2]	asserted[2]	true[2]	*[2]	*[2]	*[2]	0.95[2]	*[2]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-9	35-37	de	_	_	_	_	_	_	_	_	_	_	south\_of[2]	direction[2]	absolute[2]	positive[2]	asserted[2]	true[2]	*[2]	*[2]	*[2]	0.95[2]	*[2]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-10	38-40	la	ROUTE[3]	*[3]	real[3]	literal[3]	false[3]	line[3]	*[3]	autopista[3]	0.9[3]	= la Autopista Troncal Sur.[3]	south\_of[2]	direction[2]	absolute[2]	positive[2]	asserted[2]	true[2]	*[2]	*[2]	*[2]	0.95[2]	*[2]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	*	1-7[2_3]	_	_	_	_	_	_	_	_
+1-11	41-50	autopista	ROUTE[3]	*[3]	real[3]	literal[3]	false[3]	line[3]	*[3]	autopista[3]	0.9[3]	= la Autopista Troncal Sur.[3]	south\_of[2]	direction[2]	absolute[2]	positive[2]	asserted[2]	true[2]	*[2]	*[2]	*[2]	0.95[2]	*[2]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-12	51-52	y	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-13	53-58	forma	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-14	59-67	meandros	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-15	68-70	al	_	_	_	_	_	_	_	_	_	_	west\_of[4]	direction[4]	absolute[4]	positive[4]	asserted[4]	true[4]	*[4]	*[4]	*[4]	0.85[4]	Los meandros quedan al oeste y al sur: dos relaciones.[4]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-16	71-76	oeste	_	_	_	_	_	_	_	_	_	_	west\_of[4]	direction[4]	absolute[4]	positive[4]	asserted[4]	true[4]	*[4]	*[4]	*[4]	0.85[4]	Los meandros quedan al oeste y al sur: dos relaciones.[4]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-17	77-78	y	_	_	_	_	_	_	_	_	_	_	west\_of[4]	direction[4]	absolute[4]	positive[4]	asserted[4]	true[4]	*[4]	*[4]	*[4]	0.85[4]	Los meandros quedan al oeste y al sur: dos relaciones.[4]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-18	79-81	al	_	_	_	_	_	_	_	_	_	_	west\_of[4]|south\_of[5]	direction[4]|direction[5]	absolute[4]|absolute[5]	positive[4]|positive[5]	asserted[4]|asserted[5]	true[4]|true[5]	*[4]|*[5]	*[4]|*[5]	*[4]|*[5]	0.85[4]|0.85[5]	Los meandros quedan al oeste y al sur: dos relaciones.[4]|*[5]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-19	82-85	sur	_	_	_	_	_	_	_	_	_	_	west\_of[4]|south\_of[5]	direction[4]|direction[5]	absolute[4]|absolute[5]	positive[4]|positive[5]	asserted[4]|asserted[5]	true[4]|true[5]	*[4]|*[5]	*[4]|*[5]	*[4]|*[5]	0.85[4]|0.85[5]	Los meandros quedan al oeste y al sur: dos relaciones.[4]|*[5]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-20	86-88	de	_	_	_	_	_	_	_	_	_	_	west\_of[4]|south\_of[5]	direction[4]|direction[5]	absolute[4]|absolute[5]	positive[4]|positive[5]	asserted[4]|asserted[5]	true[4]|true[5]	*[4]|*[5]	*[4]|*[5]	*[4]|*[5]	0.85[4]|0.85[5]	Los meandros quedan al oeste y al sur: dos relaciones.[4]|*[5]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-21	89-96	Colinas	REGION[6]	*[6]	real[6]	literal[6]	true[6]	polygon[6]	*[6]	Colinas[6]	0.9[6]	*[6]	west\_of[4]|south\_of[5]	direction[4]|direction[5]	absolute[4]|absolute[5]	positive[4]|positive[5]	asserted[4]|asserted[5]	true[4]|true[5]	*[4]|*[5]	*[4]|*[5]	*[4]|*[5]	0.85[4]|0.85[5]	Los meandros quedan al oeste y al sur: dos relaciones.[4]|*[5]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	*|*	1-15[4_6]|1-18[5_6]	_	_	_	_	_	_	_	_
+1-22	97-99	de	REGION[6]	*[6]	real[6]	literal[6]	true[6]	polygon[6]	*[6]	Colinas[6]	0.9[6]	*[6]	west\_of[4]|south\_of[5]	direction[4]|direction[5]	absolute[4]|absolute[5]	positive[4]|positive[5]	asserted[4]|asserted[5]	true[4]|true[5]	*[4]|*[5]	*[4]|*[5]	*[4]|*[5]	0.85[4]|0.85[5]	Los meandros quedan al oeste y al sur: dos relaciones.[4]|*[5]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-23	100-103	Oro	REGION[6]	*[6]	real[6]	literal[6]	true[6]	polygon[6]	*[6]	Colinas[6]	0.9[6]	*[6]	west\_of[4]|south\_of[5]	direction[4]|direction[5]	absolute[4]|absolute[5]	positive[4]|positive[5]	asserted[4]|asserted[5]	true[4]|true[5]	*[4]|*[5]	*[4]|*[5]	*[4]|*[5]	0.85[4]|0.85[5]	Los meandros quedan al oeste y al sur: dos relaciones.[4]|*[5]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-24	103-104	.	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_

@@ -28,9 +28,9 @@
 
 | doc_id | Estrato | Doble | Texto |
 |---|---|---|---|
-| P01 | S1 | no | El río Biobío nace en la ribera este de la laguna Galletué, en la reserva nacional homónima. |
-| P02 | S1 | no | Al oriente de la cordillera de la Costa, cerca de las ciudades de San Rosendo y La Laja, desemboca el río L… |
-| P03 | S1 | si | Tras el desastre de Curalaba en 1598 y el desarrollo de la Guerra de Arauco entre las tropas españolas y lo… |
+| P01 | S1 | no | La ciudad de Quilpué se extiende a lo largo de la línea del Tren Limache–Puerto, que la cruza de oeste a es… |
+| P02 | S1 | no | La estación Quilpué se encuentra junto al centro de la ciudad, entre la estación Valencia, al oeste, y la e… |
+| P03 | S1 | si | Más al este, la misma línea llega a la estación El Belloto, en el sector del mismo nombre. |
 | P04 | S1 | no | La parte sudamericana del país comprende una larga y estrecha franja de tierra en la costa occidental del C… |
 | P05 | S1 | no | Entre la cordillera de la Costa y el Pacífico se encuentra una serie de planicies litorales, de extensión v… |
 | P06 | S1 | no | El Norte Grande es la zona comprendida entre el límite septentrional del país y el paralelo 26° S, abarcand… |

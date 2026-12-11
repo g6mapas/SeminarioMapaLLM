@@ -1,0 +1,163 @@
+{
+  "schema_version": "0.2",
+  "doc_id": "D012",
+  "source": {
+    "text_id": "quilpue_mapa_propio",
+    "title": "Quilpué descrito a partir de un mapa (texto propio)",
+    "author": "Proyecto SeminarioMapaLLM",
+    "year": 2026,
+    "language": "es",
+    "genre": "geographic",
+    "reference_frame": "absolute",
+    "spatial_mode": "geographic",
+    "license": "CC BY 4.0",
+    "url": null
+  },
+  "status": "ok",
+  "entities": [
+    {
+      "id": "ent_001",
+      "spans": [
+        {
+          "start": 9,
+          "end": 18,
+          "kind": "direct",
+          "text": "Los Pinos"
+        }
+      ],
+      "head": "Pinos",
+      "surface_forms": [
+        "Los Pinos"
+      ],
+      "type": "REGION",
+      "subtype": null,
+      "place_class": "real",
+      "mention_type": "literal",
+      "named": true,
+      "geometry_type": "polygon",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.9,
+      "notes": null
+    },
+    {
+      "id": "ent_002",
+      "spans": [
+        {
+          "start": 20,
+          "end": 32,
+          "kind": "direct",
+          "text": "la ruta F-50"
+        }
+      ],
+      "head": "ruta",
+      "surface_forms": [
+        "la ruta F-50"
+      ],
+      "type": "ROUTE",
+      "subtype": null,
+      "place_class": "real",
+      "mention_type": "literal",
+      "named": true,
+      "geometry_type": "line",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.9,
+      "notes": null
+    },
+    {
+      "id": "ent_003",
+      "spans": [
+        {
+          "start": 46,
+          "end": 58,
+          "kind": "direct",
+          "text": "la autopista"
+        }
+      ],
+      "head": "autopista",
+      "surface_forms": [
+        "la autopista"
+      ],
+      "type": "ROUTE",
+      "subtype": null,
+      "place_class": "real",
+      "mention_type": "literal",
+      "named": false,
+      "geometry_type": "line",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.9,
+      "notes": "= la Autopista Troncal Sur."
+    }
+  ],
+  "relations": [
+    {
+      "id": "rel_001",
+      "source": "ent_002",
+      "target": "ent_001",
+      "predicate": "near",
+      "category": "distance",
+      "value": null,
+      "unit": null,
+      "distance_type": "qualitative",
+      "frame": "absolute",
+      "polarity": "positive",
+      "modality": "asserted",
+      "explicit": true,
+      "evidence": [
+        {
+          "start": 0,
+          "end": 18,
+          "kind": "direct",
+          "text": "Cerca de Los Pinos"
+        }
+      ],
+      "confidence": 0.9,
+      "notes": null
+    },
+    {
+      "id": "rel_002",
+      "source": "ent_002",
+      "target": "ent_003",
+      "predicate": "connected_to",
+      "category": "connectivity",
+      "value": null,
+      "unit": null,
+      "distance_type": null,
+      "frame": "absolute",
+      "polarity": "positive",
+      "modality": "asserted",
+      "explicit": true,
+      "evidence": [
+        {
+          "start": 33,
+          "end": 58,
+          "kind": "direct",
+          "text": "se separa de la autopista"
+        }
+      ],
+      "confidence": 0.9,
+      "notes": "«se dirige hacia el sureste» no tiene landmark: queda en notas."
+    }
+  ],
+  "routes": [],
+  "events": [],
+  "uncertainty": {
+    "level": "low",
+    "sources": [],
+    "notes": null
+  },
+  "metadata": {
+    "annotator": "claude_preanotacion",
+    "extractor": "claude_chat",
+    "model": "claude-opus-5-5",
+    "timestamp": "2026-12-11T12:00:00Z",
+    "iteration": 0,
+    "warnings": [],
+    "history_ref": null
+  }
+}

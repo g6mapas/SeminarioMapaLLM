@@ -13,12 +13,13 @@ preanotaciones/
     │   ├── json/P31.json … P38.json   # esquema v0.2
     │   └── tsv/P31.tsv … P38.tsv      # WebAnno TSV 3.3, para importar en INCEpTION
     └── ampliacion/
-        ├── json/D091.json … D108.json
-        └── tsv/D091.tsv … D108.tsv
+        ├── json/D001–D012, D091–D108
+        └── tsv/D001–D012, D091–D108
 ```
 
 | Documentos | Fuente | Texto |
 |---|---|---|
+| P01–P03 y D001–D012 | `quilpue_mapa_propio` (S1) | Quilpué descrito a partir de un mapa |
 | P31–P32 | `hogwarts_propio` | alrededores de Hogwarts |
 | P33 | `fnaf_mapa_propio` | mapa de cámaras de FNAF |
 | P34–P36 | `re2_recorrido_propio` | salida de Racoon City (Resident Evil 2) |
@@ -51,7 +52,7 @@ Reglas, según `04_diseno/Propuesta_Extraccion_Robusta.md`:
 - **El anotador B no ve estas preanotaciones** ni la anotación de A.
 - Hay que comparar el acuerdo con y sin preanotación para medir si sesgó el
   resultado.
-- Los documentos D091–D108 son de la partición **dev**. La carpeta
+- Los documentos D001–D012 y D091–D108 son de la partición **dev**. La carpeta
   `ampliacion/seleccion/` no debe tener anotaciones (`verificar_particiones.py`
   lo comprueba), por eso viven aquí.
 
@@ -67,7 +68,7 @@ python -X utf8 06_corpus/herramientas/validar_anotaciones.py \
   --textos 06_corpus/ampliacion/seleccion/documentos
 ```
 
-Resultado esperado: 8 y 18 documentos OK, 0 errores, 0 advertencias.
+Resultado esperado: 11 y 30 documentos OK, 0 errores, 0 advertencias.
 
 ## Decisiones que conviene revisar primero
 
@@ -80,3 +81,4 @@ Resultado esperado: 8 y 18 documentos OK, 0 errores, 0 advertencias.
 | P36 | Los trenes se anotan como líneas (`ROUTE`), no como vehículos. |
 | P35 | «La RPD tenía un estacionamiento» se interpreta como `contains` (confianza 0.60). |
 | D093 | Quilpué es `mixed`: ciudad real transformada por la ficción. |
+| P01–P03, D001–D012 | Lugares reales (`real`) descritos a partir de un mapa; los sectores urbanos se anotan como `REGION`. «a lo largo de» y «frente a» no tienen predicado propio (`adjacent_to`, `facing`). |

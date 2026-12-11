@@ -3,9 +3,9 @@
   "oraciones": 50,
   "gazetteer": "D:\\Equipo\\Documents\\SeminarioMapaLLM\\05_implementacion\\baselines\\gazetteer.json",
   "totales": {
-    "entidades": 98,
-    "relaciones": 11,
-    "rutas": 22,
+    "entidades": 87,
+    "relaciones": 8,
+    "rutas": 23,
     "invalidos": 0
   },
   "schema_ok": true

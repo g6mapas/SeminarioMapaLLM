@@ -5,6 +5,12 @@ ficticio propio. La selección es determinista: los índices se refieren a
 `indice_estrato` en `06_corpus/piloto/candidatas.jsonl` y, para S3, a prefijos
 textuales del archivo `sintetico_ficcion.txt`.
 
+> **Reemplazo manual (2026-12-11, rama `Branch-Jean`).** P01–P03 ya no salen de
+> `wiki_biobio`: son las tres primeras oraciones de `quilpue_mapa_propio`, un texto
+> propio S1 escrito a partir de un mapa de Quilpué. Las otras 12 oraciones de ese
+> texto están en la ampliación (D001–D012), como excepción aceptada a la regla de
+> no reutilizar fuentes del piloto. `seleccionar_piloto.py` no conoce este reemplazo.
+
 > **Reemplazo manual (2026-12-11, rama `Branch-Jean`).** P31–P38 ya no salen de
 > `sintetico_ficcion.txt`: se reemplazaron por cuatro textos propios del estrato S3
 > (`hogwarts_propio`, `fnaf_mapa_propio`, `re2_recorrido_propio` y `mitchell_propio`).
@@ -14,9 +20,9 @@ textuales del archivo `sintetico_ficcion.txt`.
 
 | ID | Estrato | Fuente | Palabras | Oración |
 |---|---|---|---|---|
-| P01 | S1 | wiki_biobio.txt | 17 | El río Biobío nace en la ribera este de la laguna Galletué, en la reserva nacional homónima. |
-| P02 | S1 | wiki_biobio.txt | 30 | Al oriente de la cordillera de la Costa, cerca de las ciudades de San Rosendo y La Laja, desemboca el río Laja, el principal afluente del Biobío considerando su caudal. |
-| P03 | S1 | wiki_biobio.txt | 49 | Tras el desastre de Curalaba en 1598 y el desarrollo de la Guerra de Arauco entre las tropas españolas y los mapuches, la conquista del sur de Chile se detuvo y el Biobío se mantuvo como el límite de facto entre ambas comunidades, siendo oficializado como tal en 1647. |
+| P01 | S1 | quilpue_mapa_propio.txt | 28 | La ciudad de Quilpué se extiende a lo largo de la línea del Tren Limache–Puerto, que la cruza de oeste a este por el norte de su centro. |
+| P02 | S1 | quilpue_mapa_propio.txt | 24 | La estación Quilpué se encuentra junto al centro de la ciudad, entre la estación Valencia, al oeste, y la estación El Sol, al este. |
+| P03 | S1 | quilpue_mapa_propio.txt | 18 | Más al este, la misma línea llega a la estación El Belloto, en el sector del mismo nombre. |
 | P04 | S1 | wiki_geografia_chile.txt | 54 | La parte sudamericana del país comprende una larga y estrecha franja de tierra en la costa occidental del Cono Sur que se extiende mayormente desde la ribera sudoriental del océano Pacífico hasta la cordillera de los Andes, entre los paralelos 17°29′57″ S y 56°32′ S, a lo largo de 4270 km. |
 | P05 | S1 | wiki_geografia_chile.txt | 29 | Entre la cordillera de la Costa y el Pacífico se encuentra una serie de planicies litorales, de extensión variable, que permiten el asentamiento de localidades costeras y grandes puertos. |
 | P06 | S1 | wiki_geografia_chile.txt | 25 | El Norte Grande es la zona comprendida entre el límite septentrional del país y el paralelo 26° S, abarcando las tres primeras regiones del país. |

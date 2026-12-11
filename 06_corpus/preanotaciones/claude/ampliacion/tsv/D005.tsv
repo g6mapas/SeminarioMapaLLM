@@ -1,0 +1,35 @@
+#FORMAT=WebAnno TSV 3.3
+#T_SP=webanno.custom.entity|type|subtype|place_class|mention_type|named|geometry_type|referent|head|confidence|notes
+#T_SP=webanno.custom.spatial_relation|predicate|category|frame|polarity|modality|explicit|value|unit|distance_type|confidence|notes
+#T_SP=webanno.custom.route|actor|actor_entity|origin|destination|direction|distance_total|distance_unit|means|confidence|notes
+#T_SP=webanno.custom.route_step|order|action|explicit|confidence|notes
+#T_RL=webanno.custom.role_source|value|BT_webanno.custom.spatial_relation
+#T_RL=webanno.custom.role_target|value|BT_webanno.custom.spatial_relation
+#T_RL=webanno.custom.role_target_2|value|BT_webanno.custom.spatial_relation
+#T_RL=webanno.custom.has_step|value|BT_webanno.custom.route
+#T_RL=webanno.custom.step_landmark|value|BT_webanno.custom.route_step
+#T_RL=webanno.custom.step_path|value|BT_webanno.custom.route_step
+
+#Text=La Avenida Industrial corre paralela a la vía férrea, por su lado norte, entre El Sol y El Belloto.
+1-1	0-2	La	ROUTE[1]	*[1]	real[1]	literal[1]	true[1]	line[1]	*[1]	Avenida[1]	0.9[1]	*[1]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	*|*|*	1-4[2_1]|1-11[4_1]|1-16[5_1]	_	_	_	_	_	_	_	_	_	_
+1-2	3-10	Avenida	ROUTE[1]	*[1]	real[1]	literal[1]	true[1]	line[1]	*[1]	Avenida[1]	0.9[1]	*[1]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-3	11-21	Industrial	ROUTE[1]	*[1]	real[1]	literal[1]	true[1]	line[1]	*[1]	Avenida[1]	0.9[1]	*[1]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-4	22-27	corre	_	_	_	_	_	_	_	_	_	_	parallel\_to[2]	orientation[2]	absolute[2]	positive[2]	asserted[2]	true[2]	*[2]	*[2]	*[2]	0.95[2]	*[2]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-5	28-36	paralela	_	_	_	_	_	_	_	_	_	_	parallel\_to[2]	orientation[2]	absolute[2]	positive[2]	asserted[2]	true[2]	*[2]	*[2]	*[2]	0.95[2]	*[2]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-6	37-38	a	_	_	_	_	_	_	_	_	_	_	parallel\_to[2]	orientation[2]	absolute[2]	positive[2]	asserted[2]	true[2]	*[2]	*[2]	*[2]	0.95[2]	*[2]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-7	39-41	la	ROUTE[3]	*[3]	real[3]	literal[3]	false[3]	line[3]	*[3]	vía[3]	0.9[3]	*[3]	parallel\_to[2]	orientation[2]	absolute[2]	positive[2]	asserted[2]	true[2]	*[2]	*[2]	*[2]	0.95[2]	*[2]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	*|*	1-4[2_3]|1-11[4_3]	_	_	_	_	_	_	_	_
+1-8	42-45	vía	ROUTE[3]	*[3]	real[3]	literal[3]	false[3]	line[3]	*[3]	vía[3]	0.9[3]	*[3]	parallel\_to[2]	orientation[2]	absolute[2]	positive[2]	asserted[2]	true[2]	*[2]	*[2]	*[2]	0.95[2]	*[2]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-9	46-52	férrea	ROUTE[3]	*[3]	real[3]	literal[3]	false[3]	line[3]	*[3]	vía[3]	0.9[3]	*[3]	parallel\_to[2]	orientation[2]	absolute[2]	positive[2]	asserted[2]	true[2]	*[2]	*[2]	*[2]	0.95[2]	*[2]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-10	52-53	,	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-11	54-57	por	_	_	_	_	_	_	_	_	_	_	north\_of[4]	direction[4]	absolute[4]	positive[4]	asserted[4]	true[4]	*[4]	*[4]	*[4]	0.9[4]	«su» = la vía férrea.[4]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-12	58-60	su	_	_	_	_	_	_	_	_	_	_	north\_of[4]	direction[4]	absolute[4]	positive[4]	asserted[4]	true[4]	*[4]	*[4]	*[4]	0.9[4]	«su» = la vía férrea.[4]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-13	61-65	lado	_	_	_	_	_	_	_	_	_	_	north\_of[4]	direction[4]	absolute[4]	positive[4]	asserted[4]	true[4]	*[4]	*[4]	*[4]	0.9[4]	«su» = la vía férrea.[4]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-14	66-71	norte	_	_	_	_	_	_	_	_	_	_	north\_of[4]	direction[4]	absolute[4]	positive[4]	asserted[4]	true[4]	*[4]	*[4]	*[4]	0.9[4]	«su» = la vía férrea.[4]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-15	71-72	,	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-16	73-78	entre	_	_	_	_	_	_	_	_	_	_	between[5]	connectivity[5]	absolute[5]	positive[5]	asserted[5]	true[5]	*[5]	*[5]	*[5]	0.9[5]	Relación n-aria: segundo landmark en targets.[5]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-17	79-81	El	REGION[6]	*[6]	real[6]	literal[6]	true[6]	polygon[6]	*[6]	El Sol[6]	0.9[6]	Sector (también nombre de estación).[6]	between[5]	connectivity[5]	absolute[5]	positive[5]	asserted[5]	true[5]	*[5]	*[5]	*[5]	0.9[5]	Relación n-aria: segundo landmark en targets.[5]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	*	1-16[5_6]	_	_	_	_	_	_	_	_
+1-18	82-85	Sol	REGION[6]	*[6]	real[6]	literal[6]	true[6]	polygon[6]	*[6]	El Sol[6]	0.9[6]	Sector (también nombre de estación).[6]	between[5]	connectivity[5]	absolute[5]	positive[5]	asserted[5]	true[5]	*[5]	*[5]	*[5]	0.9[5]	Relación n-aria: segundo landmark en targets.[5]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-19	86-87	y	_	_	_	_	_	_	_	_	_	_	between[5]	connectivity[5]	absolute[5]	positive[5]	asserted[5]	true[5]	*[5]	*[5]	*[5]	0.9[5]	Relación n-aria: segundo landmark en targets.[5]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-20	88-90	El	REGION[7]	*[7]	real[7]	literal[7]	true[7]	polygon[7]	*[7]	El Belloto[7]	0.9[7]	*[7]	between[5]	connectivity[5]	absolute[5]	positive[5]	asserted[5]	true[5]	*[5]	*[5]	*[5]	0.9[5]	Relación n-aria: segundo landmark en targets.[5]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	*	1-16[5_7]	_	_	_	_	_	_
+1-21	91-98	Belloto	REGION[7]	*[7]	real[7]	literal[7]	true[7]	polygon[7]	*[7]	El Belloto[7]	0.9[7]	*[7]	between[5]	connectivity[5]	absolute[5]	positive[5]	asserted[5]	true[5]	*[5]	*[5]	*[5]	0.9[5]	Relación n-aria: segundo landmark en targets.[5]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-22	98-99	.	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_

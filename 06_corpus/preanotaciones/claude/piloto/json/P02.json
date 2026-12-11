@@ -1,0 +1,240 @@
+{
+  "schema_version": "0.2",
+  "doc_id": "P02",
+  "source": {
+    "text_id": "quilpue_mapa_propio",
+    "title": "Quilpué descrito a partir de un mapa (texto propio)",
+    "author": "Proyecto SeminarioMapaLLM",
+    "year": 2026,
+    "language": "es",
+    "genre": "geographic",
+    "reference_frame": "absolute",
+    "spatial_mode": "geographic",
+    "license": "CC BY 4.0",
+    "url": null
+  },
+  "status": "ok",
+  "entities": [
+    {
+      "id": "ent_001",
+      "spans": [
+        {
+          "start": 0,
+          "end": 19,
+          "kind": "direct",
+          "text": "La estación Quilpué"
+        }
+      ],
+      "head": "estación",
+      "surface_forms": [
+        "La estación Quilpué"
+      ],
+      "type": "FACILITY",
+      "subtype": null,
+      "place_class": "real",
+      "mention_type": "literal",
+      "named": true,
+      "geometry_type": "point",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.9,
+      "notes": null
+    },
+    {
+      "id": "ent_002",
+      "spans": [
+        {
+          "start": 42,
+          "end": 61,
+          "kind": "direct",
+          "text": "centro de la ciudad"
+        }
+      ],
+      "head": "centro",
+      "surface_forms": [
+        "centro de la ciudad"
+      ],
+      "type": "REGION",
+      "subtype": null,
+      "place_class": "real",
+      "mention_type": "literal",
+      "named": false,
+      "geometry_type": "polygon",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.9,
+      "notes": "«al» es contracción: el span empieza en el sustantivo."
+    },
+    {
+      "id": "ent_003",
+      "spans": [
+        {
+          "start": 69,
+          "end": 89,
+          "kind": "direct",
+          "text": "la estación Valencia"
+        }
+      ],
+      "head": "estación",
+      "surface_forms": [
+        "la estación Valencia"
+      ],
+      "type": "FACILITY",
+      "subtype": null,
+      "place_class": "real",
+      "mention_type": "literal",
+      "named": true,
+      "geometry_type": "point",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.9,
+      "notes": null
+    },
+    {
+      "id": "ent_004",
+      "spans": [
+        {
+          "start": 103,
+          "end": 121,
+          "kind": "direct",
+          "text": "la estación El Sol"
+        }
+      ],
+      "head": "estación",
+      "surface_forms": [
+        "la estación El Sol"
+      ],
+      "type": "FACILITY",
+      "subtype": null,
+      "place_class": "real",
+      "mention_type": "literal",
+      "named": true,
+      "geometry_type": "point",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.9,
+      "notes": null
+    }
+  ],
+  "relations": [
+    {
+      "id": "rel_001",
+      "source": "ent_001",
+      "target": "ent_002",
+      "predicate": "adjacent_to",
+      "category": "connectivity",
+      "value": null,
+      "unit": null,
+      "distance_type": null,
+      "frame": "absolute",
+      "polarity": "positive",
+      "modality": "asserted",
+      "explicit": true,
+      "evidence": [
+        {
+          "start": 33,
+          "end": 61,
+          "kind": "direct",
+          "text": "junto al centro de la ciudad"
+        }
+      ],
+      "confidence": 0.95,
+      "notes": null
+    },
+    {
+      "id": "rel_002",
+      "source": "ent_001",
+      "target": "ent_003",
+      "predicate": "between",
+      "category": "connectivity",
+      "value": null,
+      "unit": null,
+      "distance_type": null,
+      "frame": "absolute",
+      "polarity": "positive",
+      "modality": "asserted",
+      "explicit": true,
+      "evidence": [
+        {
+          "start": 63,
+          "end": 121,
+          "kind": "direct",
+          "text": "entre la estación Valencia, al oeste, y la estación El Sol"
+        }
+      ],
+      "confidence": 0.95,
+      "notes": "Relación n-aria: segundo landmark en targets.",
+      "targets": [
+        "ent_004"
+      ]
+    },
+    {
+      "id": "rel_003",
+      "source": "ent_003",
+      "target": "ent_001",
+      "predicate": "west_of",
+      "category": "direction",
+      "value": null,
+      "unit": null,
+      "distance_type": null,
+      "frame": "absolute",
+      "polarity": "positive",
+      "modality": "asserted",
+      "explicit": true,
+      "evidence": [
+        {
+          "start": 69,
+          "end": 99,
+          "kind": "direct",
+          "text": "la estación Valencia, al oeste"
+        }
+      ],
+      "confidence": 0.9,
+      "notes": null
+    },
+    {
+      "id": "rel_004",
+      "source": "ent_004",
+      "target": "ent_001",
+      "predicate": "east_of",
+      "category": "direction",
+      "value": null,
+      "unit": null,
+      "distance_type": null,
+      "frame": "absolute",
+      "polarity": "positive",
+      "modality": "asserted",
+      "explicit": true,
+      "evidence": [
+        {
+          "start": 103,
+          "end": 130,
+          "kind": "direct",
+          "text": "la estación El Sol, al este"
+        }
+      ],
+      "confidence": 0.9,
+      "notes": null
+    }
+  ],
+  "routes": [],
+  "events": [],
+  "uncertainty": {
+    "level": "low",
+    "sources": [],
+    "notes": null
+  },
+  "metadata": {
+    "annotator": "claude_preanotacion",
+    "extractor": "claude_chat",
+    "model": "claude-opus-5-5",
+    "timestamp": "2026-12-11T12:00:00Z",
+    "iteration": 0,
+    "warnings": [],
+    "history_ref": null
+  }
+}

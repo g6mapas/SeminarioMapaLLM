@@ -21,7 +21,7 @@ Las tres oraciones cubren fenómenos distintos:
 
 | doc_id | Estrato | Qué prueba |
 |---|---|---|
-| `P01` | S1 (Wikipedia) | lugares reales, relación de localización |
+| `P01` | S1 (texto propio) | lugares reales, ruta lineal que cruza una ciudad, relación de dirección |
 | `P31` | S3 (ficción) | lugares de un mundo inventado, direcciones cardinales, landmark elidido y anáfora |
 | `P41` | S4 (crónica) | ruta histórica, topónimos y variación ortográfica |
 
@@ -63,11 +63,13 @@ No importar las fichas ni el CSV como documentos.
 
 Anotar los tres documentos siguiendo la guía rápida. Puntos de atención:
 
-### P01 — lugar real y relación
+### P01 — lugares reales y una línea de tren
 
-- Marcas entidades como “el río Biobío”, “la ribera”, “la laguna Galletué” y “la reserva”.
-- La relación espacial se expresa con “nace en”; decide si es `connected_to` u otro predicado del inventario y justifica en `notes` si hace falta.
-- La evidencia de la relación es el predicado con su argumento contiguo, no la oración completa.
+- Oración: «La ciudad de Quilpué se extiende a lo largo de la línea del Tren Limache–Puerto, que la cruza de oeste a este por el norte de su centro.»
+- Marca tres entidades reales: la ciudad de Quilpué (`GPE`, área), la línea del Tren Limache–Puerto (`ROUTE`, línea) y «su centro» (`REGION`).
+- «se extiende a lo largo de» no tiene predicado propio: usa `adjacent_to` y explícalo en `notes`.
+- «que la cruza» es `crosses`; «por el norte de su centro» es `north_of`. El sentido «de oeste a este» queda en `notes`.
+- La evidencia de cada relación es el predicado con su argumento contiguo, no la oración completa.
 
 ### P31 — ficción, direcciones y referencias
 

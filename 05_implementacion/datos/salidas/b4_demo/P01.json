@@ -2,16 +2,16 @@
   "schema_version": "0.2",
   "doc_id": "P01",
   "source": {
-    "text_id": "wiki_biobio",
-    "title": "Río Biobío",
-    "author": "Wikipedia en español",
-    "year": null,
+    "text_id": "quilpue_mapa_propio",
+    "title": "Quilpué descrito a partir de un mapa (texto propio)",
+    "author": "Proyecto SeminarioMapaLLM",
+    "year": 2026,
     "language": "es",
     "genre": "geographic",
     "reference_frame": "absolute",
     "spatial_mode": "geographic",
-    "license": "CC BY-SA 4.0",
-    "url": "https://es.wikipedia.org/wiki/R%C3%ADo_Biob%C3%ADo"
+    "license": "CC BY 4.0",
+    "url": null
   },
   "status": "ok",
   "entities": [
@@ -20,133 +20,62 @@
       "spans": [
         {
           "start": 0,
-          "end": 13,
+          "end": 20,
           "kind": "direct",
-          "text": "El río Biobío"
+          "text": "La ciudad de Quilpué"
         }
       ],
-      "head": "río Biobío",
+      "head": "ciudad",
       "surface_forms": [
-        "El río Biobío"
+        "La ciudad de Quilpué"
       ],
-      "type": "LOCATION",
-      "subtype": null,
-      "place_class": "real",
-      "mention_type": "literal",
-      "named": true,
-      "geometry_type": "line",
-      "referent": null,
-      "position": null,
-      "attributes": {},
-      "confidence": 0.8,
-      "notes": null
-    },
-    {
-      "id": "ent_002",
-      "spans": [
-        {
-          "start": 22,
-          "end": 31,
-          "kind": "direct",
-          "text": "la ribera"
-        }
-      ],
-      "head": "ribera",
-      "surface_forms": [
-        "la ribera"
-      ],
-      "type": "BOUNDARY",
+      "type": "GPE",
       "subtype": null,
       "place_class": "unknown",
       "mention_type": "literal",
-      "named": false,
+      "named": true,
       "geometry_type": "point",
       "referent": null,
       "position": null,
       "attributes": {},
       "confidence": 0.6,
       "notes": null
-    },
+    }
+  ],
+  "relations": [],
+  "routes": [
     {
-      "id": "ent_003",
-      "spans": [
+      "id": "route_001",
+      "actor": "Tren Limache",
+      "actor_entity": null,
+      "steps": [
         {
-          "start": 40,
-          "end": 58,
-          "kind": "direct",
-          "text": "la laguna Galletué"
+          "order": 1,
+          "action": "cross",
+          "landmark": null,
+          "path": null,
+          "explicit": true,
+          "evidence": [
+            {
+              "start": 88,
+              "end": 93,
+              "kind": "direct",
+              "text": "cruza"
+            }
+          ],
+          "notes": null
         }
       ],
-      "head": "laguna Galletué",
-      "surface_forms": [
-        "la laguna Galletué"
-      ],
-      "type": "LOCATION",
-      "subtype": null,
-      "place_class": "real",
-      "mention_type": "literal",
-      "named": true,
-      "geometry_type": "polygon",
-      "referent": null,
-      "position": null,
-      "attributes": {},
-      "confidence": 0.8,
-      "notes": null
-    },
-    {
-      "id": "ent_004",
-      "spans": [
-        {
-          "start": 63,
-          "end": 73,
-          "kind": "direct",
-          "text": "la reserva"
-        }
-      ],
-      "head": "reserva",
-      "surface_forms": [
-        "la reserva"
-      ],
-      "type": "LOCATION",
-      "subtype": null,
-      "place_class": "unknown",
-      "mention_type": "literal",
-      "named": false,
-      "geometry_type": "polygon",
-      "referent": null,
-      "position": null,
-      "attributes": {},
-      "confidence": 0.6,
+      "origin": null,
+      "destination": null,
+      "direction": "west",
+      "distance_total": null,
+      "distance_unit": null,
+      "means": "unknown",
+      "confidence": 0.5,
       "notes": null
     }
   ],
-  "relations": [
-    {
-      "id": "rel_001",
-      "source": "ent_001",
-      "target": "ent_002",
-      "predicate": "connected_to",
-      "category": "connectivity",
-      "value": null,
-      "unit": null,
-      "distance_type": null,
-      "frame": "absolute",
-      "polarity": "positive",
-      "modality": "asserted",
-      "explicit": true,
-      "evidence": [
-        {
-          "start": 14,
-          "end": 22,
-          "kind": "direct",
-          "text": "nace en "
-        }
-      ],
-      "confidence": 0.55,
-      "notes": null
-    }
-  ],
-  "routes": [],
   "events": [],
   "uncertainty": {
     "level": "unknown",
@@ -157,7 +86,7 @@
     "annotator": "b4_lineal_zero_shot",
     "extractor": "b4_lineal_zero_shot",
     "model": "modelo-demo",
-    "timestamp": "2026-11-17T18:13:07Z",
+    "timestamp": "2026-12-11T19:10:06Z",
     "iteration": 0,
     "warnings": [],
     "history_ref": null

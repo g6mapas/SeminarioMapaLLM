@@ -1,0 +1,165 @@
+{
+  "schema_version": "0.2",
+  "doc_id": "D002",
+  "source": {
+    "text_id": "quilpue_mapa_propio",
+    "title": "Quilpué descrito a partir de un mapa (texto propio)",
+    "author": "Proyecto SeminarioMapaLLM",
+    "year": 2026,
+    "language": "es",
+    "genre": "geographic",
+    "reference_frame": "absolute",
+    "spatial_mode": "geographic",
+    "license": "CC BY 4.0",
+    "url": null
+  },
+  "status": "ok",
+  "entities": [
+    {
+      "id": "ent_001",
+      "spans": [
+        {
+          "start": 8,
+          "end": 14,
+          "kind": "direct",
+          "text": "la vía"
+        }
+      ],
+      "head": "vía",
+      "surface_forms": [
+        "la vía"
+      ],
+      "type": "ROUTE",
+      "subtype": null,
+      "place_class": "real",
+      "mention_type": "literal",
+      "named": false,
+      "geometry_type": "line",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.9,
+      "notes": null
+    },
+    {
+      "id": "ent_002",
+      "spans": [
+        {
+          "start": 19,
+          "end": 28,
+          "kind": "direct",
+          "text": "ese tramo"
+        }
+      ],
+      "head": "tramo",
+      "surface_forms": [
+        "ese tramo"
+      ],
+      "type": "ROUTE",
+      "subtype": null,
+      "place_class": "unknown",
+      "mention_type": "deictic",
+      "named": false,
+      "geometry_type": "line",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.8,
+      "notes": "= el tramo de la vía que gira hacia el sur (oración anterior)."
+    },
+    {
+      "id": "ent_003",
+      "spans": [
+        {
+          "start": 43,
+          "end": 75,
+          "kind": "direct",
+          "text": "el Humedal Urbano Estero Quilpué"
+        }
+      ],
+      "head": "Humedal",
+      "surface_forms": [
+        "el Humedal Urbano Estero Quilpué"
+      ],
+      "type": "LOCATION",
+      "subtype": null,
+      "place_class": "real",
+      "mention_type": "literal",
+      "named": true,
+      "geometry_type": "polygon",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.9,
+      "notes": null
+    }
+  ],
+  "relations": [
+    {
+      "id": "rel_001",
+      "source": "ent_003",
+      "target": "ent_001",
+      "predicate": "adjacent_to",
+      "category": "connectivity",
+      "value": null,
+      "unit": null,
+      "distance_type": null,
+      "frame": "absolute",
+      "polarity": "positive",
+      "modality": "asserted",
+      "explicit": true,
+      "evidence": [
+        {
+          "start": 0,
+          "end": 14,
+          "kind": "direct",
+          "text": "Junto a la vía"
+        }
+      ],
+      "confidence": 0.95,
+      "notes": null
+    },
+    {
+      "id": "rel_002",
+      "source": "ent_003",
+      "target": "ent_002",
+      "predicate": "adjacent_to",
+      "category": "connectivity",
+      "value": null,
+      "unit": null,
+      "distance_type": null,
+      "frame": "absolute",
+      "polarity": "positive",
+      "modality": "asserted",
+      "explicit": true,
+      "evidence": [
+        {
+          "start": 16,
+          "end": 28,
+          "kind": "direct",
+          "text": "en ese tramo"
+        }
+      ],
+      "confidence": 0.8,
+      "notes": null
+    }
+  ],
+  "routes": [],
+  "events": [],
+  "uncertainty": {
+    "level": "medium",
+    "sources": [
+      "antecedente fuera del documento"
+    ],
+    "notes": "«ese tramo» se resuelve con la oración anterior."
+  },
+  "metadata": {
+    "annotator": "claude_preanotacion",
+    "extractor": "claude_chat",
+    "model": "claude-opus-5-5",
+    "timestamp": "2026-12-11T12:00:00Z",
+    "iteration": 0,
+    "warnings": [],
+    "history_ref": null
+  }
+}

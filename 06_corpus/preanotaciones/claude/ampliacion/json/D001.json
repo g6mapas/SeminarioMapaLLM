@@ -1,0 +1,163 @@
+{
+  "schema_version": "0.2",
+  "doc_id": "D001",
+  "source": {
+    "text_id": "quilpue_mapa_propio",
+    "title": "Quilpué descrito a partir de un mapa (texto propio)",
+    "author": "Proyecto SeminarioMapaLLM",
+    "year": 2026,
+    "language": "es",
+    "genre": "geographic",
+    "reference_frame": "absolute",
+    "spatial_mode": "geographic",
+    "license": "CC BY 4.0",
+    "url": null
+  },
+  "status": "ok",
+  "entities": [
+    {
+      "id": "ent_001",
+      "spans": [
+        {
+          "start": 12,
+          "end": 32,
+          "kind": "direct",
+          "text": "la estación Valencia"
+        }
+      ],
+      "head": "estación",
+      "surface_forms": [
+        "la estación Valencia"
+      ],
+      "type": "FACILITY",
+      "subtype": null,
+      "place_class": "real",
+      "mention_type": "literal",
+      "named": true,
+      "geometry_type": "point",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.9,
+      "notes": null
+    },
+    {
+      "id": "ent_002",
+      "spans": [
+        {
+          "start": 34,
+          "end": 47,
+          "kind": "direct",
+          "text": "la vía férrea"
+        }
+      ],
+      "head": "vía",
+      "surface_forms": [
+        "la vía férrea"
+      ],
+      "type": "ROUTE",
+      "subtype": null,
+      "place_class": "real",
+      "mention_type": "literal",
+      "named": false,
+      "geometry_type": "line",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.9,
+      "notes": null
+    },
+    {
+      "id": "ent_003",
+      "spans": [
+        {
+          "start": 74,
+          "end": 102,
+          "kind": "direct",
+          "text": "el límite oeste de la ciudad"
+        }
+      ],
+      "head": "límite",
+      "surface_forms": [
+        "el límite oeste de la ciudad"
+      ],
+      "type": "BOUNDARY",
+      "subtype": null,
+      "place_class": "real",
+      "mention_type": "literal",
+      "named": false,
+      "geometry_type": "line",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.9,
+      "notes": null
+    }
+  ],
+  "relations": [
+    {
+      "id": "rel_001",
+      "source": "ent_002",
+      "target": "ent_001",
+      "predicate": "west_of",
+      "category": "direction",
+      "value": null,
+      "unit": null,
+      "distance_type": null,
+      "frame": "absolute",
+      "polarity": "positive",
+      "modality": "asserted",
+      "explicit": true,
+      "evidence": [
+        {
+          "start": 0,
+          "end": 32,
+          "kind": "direct",
+          "text": "Al oeste de la estación Valencia"
+        }
+      ],
+      "confidence": 0.7,
+      "notes": "Se refiere al tramo donde la vía gira hacia el sur."
+    },
+    {
+      "id": "rel_002",
+      "source": "ent_002",
+      "target": "ent_003",
+      "predicate": "adjacent_to",
+      "category": "connectivity",
+      "value": null,
+      "unit": null,
+      "distance_type": null,
+      "frame": "absolute",
+      "polarity": "positive",
+      "modality": "asserted",
+      "explicit": true,
+      "evidence": [
+        {
+          "start": 67,
+          "end": 102,
+          "kind": "direct",
+          "text": "bordea el límite oeste de la ciudad"
+        }
+      ],
+      "confidence": 0.9,
+      "notes": "«gira hacia el sur» y «sale en dirección suroeste» no tienen landmark: quedan en notas."
+    }
+  ],
+  "routes": [],
+  "events": [],
+  "uncertainty": {
+    "level": "low",
+    "sources": [],
+    "notes": null
+  },
+  "metadata": {
+    "annotator": "claude_preanotacion",
+    "extractor": "claude_chat",
+    "model": "claude-opus-5-5",
+    "timestamp": "2026-12-11T12:00:00Z",
+    "iteration": 0,
+    "warnings": [],
+    "history_ref": null
+  }
+}

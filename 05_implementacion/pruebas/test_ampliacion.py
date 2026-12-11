@@ -355,6 +355,14 @@ class PruebasVerificacion(unittest.TestCase):
         vp.verificar_fuentes(fuentes, particiones, informe)
         self.assertTrue(any("piloto" in e for e in informe.errores))
 
+    def test_texto_compartido_entre_piloto_y_seleccion(self) -> None:
+        pilotos = [{"doc_id": "P01", "text_id": "x"}, {"doc_id": "P02", "text_id": "quilpue_mapa_propio"}]
+        seleccion = [{"doc_id": "D001", "text_id": "x"}, {"doc_id": "D002", "text_id": "quilpue_mapa_propio"}]
+        informe = vp.Informe()
+        vp.verificar_textos_compartidos(pilotos, seleccion, informe)
+        self.assertEqual(informe.errores, ["texto compartido entre piloto y selección: x"])
+        self.assertTrue(any("quilpue_mapa_propio" in a for a in informe.avisos))
+
     def test_deficit_es_aviso_o_error_segun_estricto(self) -> None:
         particiones = [
             {"text_id": "a", "grupo_fuga": "a", "estrato": "S1", "particion": "dev"},

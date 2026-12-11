@@ -11,6 +11,12 @@ débiles o sin anclaje solo se usan como relleno y se informan en los avisos.
 Dentro de cada grupo, el round-robin reparte la cuota entre los seis
 fenómenos espaciales nombrados; `otro` queda como último recurso.
 
+> **Reemplazo manual (2026-12-11, rama `Branch-Jean`).** D001–D012 (antes
+> `wiki_altiplano`) son las oraciones 4–15 de `quilpue_mapa_propio`, texto propio S1
+> cuyas oraciones 1–3 están en el piloto (P01–P03). Es una excepción aceptada a la
+> regla de no reutilizar fuentes del piloto; `verificar_particiones.py` la informa
+> como aviso. D013–D014 siguen siendo de `wiki_altiplano`.
+>
 > **Reemplazo manual (2026-12-11, rama `Branch-Jean`).** D091–D108 (antes
 > `sintetico_desierto_vidrio`) se reemplazaron por dos textos propios S3 de la
 > partición dev: `quilpue_propio` (D091–D097) y `camaras_propio` (D098–D108).
@@ -20,7 +26,7 @@ fenómenos espaciales nombrados; `otro` queda como último recurso.
 
 | Estrato | Partición | Cuota | Seleccionadas | Fuertes | Débiles | Con anclaje | Déficit | Fenómenos | Textos |
 |---|---|---:|---:|---:|---:|---:|---:|---|---:|
-| S1 | dev | 45 | 45 | 45 | 0 | 45 | 0 | conectividad: 8, direccion: 9, distancia: 9, orientacion: 3, ruta: 8, topologia: 8 | 5 |
+| S1 | dev | 45 | 45 | 45 | 0 | 45 | 0 | conectividad: 9, direccion: 13, distancia: 6, orientacion: 4, ruta: 5, topologia: 8 | 6 |
 | S1 | test | 90 | 90 | 90 | 0 | 90 | 0 | conectividad: 15, direccion: 16, distancia: 15, orientacion: 14, ruta: 15, topologia: 15 | 9 |
 | S2 | dev | 45 | 45 | 45 | 0 | 45 | 0 | conectividad: 6, direccion: 8, distancia: 8, orientacion: 8, ruta: 7, topologia: 8 | 4 |
 | S2 | test | 90 | 90 | 90 | 0 | 90 | 0 | conectividad: 16, direccion: 6, distancia: 17, orientacion: 17, ruta: 17, topologia: 17 | 6 |

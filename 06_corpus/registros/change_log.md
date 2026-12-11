@@ -1176,11 +1176,65 @@ nuevo; las dos fuentes nuevas pasan la comprobación de hash. Validador sobre B0
 
 ---
 
+## 2026-12-11 — Texto propio S1 a partir de un mapa de Quilpué (rama `Branch-Jean`)
+
+**Decisión.** Añadir un texto propio del estrato S1 (`quilpue_mapa_propio`, 15
+oraciones) escrito a partir de un mapa de Quilpué. Sus 3 primeras oraciones
+reemplazan P01–P03 del piloto (antes `wiki_biobio`, que deja de aportar
+oraciones) y las 12 restantes reemplazan D001–D012 de la ampliación, partición
+dev (antes `wiki_altiplano`; D013–D014 siguen siendo de esa fuente).
+
+**Excepción aceptada.** El mismo texto aporta oraciones al piloto y a la
+ampliación, contra la regla de no reutilizar fuentes del piloto. Lo decidió el
+autor del proyecto para que esas 12 oraciones terminen en el gold de dev. El
+riesgo es que los anotadores calibran la guía con oraciones de un texto que
+después se usa para ajustar el sistema. Para que la excepción quede visible,
+`verificar_particiones.py` ahora detecta cualquier texto con oraciones en el
+piloto y en la selección: es un error salvo que esté en
+`TEXTOS_COMPARTIDOS_ACEPTADOS`, donde se informa como aviso. La fuente se
+registra una sola vez en `ampliacion/fuentes.csv` (partición dev) y el archivo
+está en `piloto/fuentes/` y en `ampliacion/fuentes/`.
+
+**Fuente del mapa.** Se asume que el mapa es de OpenStreetMap (datos ©
+colaboradores de OpenStreetMap, licencia ODbL); está anotado en las notas de la
+fuente. El texto solo describe lo que se ve en el mapa, sin datos añadidos de
+memoria.
+
+**Etiquetas de la ampliación.** D001–D012: direccion 7, topologia 3,
+orientacion 1, conectividad 1; todas `fuerte` y `concreto`.
+
+**Preanotaciones.** P01–P03 y D001–D012 en `preanotaciones/claude/`, con
+`place_class = real`. Los sectores urbanos se anotan como `REGION` y las
+estaciones como `FACILITY`. Tres casos usan `between` con `targets`.
+
+**Derivados regenerados.** Doble anotación, prueba de 3 oraciones (P01 cambia;
+se actualizó su README), revisión prioritaria, salidas de P01–P03 en
+`salidas/b0/` y `salidas/b4_demo/`, `guion_b0.json` y `b0_autoevaluacion.*`.
+B0 sobre el piloto pasa de 98/11/22 a **87 entidades, 8 relaciones y 23 rutas**;
+se actualizaron las cifras de `README.md`, `05_implementacion/README.md`,
+`docs/ejecucion.md` y `docs/instalacion.md`.
+
+**Verificación.** Preanotaciones: 11 + 30 documentos OK, 0 errores, 0
+advertencias. Conversión JSON → TSV → JSON idéntica. `verificar_particiones.py`:
+los mismos 74 errores de hash previos, ninguno nuevo, y 1 aviso por la excepción.
+Suite: 278 pruebas OK (6 omitidas), con una prueba nueva para la comprobación de
+textos compartidos.
+
+**Archivos.** `piloto/` (P01–P03, `oraciones_piloto.*`, `fuentes.csv`, `fuentes/`,
+`asignacion_doble_anotacion.*`, `prueba_anotacion/`), `ampliacion/`
+(`fuentes.csv`, `particiones.csv`, `candidatas.jsonl`, `fuentes/`, `seleccion/`),
+`preanotaciones/`, `registros/seleccion_piloto.md`,
+`herramientas/verificar_particiones.py`, `herramientas/seleccionar_piloto.py`,
+`herramientas/seleccionar_corpus.py`, `05_implementacion/pruebas/test_ampliacion.py`,
+`README.md` y los derivados de `05_implementacion/datos/`.
+
+---
+
 ## Pendientes
 
 - Ejecutar la prueba manual de 3 oraciones en INCEpTION y corregir la configuración si falla.
 - Ejecutar la anotación manual del piloto y calcular el acuerdo real.
-- Revisar en INCEpTION las preanotaciones de `preanotaciones/claude/` (P31–P38 y D091–D108).
+- Revisar en INCEpTION las preanotaciones de `preanotaciones/claude/` (P01–P03, P31–P38, D001–D012 y D091–D108).
 - Proponer `perpendicular_to` y polaridad en rutas para el esquema v1.0 (casos D102 y D092).
 - Ajustar la guía si no se alcanzan los umbrales de §13.
 - Adjudicar desacuerdos y congelar el esquema v1.0.

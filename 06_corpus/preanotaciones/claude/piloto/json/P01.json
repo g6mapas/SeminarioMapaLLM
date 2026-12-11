@@ -1,0 +1,211 @@
+{
+  "schema_version": "0.2",
+  "doc_id": "P01",
+  "source": {
+    "text_id": "quilpue_mapa_propio",
+    "title": "Quilpué descrito a partir de un mapa (texto propio)",
+    "author": "Proyecto SeminarioMapaLLM",
+    "year": 2026,
+    "language": "es",
+    "genre": "geographic",
+    "reference_frame": "absolute",
+    "spatial_mode": "geographic",
+    "license": "CC BY 4.0",
+    "url": null
+  },
+  "status": "ok",
+  "entities": [
+    {
+      "id": "ent_001",
+      "spans": [
+        {
+          "start": 0,
+          "end": 20,
+          "kind": "direct",
+          "text": "La ciudad de Quilpué"
+        }
+      ],
+      "head": "Quilpué",
+      "surface_forms": [
+        "La ciudad de Quilpué"
+      ],
+      "type": "GPE",
+      "subtype": null,
+      "place_class": "real",
+      "mention_type": "literal",
+      "named": true,
+      "geometry_type": "polygon",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.9,
+      "notes": "La oración la trata como un área que se extiende."
+    },
+    {
+      "id": "ent_002",
+      "spans": [
+        {
+          "start": 47,
+          "end": 79,
+          "kind": "direct",
+          "text": "la línea del Tren Limache–Puerto"
+        }
+      ],
+      "head": "línea",
+      "surface_forms": [
+        "la línea del Tren Limache–Puerto"
+      ],
+      "type": "ROUTE",
+      "subtype": null,
+      "place_class": "real",
+      "mention_type": "literal",
+      "named": true,
+      "geometry_type": "line",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.9,
+      "notes": null
+    },
+    {
+      "id": "ent_003",
+      "spans": [
+        {
+          "start": 126,
+          "end": 135,
+          "kind": "direct",
+          "text": "su centro"
+        }
+      ],
+      "head": "centro",
+      "surface_forms": [
+        "su centro"
+      ],
+      "type": "REGION",
+      "subtype": null,
+      "place_class": "real",
+      "mention_type": "literal",
+      "named": false,
+      "geometry_type": "polygon",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.9,
+      "notes": "«su» = Quilpué."
+    }
+  ],
+  "relations": [
+    {
+      "id": "rel_001",
+      "source": "ent_001",
+      "target": "ent_002",
+      "predicate": "adjacent_to",
+      "category": "connectivity",
+      "value": null,
+      "unit": null,
+      "distance_type": null,
+      "frame": "absolute",
+      "polarity": "positive",
+      "modality": "asserted",
+      "explicit": true,
+      "evidence": [
+        {
+          "start": 21,
+          "end": 79,
+          "kind": "direct",
+          "text": "se extiende a lo largo de la línea del Tren Limache–Puerto"
+        }
+      ],
+      "confidence": 0.8,
+      "notes": "«a lo largo de» no tiene predicado propio: adjacent_to (guía, ejemplo 13)."
+    },
+    {
+      "id": "rel_002",
+      "source": "ent_002",
+      "target": "ent_001",
+      "predicate": "crosses",
+      "category": "connectivity",
+      "value": null,
+      "unit": null,
+      "distance_type": null,
+      "frame": "absolute",
+      "polarity": "positive",
+      "modality": "asserted",
+      "explicit": true,
+      "evidence": [
+        {
+          "start": 81,
+          "end": 109,
+          "kind": "direct",
+          "text": "que la cruza de oeste a este"
+        }
+      ],
+      "confidence": 0.95,
+      "notes": "Sentido oeste-este: queda en notas."
+    },
+    {
+      "id": "rel_003",
+      "source": "ent_002",
+      "target": "ent_003",
+      "predicate": "north_of",
+      "category": "direction",
+      "value": null,
+      "unit": null,
+      "distance_type": null,
+      "frame": "absolute",
+      "polarity": "positive",
+      "modality": "asserted",
+      "explicit": true,
+      "evidence": [
+        {
+          "start": 110,
+          "end": 135,
+          "kind": "direct",
+          "text": "por el norte de su centro"
+        }
+      ],
+      "confidence": 0.9,
+      "notes": null
+    },
+    {
+      "id": "rel_004",
+      "source": "ent_001",
+      "target": "ent_003",
+      "predicate": "contains",
+      "category": "connectivity",
+      "value": null,
+      "unit": null,
+      "distance_type": null,
+      "frame": "absolute",
+      "polarity": "positive",
+      "modality": "asserted",
+      "explicit": true,
+      "evidence": [
+        {
+          "start": 126,
+          "end": 135,
+          "kind": "direct",
+          "text": "su centro"
+        }
+      ],
+      "confidence": 0.9,
+      "notes": null
+    }
+  ],
+  "routes": [],
+  "events": [],
+  "uncertainty": {
+    "level": "low",
+    "sources": [],
+    "notes": null
+  },
+  "metadata": {
+    "annotator": "claude_preanotacion",
+    "extractor": "claude_chat",
+    "model": "claude-opus-5-5",
+    "timestamp": "2026-12-11T12:00:00Z",
+    "iteration": 0,
+    "warnings": [],
+    "history_ref": null
+  }
+}

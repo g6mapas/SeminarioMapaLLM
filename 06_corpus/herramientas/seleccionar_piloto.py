@@ -35,9 +35,10 @@ SELECCION = {
     "historico": [2, 3, 7, 8, 21, 27, 39, 83, 110, 111],
 }
 
-# AVISO (2026-12-11, rama Branch-Jean): P31-P38 se reemplazaron a mano por textos
-# propios S3 (ver registros/change_log.md). Este script no conoce ese reemplazo y,
-# si se ejecuta, vuelve a escribir P31-P38 desde sintetico_ficcion.txt.
+# AVISO (2026-12-11, rama Branch-Jean): P01-P03 (texto propio S1 quilpue_mapa_propio)
+# y P31-P38 (textos propios S3) se reemplazaron a mano; ver registros/change_log.md.
+# Este script no conoce esos reemplazos: si se ejecuta, vuelve a escribir P01-P03
+# desde wiki_biobio y P31-P38 desde sintetico_ficcion.txt.
 # Para S3 se selecciona por prefijo textual para que la selección sea
 # legible y robusta ante cambios de espaciado.
 SELECCION_FICCION = [

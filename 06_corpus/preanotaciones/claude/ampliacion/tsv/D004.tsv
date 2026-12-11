@@ -1,0 +1,40 @@
+#FORMAT=WebAnno TSV 3.3
+#T_SP=webanno.custom.entity|type|subtype|place_class|mention_type|named|geometry_type|referent|head|confidence|notes
+#T_SP=webanno.custom.spatial_relation|predicate|category|frame|polarity|modality|explicit|value|unit|distance_type|confidence|notes
+#T_SP=webanno.custom.route|actor|actor_entity|origin|destination|direction|distance_total|distance_unit|means|confidence|notes
+#T_SP=webanno.custom.route_step|order|action|explicit|confidence|notes
+#T_RL=webanno.custom.role_source|value|BT_webanno.custom.spatial_relation
+#T_RL=webanno.custom.role_target|value|BT_webanno.custom.spatial_relation
+#T_RL=webanno.custom.role_target_2|value|BT_webanno.custom.spatial_relation
+#T_RL=webanno.custom.has_step|value|BT_webanno.custom.route
+#T_RL=webanno.custom.step_landmark|value|BT_webanno.custom.route_step
+#T_RL=webanno.custom.step_path|value|BT_webanno.custom.route_step
+
+#Text=Al norte de la línea del tren, frente al centro, está el sector de El Retiro, y más al noreste, San Enrique.
+1-1	0-2	Al	_	_	_	_	_	_	_	_	_	_	north\_of[1]	direction[1]	absolute[1]	positive[1]	asserted[1]	true[1]	*[1]	*[1]	*[1]	0.95[1]	*[1]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-2	3-8	norte	_	_	_	_	_	_	_	_	_	_	north\_of[1]	direction[1]	absolute[1]	positive[1]	asserted[1]	true[1]	*[1]	*[1]	*[1]	0.95[1]	*[1]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-3	9-11	de	_	_	_	_	_	_	_	_	_	_	north\_of[1]	direction[1]	absolute[1]	positive[1]	asserted[1]	true[1]	*[1]	*[1]	*[1]	0.95[1]	*[1]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-4	12-14	la	ROUTE[2]	*[2]	real[2]	literal[2]	false[2]	line[2]	*[2]	línea[2]	0.9[2]	*[2]	north\_of[1]	direction[1]	absolute[1]	positive[1]	asserted[1]	true[1]	*[1]	*[1]	*[1]	0.95[1]	*[1]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	*	1-1[1_2]	_	_	_	_	_	_	_	_
+1-5	15-20	línea	ROUTE[2]	*[2]	real[2]	literal[2]	false[2]	line[2]	*[2]	línea[2]	0.9[2]	*[2]	north\_of[1]	direction[1]	absolute[1]	positive[1]	asserted[1]	true[1]	*[1]	*[1]	*[1]	0.95[1]	*[1]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-6	21-24	del	ROUTE[2]	*[2]	real[2]	literal[2]	false[2]	line[2]	*[2]	línea[2]	0.9[2]	*[2]	north\_of[1]	direction[1]	absolute[1]	positive[1]	asserted[1]	true[1]	*[1]	*[1]	*[1]	0.95[1]	*[1]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-7	25-29	tren	ROUTE[2]	*[2]	real[2]	literal[2]	false[2]	line[2]	*[2]	línea[2]	0.9[2]	*[2]	north\_of[1]	direction[1]	absolute[1]	positive[1]	asserted[1]	true[1]	*[1]	*[1]	*[1]	0.95[1]	*[1]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-8	29-30	,	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-9	31-37	frente	_	_	_	_	_	_	_	_	_	_	facing[3]	orientation[3]	absolute[3]	positive[3]	asserted[3]	true[3]	*[3]	*[3]	*[3]	0.7[3]	«frente a» = al otro lado (de la línea), enfrente del centro.[3]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-10	38-40	al	_	_	_	_	_	_	_	_	_	_	facing[3]	orientation[3]	absolute[3]	positive[3]	asserted[3]	true[3]	*[3]	*[3]	*[3]	0.7[3]	«frente a» = al otro lado (de la línea), enfrente del centro.[3]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-11	41-47	centro	REGION	*	real	literal	false	polygon	*	centro	0.9	«al» es contracción: el span empieza en el sustantivo.	facing[3]	orientation[3]	absolute[3]	positive[3]	asserted[3]	true[3]	*[3]	*[3]	*[3]	0.7[3]	«frente a» = al otro lado (de la línea), enfrente del centro.[3]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	*	1-9[3_0]	_	_	_	_	_	_	_	_
+1-12	47-48	,	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-13	49-53	está	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-14	54-56	el	REGION[4]	*[4]	real[4]	literal[4]	true[4]	polygon[4]	*[4]	sector[4]	0.9[4]	*[4]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	*|*	1-1[1_4]|1-9[3_4]	*	1-21[5_4]	_	_	_	_	_	_	_	_
+1-15	57-63	sector	REGION[4]	*[4]	real[4]	literal[4]	true[4]	polygon[4]	*[4]	sector[4]	0.9[4]	*[4]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-16	64-66	de	REGION[4]	*[4]	real[4]	literal[4]	true[4]	polygon[4]	*[4]	sector[4]	0.9[4]	*[4]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-17	67-69	El	REGION[4]	*[4]	real[4]	literal[4]	true[4]	polygon[4]	*[4]	sector[4]	0.9[4]	*[4]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-18	70-76	Retiro	REGION[4]	*[4]	real[4]	literal[4]	true[4]	polygon[4]	*[4]	sector[4]	0.9[4]	*[4]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-19	76-77	,	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-20	78-79	y	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-21	80-83	más	_	_	_	_	_	_	_	_	_	_	northeast\_of[5]	direction[5]	absolute[5]	positive[5]	asserted[5]	true[5]	*[5]	*[5]	*[5]	0.75[5]	Landmark implícito: el sector de El Retiro.[5]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-22	84-86	al	_	_	_	_	_	_	_	_	_	_	northeast\_of[5]	direction[5]	absolute[5]	positive[5]	asserted[5]	true[5]	*[5]	*[5]	*[5]	0.75[5]	Landmark implícito: el sector de El Retiro.[5]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-23	87-94	noreste	_	_	_	_	_	_	_	_	_	_	northeast\_of[5]	direction[5]	absolute[5]	positive[5]	asserted[5]	true[5]	*[5]	*[5]	*[5]	0.75[5]	Landmark implícito: el sector de El Retiro.[5]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-24	94-95	,	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-25	96-99	San	REGION[6]	*[6]	real[6]	literal[6]	true[6]	polygon[6]	*[6]	San Enrique[6]	0.9[6]	*[6]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	*	1-21[5_6]	_	_	_	_	_	_	_	_	_	_
+1-26	100-107	Enrique	REGION[6]	*[6]	real[6]	literal[6]	true[6]	polygon[6]	*[6]	San Enrique[6]	0.9[6]	*[6]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-27	107-108	.	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_

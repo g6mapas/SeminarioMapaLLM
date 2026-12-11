@@ -3,7 +3,9 @@
 Comprueba, sin modificar nada:
 
 1. Que cada grupo de fuga aparezca una sola vez y en una sola partición.
-2. Que las fuentes del piloto sigan en `particion=piloto` y no se reutilicen.
+2. Que las fuentes del piloto sigan en `particion=piloto` y no se reutilicen, y que
+   ningún texto aporte oraciones al piloto y a la selección salvo las excepciones de
+   `TEXTOS_COMPARTIDOS_ACEPTADOS`.
 3. Que todas las fuentes no piloto estén en `particiones.csv` y viceversa.
 4. Que los hashes del registro y de las particiones coincidan con los archivos.
 5. Que cada estrato y partición tenga candidatas suficientes para su cuota
@@ -33,6 +35,11 @@ from pathlib import Path
 import corpus_comun as comun
 
 SALIDA = comun.AMPLIACION / "seleccion"
+
+# Textos que, por decisión explícita, aportan oraciones al piloto y a la selección a
+# la vez. Se informan como aviso; cualquier otro texto compartido es un error.
+# Ver registros/change_log.md (2026-12-11).
+TEXTOS_COMPARTIDOS_ACEPTADOS = {"quilpue_mapa_propio"}
 
 
 class Informe:
@@ -273,6 +280,20 @@ def verificar_corpus_500(
     informe.ok(f"corpus_500.csv: {len(filas)} filas ({len(pilotos)} piloto + {len(seleccion)} ampliación)")
 
 
+def verificar_textos_compartidos(
+    pilotos: list[dict], seleccion: list[dict], informe: Informe
+) -> None:
+    """Detecta textos con oraciones en el piloto y en la selección a la vez."""
+    compartidos = {f["text_id"] for f in pilotos} & {f["text_id"] for f in seleccion}
+    for text_id in sorted(compartidos):
+        if text_id in TEXTOS_COMPARTIDOS_ACEPTADOS:
+            informe.aviso(f"texto compartido entre piloto y selección (excepción aceptada): {text_id}")
+        else:
+            informe.error(f"texto compartido entre piloto y selección: {text_id}")
+    if not compartidos - TEXTOS_COMPARTIDOS_ACEPTADOS:
+        informe.ok("ningún texto no autorizado aparece en el piloto y en la selección")
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description="Verifica particiones y selección")
     parser.add_argument("--fuentes", type=Path, default=comun.AMPLIACION / "fuentes.csv")
@@ -308,6 +329,7 @@ def main() -> int:
     verificar_cuotas(particiones, candidatas, cuotas, args.estricto, informe)
     verificar_seleccion(seleccion, particiones, fuentes, informe, args.salida)
     verificar_corpus_500(seleccion, pilotos, informe, args.salida)
+    verificar_textos_compartidos(pilotos, seleccion, informe)
 
     for comprobacion in informe.comprobaciones:
         print(f"[OK] {comprobacion}")
