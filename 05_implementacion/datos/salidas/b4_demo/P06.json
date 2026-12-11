@@ -2,128 +2,53 @@
   "schema_version": "0.2",
   "doc_id": "P06",
   "source": {
-    "text_id": "wiki_geografia_chile",
-    "title": "Geografía de Chile",
-    "author": "Wikipedia en español",
-    "year": null,
+    "text_id": "vina_mapa_propio",
+    "title": "Viña del Mar descrita a partir de un mapa (texto propio)",
+    "author": "Proyecto SeminarioMapaLLM",
+    "year": 2026,
     "language": "es",
     "genre": "geographic",
     "reference_frame": "absolute",
     "spatial_mode": "geographic",
-    "license": "CC BY-SA 4.0",
-    "url": "https://es.wikipedia.org/wiki/Geograf%C3%ADa_de_Chile"
+    "license": "CC BY 4.0",
+    "url": null
   },
   "status": "ok",
-  "entities": [
+  "entities": [],
+  "relations": [],
+  "routes": [
     {
-      "id": "ent_001",
-      "spans": [
+      "id": "route_001",
+      "actor": "Tren Limache",
+      "actor_entity": null,
+      "steps": [
         {
-          "start": 45,
-          "end": 54,
-          "kind": "direct",
-          "text": "el límite"
+          "order": 1,
+          "action": "cross",
+          "landmark": null,
+          "path": null,
+          "explicit": true,
+          "evidence": [
+            {
+              "start": 33,
+              "end": 42,
+              "kind": "direct",
+              "text": "atraviesa"
+            }
+          ],
+          "notes": null
         }
       ],
-      "head": "límite",
-      "surface_forms": [
-        "el límite"
-      ],
-      "type": "BOUNDARY",
-      "subtype": null,
-      "place_class": "unknown",
-      "mention_type": "literal",
-      "named": false,
-      "geometry_type": "line",
-      "referent": null,
-      "position": null,
-      "attributes": {},
-      "confidence": 0.6,
-      "notes": null
-    },
-    {
-      "id": "ent_002",
-      "spans": [
-        {
-          "start": 73,
-          "end": 77,
-          "kind": "direct",
-          "text": "país"
-        }
-      ],
-      "head": "país",
-      "surface_forms": [
-        "país"
-      ],
-      "type": "GPE",
-      "subtype": null,
-      "place_class": "unknown",
-      "mention_type": "literal",
-      "named": false,
-      "geometry_type": "polygon",
-      "referent": null,
-      "position": null,
-      "attributes": {},
-      "confidence": 0.6,
-      "notes": null
-    },
-    {
-      "id": "ent_003",
-      "spans": [
-        {
-          "start": 140,
-          "end": 144,
-          "kind": "direct",
-          "text": "país"
-        }
-      ],
-      "head": "país",
-      "surface_forms": [
-        "país"
-      ],
-      "type": "GPE",
-      "subtype": null,
-      "place_class": "unknown",
-      "mention_type": "literal",
-      "named": false,
-      "geometry_type": "polygon",
-      "referent": null,
-      "position": null,
-      "attributes": {},
-      "confidence": 0.6,
+      "origin": null,
+      "destination": null,
+      "direction": "west",
+      "distance_total": null,
+      "distance_unit": null,
+      "means": "unknown",
+      "confidence": 0.5,
       "notes": null
     }
   ],
-  "relations": [
-    {
-      "id": "rel_001",
-      "source": "ent_003",
-      "target": "ent_001",
-      "predicate": "between",
-      "category": "topology",
-      "value": null,
-      "unit": null,
-      "distance_type": null,
-      "frame": "absolute",
-      "polarity": "positive",
-      "modality": "asserted",
-      "explicit": true,
-      "evidence": [
-        {
-          "start": 39,
-          "end": 77,
-          "kind": "direct",
-          "text": "entre el límite septentrional del país"
-        }
-      ],
-      "confidence": 0.55,
-      "notes": null,
-      "targets": [
-        "ent_002"
-      ]
-    }
-  ],
-  "routes": [],
   "events": [],
   "uncertainty": {
     "level": "unknown",
@@ -134,7 +59,7 @@
     "annotator": "b4_lineal_zero_shot",
     "extractor": "b4_lineal_zero_shot",
     "model": "modelo-demo",
-    "timestamp": "2026-11-17T18:13:07Z",
+    "timestamp": "2026-12-11T20:12:22Z",
     "iteration": 0,
     "warnings": [],
     "history_ref": null

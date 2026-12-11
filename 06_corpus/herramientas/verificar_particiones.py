@@ -39,7 +39,7 @@ SALIDA = comun.AMPLIACION / "seleccion"
 # Textos que, por decisión explícita, aportan oraciones al piloto y a la selección a
 # la vez. Se informan como aviso; cualquier otro texto compartido es un error.
 # Ver registros/change_log.md (2026-12-11).
-TEXTOS_COMPARTIDOS_ACEPTADOS = {"quilpue_mapa_propio"}
+TEXTOS_COMPARTIDOS_ACEPTADOS = {"quilpue_mapa_propio", "vina_mapa_propio"}
 
 
 class Informe:

@@ -3,8 +3,8 @@
   "oraciones": 50,
   "gazetteer": "D:\\Equipo\\Documents\\SeminarioMapaLLM\\05_implementacion\\baselines\\gazetteer.json",
   "totales": {
-    "entidades": 87,
-    "relaciones": 8,
+    "entidades": 78,
+    "relaciones": 7,
     "rutas": 23,
     "invalidos": 0
   },

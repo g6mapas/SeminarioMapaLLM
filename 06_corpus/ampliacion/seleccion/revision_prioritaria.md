@@ -5,8 +5,8 @@ heurísticas léxicas: marcan oraciones que pueden ser metáforas, usos
 figurados o apellidos tomados por topónimos. No son veredictos.
 
 - Prioridad alta: 12 oraciones
-- Prioridad media: 18 oraciones
-- Sin marcar: 420 oraciones
+- Prioridad media: 19 oraciones
+- Sin marcar: 419 oraciones
 
 ## S2 — prioridad alta (9)
 
@@ -35,10 +35,11 @@ figurados o apellidos tomados por topónimos. No son veredictos.
 | D123 | distancia | lejos_de | Mucho sería de desear que algún aficionado a Heródoto reimprimiera el texto griego, libre de tanto comentario, variantes y notas con que han ido sobrecargándole gramáticos y expositores, pues lejos de darle nueva belleza y claridad, no producen sino confusión. |
 | T246 | ruta | apellido | Y oida su embajada y respuesta, se salió del Cuzco, y fué á su Señor Uscovilca, que estaba en aquella sazon holgándose con los señores que traia consigo, allí en el asiento de Vilcacunga; y oido por Uscovilca la respuesta que Inca Yupanqui le inviaba con su mensajero, holgóse della, porque pensaba triunfar del Cuzco, como ya habeis oido. |
 
-## S1 — prioridad media (2)
+## S1 — prioridad media (3)
 
 | doc_id | fenómeno | motivos | texto |
 |---|---|---|---|
+| D014 | direccion | abstracto | Al sur de la estación Recreo se encuentra el sector de Recreo, y más al suroeste, Cerro Esperanza. |
 | T050 | distancia | abstracto | Cerca de 2000 millones de años de la historia de la Tierra han quedado expuestos mientras el río Colorado y sus afluentes cortaban capa tras capa de sedimento al mismo tiempo que la meseta del Colorado se elevaba. |
 | T086 | orientacion | abstracto | También podemos añadir la canción country Louisiana Woman, Mississippi Man interpretada por el dúo Conway Twitty - Loretta Lynn: esta canción evoca la barrera que el río intenta levantar frente al amor de un hombre de Misisipi y de una chica de Luisiana. |
 

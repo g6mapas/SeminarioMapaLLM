@@ -1230,11 +1230,49 @@ textos compartidos.
 
 ---
 
+## 2026-12-11 — Texto propio S1 a partir de un mapa de Viña del Mar (rama `Branch-Jean`)
+
+**Decisión.** Añadir `vina_mapa_propio` (15 oraciones, S1), escrito a partir de
+un mapa de Viña del Mar, con el mismo criterio que `quilpue_mapa_propio`: las
+oraciones 1–3 reemplazan P04–P06 del piloto (antes `wiki_geografia_chile`; P07
+sigue siendo de esa fuente) y las 4–15 reemplazan D013–D024 de dev (antes
+D013–D014 de `wiki_altiplano`, que deja de aportar oraciones, y D015–D024 de
+`wiki_himalaya`, que conserva D025–D028).
+
+**Excepción aceptada.** Igual que en la entrada anterior: el texto está en el
+piloto y en dev. Se añadió a `TEXTOS_COMPARTIDOS_ACEPTADOS` en
+`verificar_particiones.py`, que lo informa como aviso.
+
+**Fuente del mapa.** Se asume OpenStreetMap (© colaboradores de OpenStreetMap,
+ODbL). El texto solo describe lo que se ve en el mapa. Canal Chacao y Villa Paso
+Hondo aparecen en el borde este de este mapa y en el borde oeste del de Quilpué:
+los dos textos se tocan ahí.
+
+**Etiquetas de la ampliación.** D013–D024: direccion 8, conectividad 4; todas
+`fuerte` y `concreto`.
+
+**Preanotaciones.** P04–P06 y D013–D024 en `preanotaciones/claude/`, con
+`place_class = real`.
+
+**Derivados regenerados.** Doble anotación, revisión prioritaria, salidas de
+P04–P06 en `salidas/b0/` y `salidas/b4_demo/`, `guion_b0.json` y
+`b0_autoevaluacion.*` (la prueba de 3 oraciones no cambia). B0 sobre el piloto
+pasa de 87/8/23 a **78 entidades, 7 relaciones y 23 rutas**; se actualizaron las
+cifras de `README.md`, `05_implementacion/README.md`, `docs/ejecucion.md` y
+`docs/instalacion.md`.
+
+**Verificación.** Preanotaciones: 14 + 42 documentos OK, 0 errores, 0
+advertencias; conversión JSON → TSV → JSON idéntica. `verificar_particiones.py`:
+los 74 errores de hash previos, ninguno nuevo, y 2 avisos (las dos excepciones).
+Suite: 278 pruebas OK (6 omitidas).
+
+---
+
 ## Pendientes
 
 - Ejecutar la prueba manual de 3 oraciones en INCEpTION y corregir la configuración si falla.
 - Ejecutar la anotación manual del piloto y calcular el acuerdo real.
-- Revisar en INCEpTION las preanotaciones de `preanotaciones/claude/` (P01–P03, P31–P38, D001–D012 y D091–D108).
+- Revisar en INCEpTION las preanotaciones de `preanotaciones/claude/` (P01–P06, P31–P38, D001–D024 y D091–D108).
 - Proponer `perpendicular_to` y polaridad en rutas para el esquema v1.0 (casos D102 y D092).
 - Ajustar la guía si no se alcanzan los umbrales de §13.
 - Adjudicar desacuerdos y congelar el esquema v1.0.

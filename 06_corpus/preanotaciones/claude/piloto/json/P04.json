@@ -1,0 +1,287 @@
+{
+  "schema_version": "0.2",
+  "doc_id": "P04",
+  "source": {
+    "text_id": "vina_mapa_propio",
+    "title": "Viña del Mar descrita a partir de un mapa (texto propio)",
+    "author": "Proyecto SeminarioMapaLLM",
+    "year": 2026,
+    "language": "es",
+    "genre": "geographic",
+    "reference_frame": "absolute",
+    "spatial_mode": "geographic",
+    "license": "CC BY 4.0",
+    "url": null
+  },
+  "status": "ok",
+  "entities": [
+    {
+      "id": "ent_001",
+      "spans": [
+        {
+          "start": 0,
+          "end": 12,
+          "kind": "direct",
+          "text": "Viña del Mar"
+        }
+      ],
+      "head": "Viña",
+      "surface_forms": [
+        "Viña del Mar"
+      ],
+      "type": "GPE",
+      "subtype": null,
+      "place_class": "real",
+      "mention_type": "literal",
+      "named": true,
+      "geometry_type": "polygon",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.9,
+      "notes": null
+    },
+    {
+      "id": "ent_002",
+      "spans": [
+        {
+          "start": 29,
+          "end": 37,
+          "kind": "direct",
+          "text": "la costa"
+        }
+      ],
+      "head": "costa",
+      "surface_forms": [
+        "la costa"
+      ],
+      "type": "BOUNDARY",
+      "subtype": null,
+      "place_class": "real",
+      "mention_type": "literal",
+      "named": false,
+      "geometry_type": "line",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.9,
+      "notes": null
+    },
+    {
+      "id": "ent_003",
+      "spans": [
+        {
+          "start": 41,
+          "end": 50,
+          "kind": "direct",
+          "text": "su centro"
+        }
+      ],
+      "head": "centro",
+      "surface_forms": [
+        "su centro"
+      ],
+      "type": "REGION",
+      "subtype": null,
+      "place_class": "real",
+      "mention_type": "literal",
+      "named": false,
+      "geometry_type": "polygon",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.9,
+      "notes": "«su» = Viña del Mar."
+    },
+    {
+      "id": "ent_004",
+      "spans": [
+        {
+          "start": 67,
+          "end": 85,
+          "kind": "direct",
+          "text": "Estero Marga-Marga"
+        }
+      ],
+      "head": "Estero",
+      "surface_forms": [
+        "Estero Marga-Marga"
+      ],
+      "type": "LOCATION",
+      "subtype": null,
+      "place_class": "real",
+      "mention_type": "literal",
+      "named": true,
+      "geometry_type": "line",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.9,
+      "notes": "«del» es contracción: el span empieza en el sustantivo."
+    },
+    {
+      "id": "ent_005",
+      "spans": [
+        {
+          "start": 116,
+          "end": 122,
+          "kind": "direct",
+          "text": "el mar"
+        }
+      ],
+      "head": "mar",
+      "surface_forms": [
+        "el mar"
+      ],
+      "type": "LOCATION",
+      "subtype": null,
+      "place_class": "real",
+      "mention_type": "literal",
+      "named": false,
+      "geometry_type": "polygon",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.9,
+      "notes": null
+    }
+  ],
+  "relations": [
+    {
+      "id": "rel_001",
+      "source": "ent_001",
+      "target": "ent_002",
+      "predicate": "adjacent_to",
+      "category": "connectivity",
+      "value": null,
+      "unit": null,
+      "distance_type": null,
+      "frame": "absolute",
+      "polarity": "positive",
+      "modality": "asserted",
+      "explicit": true,
+      "evidence": [
+        {
+          "start": 13,
+          "end": 37,
+          "kind": "direct",
+          "text": "se encuentra en la costa"
+        }
+      ],
+      "confidence": 0.9,
+      "notes": null
+    },
+    {
+      "id": "rel_002",
+      "source": "ent_001",
+      "target": "ent_003",
+      "predicate": "contains",
+      "category": "connectivity",
+      "value": null,
+      "unit": null,
+      "distance_type": null,
+      "frame": "absolute",
+      "polarity": "positive",
+      "modality": "asserted",
+      "explicit": true,
+      "evidence": [
+        {
+          "start": 41,
+          "end": 50,
+          "kind": "direct",
+          "text": "su centro"
+        }
+      ],
+      "confidence": 0.9,
+      "notes": null
+    },
+    {
+      "id": "rel_003",
+      "source": "ent_003",
+      "target": "ent_004",
+      "predicate": "south_of",
+      "category": "direction",
+      "value": null,
+      "unit": null,
+      "distance_type": null,
+      "frame": "absolute",
+      "polarity": "positive",
+      "modality": "asserted",
+      "explicit": true,
+      "evidence": [
+        {
+          "start": 51,
+          "end": 85,
+          "kind": "direct",
+          "text": "está al sur del Estero Marga-Marga"
+        }
+      ],
+      "confidence": 0.95,
+      "notes": null
+    },
+    {
+      "id": "rel_004",
+      "source": "ent_003",
+      "target": "ent_004",
+      "predicate": "near",
+      "category": "distance",
+      "value": null,
+      "unit": null,
+      "distance_type": "qualitative",
+      "frame": "absolute",
+      "polarity": "positive",
+      "modality": "asserted",
+      "explicit": true,
+      "evidence": [
+        {
+          "start": 87,
+          "end": 112,
+          "kind": "direct",
+          "text": "cerca de su desembocadura"
+        }
+      ],
+      "confidence": 0.8,
+      "notes": "Cerca de la desembocadura, que es parte del estero."
+    },
+    {
+      "id": "rel_005",
+      "source": "ent_004",
+      "target": "ent_005",
+      "predicate": "connected_to",
+      "category": "connectivity",
+      "value": null,
+      "unit": null,
+      "distance_type": null,
+      "frame": "absolute",
+      "polarity": "positive",
+      "modality": "asserted",
+      "explicit": true,
+      "evidence": [
+        {
+          "start": 96,
+          "end": 122,
+          "kind": "direct",
+          "text": "su desembocadura en el mar"
+        }
+      ],
+      "confidence": 0.95,
+      "notes": "Desembocadura: no hay predicado específico (guía, ejemplo 25)."
+    }
+  ],
+  "routes": [],
+  "events": [],
+  "uncertainty": {
+    "level": "low",
+    "sources": [],
+    "notes": null
+  },
+  "metadata": {
+    "annotator": "claude_preanotacion",
+    "extractor": "claude_chat",
+    "model": "claude-opus-5-5",
+    "timestamp": "2026-12-11T12:00:00Z",
+    "iteration": 0,
+    "warnings": [],
+    "history_ref": null
+  }
+}

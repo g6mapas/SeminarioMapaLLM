@@ -1,0 +1,163 @@
+{
+  "schema_version": "0.2",
+  "doc_id": "D022",
+  "source": {
+    "text_id": "vina_mapa_propio",
+    "title": "Viña del Mar descrita a partir de un mapa (texto propio)",
+    "author": "Proyecto SeminarioMapaLLM",
+    "year": 2026,
+    "language": "es",
+    "genre": "geographic",
+    "reference_frame": "absolute",
+    "spatial_mode": "geographic",
+    "license": "CC BY 4.0",
+    "url": null
+  },
+  "status": "ok",
+  "entities": [
+    {
+      "id": "ent_001",
+      "spans": [
+        {
+          "start": 10,
+          "end": 19,
+          "kind": "direct",
+          "text": "el estero"
+        }
+      ],
+      "head": "estero",
+      "surface_forms": [
+        "el estero"
+      ],
+      "type": "LOCATION",
+      "subtype": null,
+      "place_class": "real",
+      "mention_type": "literal",
+      "named": false,
+      "geometry_type": "line",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.9,
+      "notes": "= el Estero Marga-Marga."
+    },
+    {
+      "id": "ent_002",
+      "spans": [
+        {
+          "start": 48,
+          "end": 68,
+          "kind": "direct",
+          "text": "la estación El Salto"
+        }
+      ],
+      "head": "estación",
+      "surface_forms": [
+        "la estación El Salto"
+      ],
+      "type": "FACILITY",
+      "subtype": null,
+      "place_class": "real",
+      "mention_type": "literal",
+      "named": true,
+      "geometry_type": "point",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.9,
+      "notes": null
+    },
+    {
+      "id": "ent_003",
+      "spans": [
+        {
+          "start": 91,
+          "end": 109,
+          "kind": "direct",
+          "text": "sector de El Salto"
+        }
+      ],
+      "head": "sector",
+      "surface_forms": [
+        "sector de El Salto"
+      ],
+      "type": "REGION",
+      "subtype": null,
+      "place_class": "real",
+      "mention_type": "literal",
+      "named": true,
+      "geometry_type": "polygon",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.9,
+      "notes": "«al» es contracción: el span empieza en el sustantivo."
+    }
+  ],
+  "relations": [
+    {
+      "id": "rel_001",
+      "source": "ent_002",
+      "target": "ent_001",
+      "predicate": "adjacent_to",
+      "category": "connectivity",
+      "value": null,
+      "unit": null,
+      "distance_type": null,
+      "frame": "absolute",
+      "polarity": "positive",
+      "modality": "asserted",
+      "explicit": true,
+      "evidence": [
+        {
+          "start": 0,
+          "end": 68,
+          "kind": "direct",
+          "text": "Siguiendo el estero hacia el sureste se llega a la estación El Salto"
+        }
+      ],
+      "confidence": 0.8,
+      "notes": "La estación está junto al estero, aguas arriba del centro."
+    },
+    {
+      "id": "rel_002",
+      "source": "ent_003",
+      "target": "ent_002",
+      "predicate": "southeast_of",
+      "category": "direction",
+      "value": null,
+      "unit": null,
+      "distance_type": null,
+      "frame": "absolute",
+      "polarity": "positive",
+      "modality": "asserted",
+      "explicit": true,
+      "evidence": [
+        {
+          "start": 72,
+          "end": 86,
+          "kind": "direct",
+          "text": "más al sureste"
+        }
+      ],
+      "confidence": 0.85,
+      "notes": "Landmark implícito: la estación El Salto."
+    }
+  ],
+  "routes": [],
+  "events": [],
+  "uncertainty": {
+    "level": "low",
+    "sources": [],
+    "notes": null
+  },
+  "metadata": {
+    "annotator": "claude_preanotacion",
+    "extractor": "claude_chat",
+    "model": "claude-opus-5-5",
+    "timestamp": "2026-12-11T12:00:00Z",
+    "iteration": 0,
+    "warnings": [],
+    "history_ref": null
+  }
+}

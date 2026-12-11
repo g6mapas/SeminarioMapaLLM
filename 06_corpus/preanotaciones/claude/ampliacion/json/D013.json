@@ -1,0 +1,213 @@
+{
+  "schema_version": "0.2",
+  "doc_id": "D013",
+  "source": {
+    "text_id": "vina_mapa_propio",
+    "title": "Viña del Mar descrita a partir de un mapa (texto propio)",
+    "author": "Proyecto SeminarioMapaLLM",
+    "year": 2026,
+    "language": "es",
+    "genre": "geographic",
+    "reference_frame": "absolute",
+    "spatial_mode": "geographic",
+    "license": "CC BY 4.0",
+    "url": null
+  },
+  "status": "ok",
+  "entities": [
+    {
+      "id": "ent_001",
+      "spans": [
+        {
+          "start": 19,
+          "end": 32,
+          "kind": "direct",
+          "text": "la vía férrea"
+        }
+      ],
+      "head": "vía",
+      "surface_forms": [
+        "la vía férrea"
+      ],
+      "type": "ROUTE",
+      "subtype": null,
+      "place_class": "real",
+      "mention_type": "literal",
+      "named": false,
+      "geometry_type": "line",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.9,
+      "notes": null
+    },
+    {
+      "id": "ent_002",
+      "spans": [
+        {
+          "start": 47,
+          "end": 55,
+          "kind": "direct",
+          "text": "la costa"
+        }
+      ],
+      "head": "costa",
+      "surface_forms": [
+        "la costa"
+      ],
+      "type": "BOUNDARY",
+      "subtype": null,
+      "place_class": "real",
+      "mention_type": "literal",
+      "named": false,
+      "geometry_type": "line",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.9,
+      "notes": null
+    },
+    {
+      "id": "ent_003",
+      "spans": [
+        {
+          "start": 60,
+          "end": 77,
+          "kind": "direct",
+          "text": "la Avenida España"
+        }
+      ],
+      "head": "Avenida",
+      "surface_forms": [
+        "la Avenida España"
+      ],
+      "type": "ROUTE",
+      "subtype": null,
+      "place_class": "real",
+      "mention_type": "literal",
+      "named": true,
+      "geometry_type": "line",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.9,
+      "notes": null
+    },
+    {
+      "id": "ent_004",
+      "spans": [
+        {
+          "start": 84,
+          "end": 102,
+          "kind": "direct",
+          "text": "la estación Recreo"
+        }
+      ],
+      "head": "estación",
+      "surface_forms": [
+        "la estación Recreo"
+      ],
+      "type": "FACILITY",
+      "subtype": null,
+      "place_class": "real",
+      "mention_type": "literal",
+      "named": true,
+      "geometry_type": "point",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.9,
+      "notes": null
+    }
+  ],
+  "relations": [
+    {
+      "id": "rel_001",
+      "source": "ent_001",
+      "target": "ent_002",
+      "predicate": "adjacent_to",
+      "category": "connectivity",
+      "value": null,
+      "unit": null,
+      "distance_type": null,
+      "frame": "absolute",
+      "polarity": "positive",
+      "modality": "asserted",
+      "explicit": true,
+      "evidence": [
+        {
+          "start": 33,
+          "end": 55,
+          "kind": "direct",
+          "text": "sigue junto a la costa"
+        }
+      ],
+      "confidence": 0.9,
+      "notes": "«Hacia el suroeste» no tiene landmark: queda en notas."
+    },
+    {
+      "id": "rel_002",
+      "source": "ent_001",
+      "target": "ent_003",
+      "predicate": "adjacent_to",
+      "category": "connectivity",
+      "value": null,
+      "unit": null,
+      "distance_type": null,
+      "frame": "absolute",
+      "polarity": "positive",
+      "modality": "asserted",
+      "explicit": true,
+      "evidence": [
+        {
+          "start": 56,
+          "end": 77,
+          "kind": "direct",
+          "text": "y a la Avenida España"
+        }
+      ],
+      "confidence": 0.85,
+      "notes": null
+    },
+    {
+      "id": "rel_003",
+      "source": "ent_001",
+      "target": "ent_004",
+      "predicate": "connected_to",
+      "category": "connectivity",
+      "value": null,
+      "unit": null,
+      "distance_type": null,
+      "frame": "absolute",
+      "polarity": "positive",
+      "modality": "asserted",
+      "explicit": true,
+      "evidence": [
+        {
+          "start": 78,
+          "end": 102,
+          "kind": "direct",
+          "text": "hasta la estación Recreo"
+        }
+      ],
+      "confidence": 0.9,
+      "notes": null
+    }
+  ],
+  "routes": [],
+  "events": [],
+  "uncertainty": {
+    "level": "low",
+    "sources": [],
+    "notes": null
+  },
+  "metadata": {
+    "annotator": "claude_preanotacion",
+    "extractor": "claude_chat",
+    "model": "claude-opus-5-5",
+    "timestamp": "2026-12-11T12:00:00Z",
+    "iteration": 0,
+    "warnings": [],
+    "history_ref": null
+  }
+}

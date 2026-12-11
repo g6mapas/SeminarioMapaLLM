@@ -31,9 +31,9 @@
 | P01 | S1 | no | La ciudad de Quilpué se extiende a lo largo de la línea del Tren Limache–Puerto, que la cruza de oeste a es… |
 | P02 | S1 | no | La estación Quilpué se encuentra junto al centro de la ciudad, entre la estación Valencia, al oeste, y la e… |
 | P03 | S1 | si | Más al este, la misma línea llega a la estación El Belloto, en el sector del mismo nombre. |
-| P04 | S1 | no | La parte sudamericana del país comprende una larga y estrecha franja de tierra en la costa occidental del C… |
-| P05 | S1 | no | Entre la cordillera de la Costa y el Pacífico se encuentra una serie de planicies litorales, de extensión v… |
-| P06 | S1 | no | El Norte Grande es la zona comprendida entre el límite septentrional del país y el paralelo 26° S, abarcand… |
+| P04 | S1 | no | Viña del Mar se encuentra en la costa, y su centro está al sur del Estero Marga-Marga, cerca de su desemboc… |
+| P05 | S1 | no | Al norte del estero se extiende Población Vergara, cruzada de oeste a este por las calles numeradas desde 1… |
+| P06 | S1 | no | La línea del Tren Limache–Puerto atraviesa el centro de oeste a este, con la estación Miramar al oeste de l… |
 | P07 | S1 | no | Hacia el sur, el río Biobío fluye a lo largo de 380 km, recorriendo un centenar de poblados junto a sus múl… |
 | P08 | S1 | si | Históricamente se ha conocido como «Camino de Santiago» (hoy denominado «Camino de Santiago francés») al it… |
 | P09 | S1 | no | Este lugar fue creado ex novo en el siglo I junto a un cruce de caminos donde se unían calzadas que conecta… |

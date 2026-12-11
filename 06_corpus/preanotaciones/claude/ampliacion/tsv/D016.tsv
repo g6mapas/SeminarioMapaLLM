@@ -1,0 +1,38 @@
+#FORMAT=WebAnno TSV 3.3
+#T_SP=webanno.custom.entity|type|subtype|place_class|mention_type|named|geometry_type|referent|head|confidence|notes
+#T_SP=webanno.custom.spatial_relation|predicate|category|frame|polarity|modality|explicit|value|unit|distance_type|confidence|notes
+#T_SP=webanno.custom.route|actor|actor_entity|origin|destination|direction|distance_total|distance_unit|means|confidence|notes
+#T_SP=webanno.custom.route_step|order|action|explicit|confidence|notes
+#T_RL=webanno.custom.role_source|value|BT_webanno.custom.spatial_relation
+#T_RL=webanno.custom.role_target|value|BT_webanno.custom.spatial_relation
+#T_RL=webanno.custom.role_target_2|value|BT_webanno.custom.spatial_relation
+#T_RL=webanno.custom.has_step|value|BT_webanno.custom.route
+#T_RL=webanno.custom.step_landmark|value|BT_webanno.custom.route_step
+#T_RL=webanno.custom.step_path|value|BT_webanno.custom.route_step
+
+#Text=La calle Agua Santa sale del centro hacia el sur, al oeste de Viña del Mar Alto, en dirección a Nueva Aurora.
+1-1	0-2	La	ROUTE[1]	*[1]	real[1]	literal[1]	true[1]	line[1]	*[1]	calle[1]	0.9[1]	*[1]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	*|*|*	1-5[2_1]|1-5[3_1]|1-12[4_1]	_	_	_	_	_	_	_	_	_	_
+1-2	3-8	calle	ROUTE[1]	*[1]	real[1]	literal[1]	true[1]	line[1]	*[1]	calle[1]	0.9[1]	*[1]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-3	9-13	Agua	ROUTE[1]	*[1]	real[1]	literal[1]	true[1]	line[1]	*[1]	calle[1]	0.9[1]	*[1]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-4	14-19	Santa	ROUTE[1]	*[1]	real[1]	literal[1]	true[1]	line[1]	*[1]	calle[1]	0.9[1]	*[1]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-5	20-24	sale	_	_	_	_	_	_	_	_	_	_	connected\_to[2]|south\_of[3]	connectivity[2]|direction[3]	absolute[2]|absolute[3]	positive[2]|positive[3]	asserted[2]|asserted[3]	true[2]|true[3]	*[2]|*[3]	*[2]|*[3]	*[2]|*[3]	0.85[2]|0.8[3]	*[2]|*[3]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-6	25-28	del	_	_	_	_	_	_	_	_	_	_	connected\_to[2]|south\_of[3]	connectivity[2]|direction[3]	absolute[2]|absolute[3]	positive[2]|positive[3]	asserted[2]|asserted[3]	true[2]|true[3]	*[2]|*[3]	*[2]|*[3]	*[2]|*[3]	0.85[2]|0.8[3]	*[2]|*[3]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-7	29-35	centro	REGION	*	real	literal	false	polygon	*	centro	0.9	«del» es contracción: el span empieza en el sustantivo.	connected\_to[2]|south\_of[3]	connectivity[2]|direction[3]	absolute[2]|absolute[3]	positive[2]|positive[3]	asserted[2]|asserted[3]	true[2]|true[3]	*[2]|*[3]	*[2]|*[3]	*[2]|*[3]	0.85[2]|0.8[3]	*[2]|*[3]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	*|*	1-5[2_0]|1-5[3_0]	_	_	_	_	_	_	_	_
+1-8	36-41	hacia	_	_	_	_	_	_	_	_	_	_	south\_of[3]	direction[3]	absolute[3]	positive[3]	asserted[3]	true[3]	*[3]	*[3]	*[3]	0.8[3]	*[3]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-9	42-44	el	_	_	_	_	_	_	_	_	_	_	south\_of[3]	direction[3]	absolute[3]	positive[3]	asserted[3]	true[3]	*[3]	*[3]	*[3]	0.8[3]	*[3]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-10	45-48	sur	_	_	_	_	_	_	_	_	_	_	south\_of[3]	direction[3]	absolute[3]	positive[3]	asserted[3]	true[3]	*[3]	*[3]	*[3]	0.8[3]	*[3]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-11	48-49	,	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-12	50-52	al	_	_	_	_	_	_	_	_	_	_	west\_of[4]	direction[4]	absolute[4]	positive[4]	asserted[4]	true[4]	*[4]	*[4]	*[4]	0.9[4]	«en dirección a Nueva Aurora» indica rumbo, no que llegue: no se anota relación.[4]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-13	53-58	oeste	_	_	_	_	_	_	_	_	_	_	west\_of[4]	direction[4]	absolute[4]	positive[4]	asserted[4]	true[4]	*[4]	*[4]	*[4]	0.9[4]	«en dirección a Nueva Aurora» indica rumbo, no que llegue: no se anota relación.[4]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-14	59-61	de	_	_	_	_	_	_	_	_	_	_	west\_of[4]	direction[4]	absolute[4]	positive[4]	asserted[4]	true[4]	*[4]	*[4]	*[4]	0.9[4]	«en dirección a Nueva Aurora» indica rumbo, no que llegue: no se anota relación.[4]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-15	62-66	Viña	REGION[5]	*[5]	real[5]	literal[5]	true[5]	polygon[5]	*[5]	Viña[5]	0.9[5]	*[5]	west\_of[4]	direction[4]	absolute[4]	positive[4]	asserted[4]	true[4]	*[4]	*[4]	*[4]	0.9[4]	«en dirección a Nueva Aurora» indica rumbo, no que llegue: no se anota relación.[4]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	*	1-12[4_5]	_	_	_	_	_	_	_	_
+1-16	67-70	del	REGION[5]	*[5]	real[5]	literal[5]	true[5]	polygon[5]	*[5]	Viña[5]	0.9[5]	*[5]	west\_of[4]	direction[4]	absolute[4]	positive[4]	asserted[4]	true[4]	*[4]	*[4]	*[4]	0.9[4]	«en dirección a Nueva Aurora» indica rumbo, no que llegue: no se anota relación.[4]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-17	71-74	Mar	REGION[5]	*[5]	real[5]	literal[5]	true[5]	polygon[5]	*[5]	Viña[5]	0.9[5]	*[5]	west\_of[4]	direction[4]	absolute[4]	positive[4]	asserted[4]	true[4]	*[4]	*[4]	*[4]	0.9[4]	«en dirección a Nueva Aurora» indica rumbo, no que llegue: no se anota relación.[4]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-18	75-79	Alto	REGION[5]	*[5]	real[5]	literal[5]	true[5]	polygon[5]	*[5]	Viña[5]	0.9[5]	*[5]	west\_of[4]	direction[4]	absolute[4]	positive[4]	asserted[4]	true[4]	*[4]	*[4]	*[4]	0.9[4]	«en dirección a Nueva Aurora» indica rumbo, no que llegue: no se anota relación.[4]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-19	79-80	,	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-20	81-83	en	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-21	84-93	dirección	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-22	94-95	a	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-23	96-101	Nueva	REGION[6]	*[6]	real[6]	literal[6]	true[6]	polygon[6]	*[6]	Aurora[6]	0.9[6]	*[6]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-24	102-108	Aurora	REGION[6]	*[6]	real[6]	literal[6]	true[6]	polygon[6]	*[6]	Aurora[6]	0.9[6]	*[6]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-25	108-109	.	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_

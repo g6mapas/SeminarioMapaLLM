@@ -1,0 +1,163 @@
+{
+  "schema_version": "0.2",
+  "doc_id": "D015",
+  "source": {
+    "text_id": "vina_mapa_propio",
+    "title": "Viña del Mar descrita a partir de un mapa (texto propio)",
+    "author": "Proyecto SeminarioMapaLLM",
+    "year": 2026,
+    "language": "es",
+    "genre": "geographic",
+    "reference_frame": "absolute",
+    "spatial_mode": "geographic",
+    "license": "CC BY 4.0",
+    "url": null
+  },
+  "status": "ok",
+  "entities": [
+    {
+      "id": "ent_001",
+      "spans": [
+        {
+          "start": 10,
+          "end": 34,
+          "kind": "direct",
+          "text": "la estación Viña del Mar"
+        }
+      ],
+      "head": "estación",
+      "surface_forms": [
+        "la estación Viña del Mar"
+      ],
+      "type": "FACILITY",
+      "subtype": null,
+      "place_class": "real",
+      "mention_type": "literal",
+      "named": true,
+      "geometry_type": "point",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.9,
+      "notes": null
+    },
+    {
+      "id": "ent_002",
+      "spans": [
+        {
+          "start": 40,
+          "end": 64,
+          "kind": "direct",
+          "text": "el parque Quinta Vergara"
+        }
+      ],
+      "head": "parque",
+      "surface_forms": [
+        "el parque Quinta Vergara"
+      ],
+      "type": "LOCATION",
+      "subtype": null,
+      "place_class": "real",
+      "mention_type": "literal",
+      "named": true,
+      "geometry_type": "polygon",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.9,
+      "notes": null
+    },
+    {
+      "id": "ent_003",
+      "spans": [
+        {
+          "start": 86,
+          "end": 116,
+          "kind": "direct",
+          "text": "el sector de Viña del Mar Alto"
+        }
+      ],
+      "head": "sector",
+      "surface_forms": [
+        "el sector de Viña del Mar Alto"
+      ],
+      "type": "REGION",
+      "subtype": null,
+      "place_class": "real",
+      "mention_type": "literal",
+      "named": true,
+      "geometry_type": "polygon",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.9,
+      "notes": null
+    }
+  ],
+  "relations": [
+    {
+      "id": "rel_001",
+      "source": "ent_002",
+      "target": "ent_001",
+      "predicate": "south_of",
+      "category": "direction",
+      "value": null,
+      "unit": null,
+      "distance_type": null,
+      "frame": "absolute",
+      "polarity": "positive",
+      "modality": "asserted",
+      "explicit": true,
+      "evidence": [
+        {
+          "start": 0,
+          "end": 34,
+          "kind": "direct",
+          "text": "Al sur de la estación Viña del Mar"
+        }
+      ],
+      "confidence": 0.95,
+      "notes": null
+    },
+    {
+      "id": "rel_002",
+      "source": "ent_003",
+      "target": "ent_002",
+      "predicate": "west_of",
+      "category": "direction",
+      "value": null,
+      "unit": null,
+      "distance_type": null,
+      "frame": "absolute",
+      "polarity": "positive",
+      "modality": "asserted",
+      "explicit": true,
+      "evidence": [
+        {
+          "start": 68,
+          "end": 84,
+          "kind": "direct",
+          "text": "al oeste de este"
+        }
+      ],
+      "confidence": 0.9,
+      "notes": "«este» = el parque Quinta Vergara."
+    }
+  ],
+  "routes": [],
+  "events": [],
+  "uncertainty": {
+    "level": "low",
+    "sources": [],
+    "notes": null
+  },
+  "metadata": {
+    "annotator": "claude_preanotacion",
+    "extractor": "claude_chat",
+    "model": "claude-opus-5-5",
+    "timestamp": "2026-12-11T12:00:00Z",
+    "iteration": 0,
+    "warnings": [],
+    "history_ref": null
+  }
+}

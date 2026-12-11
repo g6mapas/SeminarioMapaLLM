@@ -265,7 +265,7 @@ python -X utf8 -m baselines.b0_reglas `
 cd ..
 ```
 
-Resultado esperado: 50 documentos, 87 entidades, 8 relaciones y 23 rutas. Los
+Resultado esperado: 50 documentos, 78 entidades, 7 relaciones y 23 rutas. Los
 detalles están en [`docs/ejecucion.md`](ejecucion.md).
 
 ---
@@ -418,7 +418,7 @@ versión de Python al abrir un *issue*.
 - [ ] `python -m pip install -r requirements.txt` terminó sin errores.
 - [ ] `python -c "import jsonschema, matplotlib, docx, PIL"` no falla.
 - [ ] `Ran 277 tests ... OK` con código de salida 0 (en un clon sin el libro: `OK (skipped=6)`).
-- [ ] B0 sobre el piloto produce 87 entidades, 8 relaciones y 23 rutas.
+- [ ] B0 sobre el piloto produce 78 entidades, 7 relaciones y 23 rutas.
 - [ ] (Opcional) Java 21+ y INCEpTION arrancan en <http://localhost:8080>.
 - [ ] (Opcional) La clave de Gemini está fuera del repositorio.
 

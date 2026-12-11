@@ -1,0 +1,47 @@
+#FORMAT=WebAnno TSV 3.3
+#T_SP=webanno.custom.entity|type|subtype|place_class|mention_type|named|geometry_type|referent|head|confidence|notes
+#T_SP=webanno.custom.spatial_relation|predicate|category|frame|polarity|modality|explicit|value|unit|distance_type|confidence|notes
+#T_SP=webanno.custom.route|actor|actor_entity|origin|destination|direction|distance_total|distance_unit|means|confidence|notes
+#T_SP=webanno.custom.route_step|order|action|explicit|confidence|notes
+#T_RL=webanno.custom.role_source|value|BT_webanno.custom.spatial_relation
+#T_RL=webanno.custom.role_target|value|BT_webanno.custom.spatial_relation
+#T_RL=webanno.custom.role_target_2|value|BT_webanno.custom.spatial_relation
+#T_RL=webanno.custom.has_step|value|BT_webanno.custom.route
+#T_RL=webanno.custom.step_landmark|value|BT_webanno.custom.route_step
+#T_RL=webanno.custom.step_path|value|BT_webanno.custom.route_step
+
+#Text=La línea del Tren Limache–Puerto atraviesa el centro de oeste a este, con la estación Miramar al oeste de la estación Viña del Mar y la estación Hospital al este.
+1-1	0-2	La	ROUTE[1]	*[1]	real[1]	literal[1]	true[1]	line[1]	*[1]	línea[1]	0.9[1]	*[1]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	*	1-8[2_1]	_	_	_	_	_	_	_	_	_	_
+1-2	3-8	línea	ROUTE[1]	*[1]	real[1]	literal[1]	true[1]	line[1]	*[1]	línea[1]	0.9[1]	*[1]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-3	9-12	del	ROUTE[1]	*[1]	real[1]	literal[1]	true[1]	line[1]	*[1]	línea[1]	0.9[1]	*[1]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-4	13-17	Tren	ROUTE[1]	*[1]	real[1]	literal[1]	true[1]	line[1]	*[1]	línea[1]	0.9[1]	*[1]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-5	18-25	Limache	ROUTE[1]	*[1]	real[1]	literal[1]	true[1]	line[1]	*[1]	línea[1]	0.9[1]	*[1]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-6	25-26	–	ROUTE[1]	*[1]	real[1]	literal[1]	true[1]	line[1]	*[1]	línea[1]	0.9[1]	*[1]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-7	26-32	Puerto	ROUTE[1]	*[1]	real[1]	literal[1]	true[1]	line[1]	*[1]	línea[1]	0.9[1]	*[1]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-8	33-42	atraviesa	_	_	_	_	_	_	_	_	_	_	crosses[2]	connectivity[2]	absolute[2]	positive[2]	asserted[2]	true[2]	*[2]	*[2]	*[2]	0.95[2]	*[2]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-9	43-45	el	REGION[3]	*[3]	real[3]	literal[3]	false[3]	polygon[3]	*[3]	centro[3]	0.9[3]	= el centro de Viña del Mar.[3]	crosses[2]	connectivity[2]	absolute[2]	positive[2]	asserted[2]	true[2]	*[2]	*[2]	*[2]	0.95[2]	*[2]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	*	1-8[2_3]	_	_	_	_	_	_	_	_
+1-10	46-52	centro	REGION[3]	*[3]	real[3]	literal[3]	false[3]	polygon[3]	*[3]	centro[3]	0.9[3]	= el centro de Viña del Mar.[3]	crosses[2]	connectivity[2]	absolute[2]	positive[2]	asserted[2]	true[2]	*[2]	*[2]	*[2]	0.95[2]	*[2]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-11	53-55	de	_	_	_	_	_	_	_	_	_	_	crosses[2]	connectivity[2]	absolute[2]	positive[2]	asserted[2]	true[2]	*[2]	*[2]	*[2]	0.95[2]	*[2]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-12	56-61	oeste	_	_	_	_	_	_	_	_	_	_	crosses[2]	connectivity[2]	absolute[2]	positive[2]	asserted[2]	true[2]	*[2]	*[2]	*[2]	0.95[2]	*[2]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-13	62-63	a	_	_	_	_	_	_	_	_	_	_	crosses[2]	connectivity[2]	absolute[2]	positive[2]	asserted[2]	true[2]	*[2]	*[2]	*[2]	0.95[2]	*[2]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-14	64-68	este	_	_	_	_	_	_	_	_	_	_	crosses[2]	connectivity[2]	absolute[2]	positive[2]	asserted[2]	true[2]	*[2]	*[2]	*[2]	0.95[2]	*[2]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-15	68-69	,	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-16	70-73	con	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-17	74-76	la	FACILITY[4]	*[4]	real[4]	literal[4]	true[4]	point[4]	*[4]	estación[4]	0.9[4]	*[4]	west\_of[5]	direction[5]	absolute[5]	positive[5]	asserted[5]	true[5]	*[5]	*[5]	*[5]	0.95[5]	*[5]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	*	1-17[5_4]	_	_	_	_	_	_	_	_	_	_
+1-18	77-85	estación	FACILITY[4]	*[4]	real[4]	literal[4]	true[4]	point[4]	*[4]	estación[4]	0.9[4]	*[4]	west\_of[5]	direction[5]	absolute[5]	positive[5]	asserted[5]	true[5]	*[5]	*[5]	*[5]	0.95[5]	*[5]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-19	86-93	Miramar	FACILITY[4]	*[4]	real[4]	literal[4]	true[4]	point[4]	*[4]	estación[4]	0.9[4]	*[4]	west\_of[5]	direction[5]	absolute[5]	positive[5]	asserted[5]	true[5]	*[5]	*[5]	*[5]	0.95[5]	*[5]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-20	94-96	al	_	_	_	_	_	_	_	_	_	_	west\_of[5]	direction[5]	absolute[5]	positive[5]	asserted[5]	true[5]	*[5]	*[5]	*[5]	0.95[5]	*[5]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-21	97-102	oeste	_	_	_	_	_	_	_	_	_	_	west\_of[5]	direction[5]	absolute[5]	positive[5]	asserted[5]	true[5]	*[5]	*[5]	*[5]	0.95[5]	*[5]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-22	103-105	de	_	_	_	_	_	_	_	_	_	_	west\_of[5]	direction[5]	absolute[5]	positive[5]	asserted[5]	true[5]	*[5]	*[5]	*[5]	0.95[5]	*[5]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-23	106-108	la	FACILITY[6]	*[6]	real[6]	literal[6]	true[6]	point[6]	*[6]	estación[6]	0.9[6]	*[6]	west\_of[5]	direction[5]	absolute[5]	positive[5]	asserted[5]	true[5]	*[5]	*[5]	*[5]	0.95[5]	*[5]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	*|*	1-17[5_6]|1-29[8_6]	_	_	_	_	_	_	_	_
+1-24	109-117	estación	FACILITY[6]	*[6]	real[6]	literal[6]	true[6]	point[6]	*[6]	estación[6]	0.9[6]	*[6]	west\_of[5]	direction[5]	absolute[5]	positive[5]	asserted[5]	true[5]	*[5]	*[5]	*[5]	0.95[5]	*[5]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-25	118-122	Viña	FACILITY[6]	*[6]	real[6]	literal[6]	true[6]	point[6]	*[6]	estación[6]	0.9[6]	*[6]	west\_of[5]	direction[5]	absolute[5]	positive[5]	asserted[5]	true[5]	*[5]	*[5]	*[5]	0.95[5]	*[5]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-26	123-126	del	FACILITY[6]	*[6]	real[6]	literal[6]	true[6]	point[6]	*[6]	estación[6]	0.9[6]	*[6]	west\_of[5]	direction[5]	absolute[5]	positive[5]	asserted[5]	true[5]	*[5]	*[5]	*[5]	0.95[5]	*[5]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-27	127-130	Mar	FACILITY[6]	*[6]	real[6]	literal[6]	true[6]	point[6]	*[6]	estación[6]	0.9[6]	*[6]	west\_of[5]	direction[5]	absolute[5]	positive[5]	asserted[5]	true[5]	*[5]	*[5]	*[5]	0.95[5]	*[5]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-28	131-132	y	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-29	133-135	la	FACILITY[7]	*[7]	real[7]	literal[7]	true[7]	point[7]	*[7]	estación[7]	0.9[7]	*[7]	east\_of[8]	direction[8]	absolute[8]	positive[8]	asserted[8]	true[8]	*[8]	*[8]	*[8]	0.9[8]	Landmark elidido: la estación Viña del Mar.[8]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	*	1-29[8_7]	_	_	_	_	_	_	_	_	_	_
+1-30	136-144	estación	FACILITY[7]	*[7]	real[7]	literal[7]	true[7]	point[7]	*[7]	estación[7]	0.9[7]	*[7]	east\_of[8]	direction[8]	absolute[8]	positive[8]	asserted[8]	true[8]	*[8]	*[8]	*[8]	0.9[8]	Landmark elidido: la estación Viña del Mar.[8]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-31	145-153	Hospital	FACILITY[7]	*[7]	real[7]	literal[7]	true[7]	point[7]	*[7]	estación[7]	0.9[7]	*[7]	east\_of[8]	direction[8]	absolute[8]	positive[8]	asserted[8]	true[8]	*[8]	*[8]	*[8]	0.9[8]	Landmark elidido: la estación Viña del Mar.[8]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-32	154-156	al	_	_	_	_	_	_	_	_	_	_	east\_of[8]	direction[8]	absolute[8]	positive[8]	asserted[8]	true[8]	*[8]	*[8]	*[8]	0.9[8]	Landmark elidido: la estación Viña del Mar.[8]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-33	157-161	este	_	_	_	_	_	_	_	_	_	_	east\_of[8]	direction[8]	absolute[8]	positive[8]	asserted[8]	true[8]	*[8]	*[8]	*[8]	0.9[8]	Landmark elidido: la estación Viña del Mar.[8]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-34	161-162	.	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_

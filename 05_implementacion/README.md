@@ -28,9 +28,9 @@
 | Extractor Actor–Crítico (M1) | No iniciado | — |
 | M2–M5 (clasificación, anclaje, validación, mapa) | No iniciados | — |
 
-**Resultado de la autoevaluación de B0 sobre el piloto:** 50 documentos, 87 entidades, 8 relaciones y 23 rutas; 0 documentos inválidos; F1 = 1,000 en todas las métricas, EGR = 1,000, EM = 1,000 y SVR = 1,000. Esta cifra es una prueba de humo del arnés (B0 contra sí mismo), no una medida de calidad: la evaluación real requiere las anotaciones humanas.
+**Resultado de la autoevaluación de B0 sobre el piloto:** 50 documentos, 78 entidades, 7 relaciones y 23 rutas; 0 documentos inválidos; F1 = 1,000 en todas las métricas, EGR = 1,000, EM = 1,000 y SVR = 1,000. Esta cifra es una prueba de humo del arnés (B0 contra sí mismo), no una medida de calidad: la evaluación real requiere las anotaciones humanas.
 
-**Resultado de la prueba de fontanería de B4:** con un guion derivado de B0, las 50 oraciones producen los mismos 87/8/23 elementos, 0 documentos inválidos y 50/50 documentos correctos en el validador de invariantes. La salida reproducible está en `datos/salidas/b4_demo/` y el guion en `datos/pruebas/guion_b0.json`. Al inyectar 50 incoherencias reparables (origen/destino invertidos, relaciones duplicadas y reflexivas), B4 las corrige todas y vuelve a F1 = 1,000 frente a B0; sin reparaciones, detecta 15 documentos inconsistentes. Esto verifica el flujo, no la calidad del extractor con un modelo real.
+**Resultado de la prueba de fontanería de B4:** con un guion derivado de B0, las 50 oraciones producen los mismos 78/7/23 elementos, 0 documentos inválidos y 50/50 documentos correctos en el validador de invariantes. La salida reproducible está en `datos/salidas/b4_demo/` y el guion en `datos/pruebas/guion_b0.json`. Al inyectar 50 incoherencias reparables (origen/destino invertidos, relaciones duplicadas y reflexivas), B4 las corrige todas y vuelve a F1 = 1,000 frente a B0; sin reparaciones, detecta 15 documentos inconsistentes. Esto verifica el flujo, no la calidad del extractor con un modelo real.
 
 **Resultado de la segmentación de «El Principito»:** 1 206 oraciones en 28 bloques, agrupadas en 305 ventanas de cinco oraciones con solape de uno, sin cruzar capítulos y con 0 problemas de verificación de offsets. B0 sobre las ventanas produce 61 entidades, 0 relaciones y 44 rutas; 80 ventanas quedan en `ok` y 225 en `no_spatial_content`, sin documentos inválidos. La salida local está en `datos/salidas/principito/b0/` (no versionada); para reproducirla, ver `06_corpus/principito/README.md`. No hay gold y la licencia del texto está pendiente de confirmación.
 
@@ -344,7 +344,7 @@ python -X utf8 -m baselines.b4_lineal `
   --sin-cache
 ```
 
-Resultado esperado: `Entidades: 87  Relaciones: 8  Rutas: 23`, `Reparaciones: 0`, `Inconsistentes: 0`, `Documentos inválidos: 0`.
+Resultado esperado: `Entidades: 78  Relaciones: 7  Rutas: 23`, `Reparaciones: 0`, `Inconsistentes: 0`, `Documentos inválidos: 0`.
 
 El guion `guion_b0.json` se deriva de la salida de B0 y cubre las 50 oraciones. Para una prueba rápida de dos documentos, usar `guion_demo.json` con otro directorio de salida.
 

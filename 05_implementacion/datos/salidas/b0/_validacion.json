@@ -26,15 +26,15 @@
   "P04": {
     "schema_ok": true,
     "errores": [],
-    "entidades": 5,
+    "entidades": 1,
     "relaciones": 0,
-    "rutas": 1,
+    "rutas": 0,
     "avisos": []
   },
   "P05": {
     "schema_ok": true,
     "errores": [],
-    "entidades": 2,
+    "entidades": 0,
     "relaciones": 0,
     "rutas": 0,
     "avisos": []
@@ -42,9 +42,9 @@
   "P06": {
     "schema_ok": true,
     "errores": [],
-    "entidades": 3,
-    "relaciones": 1,
-    "rutas": 0,
+    "entidades": 0,
+    "relaciones": 0,
+    "rutas": 1,
     "avisos": []
   },
   "P07": {

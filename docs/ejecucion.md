@@ -68,7 +68,7 @@ Resultados esperados:
 | Paso | Resultado |
 |---|---|
 | Suite | `Ran 277 tests ... OK`, código 0 (6 omitidas si falta el texto del libro) |
-| B0 | 50 documentos, 87 entidades, 8 relaciones, 23 rutas |
+| B0 | 50 documentos, 78 entidades, 7 relaciones, 23 rutas |
 | Validador | `50 documentos, 50 OK, 0 con errores, 0 errores, 0 advertencias` |
 
 Los documentos quedan en `05_implementacion/datos/salidas/b0/`, junto con
@@ -140,7 +140,7 @@ Resultado esperado:
 
 ```text
 Documentos: 50
-Entidades: 87  Relaciones: 8  Rutas: 23
+Entidades: 78  Relaciones: 7  Rutas: 23
 ```
 
 Salida:
@@ -374,7 +374,7 @@ python -X utf8 -m baselines.b4_lineal `
 Resultado esperado:
 
 ```text
-Entidades: 87  Relaciones: 8  Rutas: 23
+Entidades: 78  Relaciones: 7  Rutas: 23
 Reparaciones: 0
 Inconsistentes: 0
 Documentos inválidos: 0
@@ -676,7 +676,7 @@ Ambos trabajan en directorios temporales y no modifican el repositorio.
 
 | Cifra | Qué mide | Qué **no** mide |
 |---|---|---|
-| 87/8/23 de B0 | cobertura del gazetteer y las reglas sobre el piloto | precisión contra gold |
+| 78/7/23 de B0 | cobertura del gazetteer y las reglas sobre el piloto | precisión contra gold |
 | F1 = 1.000 de `b0_autoevaluacion.md` | que el arnés compara B0 consigo mismo | calidad del extractor |
 | 433/47/58 de B4 en «El Principito» | volumen extraído y validez de formato | corrección semántica |
 | 128 `lugar` del portero | decisiones léxicas del prototipo | verdad geográfica |

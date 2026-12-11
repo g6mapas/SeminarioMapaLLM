@@ -11,6 +11,12 @@ textuales del archivo `sintetico_ficcion.txt`.
 > texto están en la ampliación (D001–D012), como excepción aceptada a la regla de
 > no reutilizar fuentes del piloto. `seleccionar_piloto.py` no conoce este reemplazo.
 
+> **Reemplazo manual (2026-12-11, rama `Branch-Jean`).** P04–P06 ya no salen de
+> `wiki_geografia_chile` (P07 sí): son las tres primeras oraciones de
+> `vina_mapa_propio`, texto propio S1 escrito a partir de un mapa de Viña del Mar.
+> Las otras 12 oraciones están en la ampliación (D013–D024), con la misma excepción
+> que `quilpue_mapa_propio`.
+
 > **Reemplazo manual (2026-12-11, rama `Branch-Jean`).** P31–P38 ya no salen de
 > `sintetico_ficcion.txt`: se reemplazaron por cuatro textos propios del estrato S3
 > (`hogwarts_propio`, `fnaf_mapa_propio`, `re2_recorrido_propio` y `mitchell_propio`).
@@ -23,9 +29,9 @@ textuales del archivo `sintetico_ficcion.txt`.
 | P01 | S1 | quilpue_mapa_propio.txt | 28 | La ciudad de Quilpué se extiende a lo largo de la línea del Tren Limache–Puerto, que la cruza de oeste a este por el norte de su centro. |
 | P02 | S1 | quilpue_mapa_propio.txt | 24 | La estación Quilpué se encuentra junto al centro de la ciudad, entre la estación Valencia, al oeste, y la estación El Sol, al este. |
 | P03 | S1 | quilpue_mapa_propio.txt | 18 | Más al este, la misma línea llega a la estación El Belloto, en el sector del mismo nombre. |
-| P04 | S1 | wiki_geografia_chile.txt | 54 | La parte sudamericana del país comprende una larga y estrecha franja de tierra en la costa occidental del Cono Sur que se extiende mayormente desde la ribera sudoriental del océano Pacífico hasta la cordillera de los Andes, entre los paralelos 17°29′57″ S y 56°32′ S, a lo largo de 4270 km. |
-| P05 | S1 | wiki_geografia_chile.txt | 29 | Entre la cordillera de la Costa y el Pacífico se encuentra una serie de planicies litorales, de extensión variable, que permiten el asentamiento de localidades costeras y grandes puertos. |
-| P06 | S1 | wiki_geografia_chile.txt | 25 | El Norte Grande es la zona comprendida entre el límite septentrional del país y el paralelo 26° S, abarcando las tres primeras regiones del país. |
+| P04 | S1 | vina_mapa_propio.txt | 24 | Viña del Mar se encuentra en la costa, y su centro está al sur del Estero Marga-Marga, cerca de su desembocadura en el mar. |
+| P05 | S1 | vina_mapa_propio.txt | 23 | Al norte del estero se extiende Población Vergara, cruzada de oeste a este por las calles numeradas desde 1 Norte hasta 8 Norte. |
+| P06 | S1 | vina_mapa_propio.txt | 30 | La línea del Tren Limache–Puerto atraviesa el centro de oeste a este, con la estación Miramar al oeste de la estación Viña del Mar y la estación Hospital al este. |
 | P07 | S1 | wiki_geografia_chile.txt | 38 | Hacia el sur, el río Biobío fluye a lo largo de 380 km, recorriendo un centenar de poblados junto a sus múltiples afluentes y alimentando importantes centrales hidroeléctricas que abastecen a gran parte de la población del país. |
 | P08 | S1 | wiki_camino_santiago.txt | 46 | Históricamente se ha conocido como «Camino de Santiago» (hoy denominado «Camino de Santiago francés») al itinerario principal que, partiendo de los Pirineos occidentales, recorre España hasta llegar a la ciudad gallega; no obstante, actualmente el término se utiliza para referirse a todas las rutas jacobeas existentes. |
 | P09 | S1 | wiki_camino_santiago.txt | 37 | Este lugar fue creado ex novo en el siglo I junto a un cruce de caminos donde se unían calzadas que conectaban Bracara Augusta (Braga) con Lucus Augusti (Lugo) y el puerto de Flavium Brigantium (La Coruña). |

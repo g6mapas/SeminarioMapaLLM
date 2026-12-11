@@ -1,0 +1,163 @@
+{
+  "schema_version": "0.2",
+  "doc_id": "D024",
+  "source": {
+    "text_id": "vina_mapa_propio",
+    "title": "Viña del Mar descrita a partir de un mapa (texto propio)",
+    "author": "Proyecto SeminarioMapaLLM",
+    "year": 2026,
+    "language": "es",
+    "genre": "geographic",
+    "reference_frame": "absolute",
+    "spatial_mode": "geographic",
+    "license": "CC BY 4.0",
+    "url": null
+  },
+  "status": "ok",
+  "entities": [
+    {
+      "id": "ent_001",
+      "spans": [
+        {
+          "start": 0,
+          "end": 24,
+          "kind": "direct",
+          "text": "La Avenida Rubén Hurtado"
+        }
+      ],
+      "head": "Avenida",
+      "surface_forms": [
+        "La Avenida Rubén Hurtado"
+      ],
+      "type": "ROUTE",
+      "subtype": null,
+      "place_class": "real",
+      "mention_type": "literal",
+      "named": true,
+      "geometry_type": "line",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.9,
+      "notes": "Alias en la oración: «la ruta 64», su continuación hacia el sur."
+    },
+    {
+      "id": "ent_002",
+      "spans": [
+        {
+          "start": 62,
+          "end": 79,
+          "kind": "direct",
+          "text": "el Camino Troncal"
+        }
+      ],
+      "head": "Camino",
+      "surface_forms": [
+        "el Camino Troncal"
+      ],
+      "type": "ROUTE",
+      "subtype": null,
+      "place_class": "real",
+      "mention_type": "literal",
+      "named": true,
+      "geometry_type": "line",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.9,
+      "notes": null
+    },
+    {
+      "id": "ent_003",
+      "spans": [
+        {
+          "start": 83,
+          "end": 95,
+          "kind": "direct",
+          "text": "Viña Oriente"
+        }
+      ],
+      "head": "Viña",
+      "surface_forms": [
+        "Viña Oriente"
+      ],
+      "type": "REGION",
+      "subtype": null,
+      "place_class": "real",
+      "mention_type": "literal",
+      "named": true,
+      "geometry_type": "polygon",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.9,
+      "notes": null
+    }
+  ],
+  "relations": [
+    {
+      "id": "rel_001",
+      "source": "ent_001",
+      "target": "ent_002",
+      "predicate": "crosses",
+      "category": "connectivity",
+      "value": null,
+      "unit": null,
+      "distance_type": null,
+      "frame": "absolute",
+      "polarity": "positive",
+      "modality": "asserted",
+      "explicit": true,
+      "evidence": [
+        {
+          "start": 56,
+          "end": 79,
+          "kind": "direct",
+          "text": "cruza el Camino Troncal"
+        }
+      ],
+      "confidence": 0.95,
+      "notes": null
+    },
+    {
+      "id": "rel_002",
+      "source": "ent_001",
+      "target": "ent_003",
+      "predicate": "crosses",
+      "category": "connectivity",
+      "value": null,
+      "unit": null,
+      "distance_type": null,
+      "frame": "absolute",
+      "polarity": "positive",
+      "modality": "asserted",
+      "explicit": true,
+      "evidence": [
+        {
+          "start": 80,
+          "end": 95,
+          "kind": "direct",
+          "text": "en Viña Oriente"
+        }
+      ],
+      "confidence": 0.8,
+      "notes": "El cruce está en Viña Oriente. «en dirección a El Salto» indica rumbo: no se anota."
+    }
+  ],
+  "routes": [],
+  "events": [],
+  "uncertainty": {
+    "level": "low",
+    "sources": [],
+    "notes": null
+  },
+  "metadata": {
+    "annotator": "claude_preanotacion",
+    "extractor": "claude_chat",
+    "model": "claude-opus-5-5",
+    "timestamp": "2026-12-11T12:00:00Z",
+    "iteration": 0,
+    "warnings": [],
+    "history_ref": null
+  }
+}

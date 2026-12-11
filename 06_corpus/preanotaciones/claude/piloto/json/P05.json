@@ -1,0 +1,163 @@
+{
+  "schema_version": "0.2",
+  "doc_id": "P05",
+  "source": {
+    "text_id": "vina_mapa_propio",
+    "title": "Viña del Mar descrita a partir de un mapa (texto propio)",
+    "author": "Proyecto SeminarioMapaLLM",
+    "year": 2026,
+    "language": "es",
+    "genre": "geographic",
+    "reference_frame": "absolute",
+    "spatial_mode": "geographic",
+    "license": "CC BY 4.0",
+    "url": null
+  },
+  "status": "ok",
+  "entities": [
+    {
+      "id": "ent_001",
+      "spans": [
+        {
+          "start": 13,
+          "end": 19,
+          "kind": "direct",
+          "text": "estero"
+        }
+      ],
+      "head": "estero",
+      "surface_forms": [
+        "estero"
+      ],
+      "type": "LOCATION",
+      "subtype": null,
+      "place_class": "real",
+      "mention_type": "literal",
+      "named": false,
+      "geometry_type": "line",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.9,
+      "notes": "«del» es contracción: el span empieza en el sustantivo. = el Estero Marga-Marga."
+    },
+    {
+      "id": "ent_002",
+      "spans": [
+        {
+          "start": 32,
+          "end": 49,
+          "kind": "direct",
+          "text": "Población Vergara"
+        }
+      ],
+      "head": "Población",
+      "surface_forms": [
+        "Población Vergara"
+      ],
+      "type": "REGION",
+      "subtype": null,
+      "place_class": "real",
+      "mention_type": "literal",
+      "named": true,
+      "geometry_type": "polygon",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.9,
+      "notes": null
+    },
+    {
+      "id": "ent_003",
+      "spans": [
+        {
+          "start": 79,
+          "end": 127,
+          "kind": "direct",
+          "text": "las calles numeradas desde 1 Norte hasta 8 Norte"
+        }
+      ],
+      "head": "calles",
+      "surface_forms": [
+        "las calles numeradas desde 1 Norte hasta 8 Norte"
+      ],
+      "type": "ROUTE",
+      "subtype": null,
+      "place_class": "real",
+      "mention_type": "literal",
+      "named": true,
+      "geometry_type": "line",
+      "referent": null,
+      "position": null,
+      "attributes": {},
+      "confidence": 0.9,
+      "notes": "Conjunto de calles paralelas (1 Norte … 8 Norte) anotado como una entidad."
+    }
+  ],
+  "relations": [
+    {
+      "id": "rel_001",
+      "source": "ent_002",
+      "target": "ent_001",
+      "predicate": "north_of",
+      "category": "direction",
+      "value": null,
+      "unit": null,
+      "distance_type": null,
+      "frame": "absolute",
+      "polarity": "positive",
+      "modality": "asserted",
+      "explicit": true,
+      "evidence": [
+        {
+          "start": 0,
+          "end": 19,
+          "kind": "direct",
+          "text": "Al norte del estero"
+        }
+      ],
+      "confidence": 0.95,
+      "notes": null
+    },
+    {
+      "id": "rel_002",
+      "source": "ent_003",
+      "target": "ent_002",
+      "predicate": "crosses",
+      "category": "connectivity",
+      "value": null,
+      "unit": null,
+      "distance_type": null,
+      "frame": "absolute",
+      "polarity": "positive",
+      "modality": "asserted",
+      "explicit": true,
+      "evidence": [
+        {
+          "start": 51,
+          "end": 99,
+          "kind": "direct",
+          "text": "cruzada de oeste a este por las calles numeradas"
+        }
+      ],
+      "confidence": 0.9,
+      "notes": "Sentido oeste-este: queda en notas."
+    }
+  ],
+  "routes": [],
+  "events": [],
+  "uncertainty": {
+    "level": "low",
+    "sources": [],
+    "notes": null
+  },
+  "metadata": {
+    "annotator": "claude_preanotacion",
+    "extractor": "claude_chat",
+    "model": "claude-opus-5-5",
+    "timestamp": "2026-12-11T12:00:00Z",
+    "iteration": 0,
+    "warnings": [],
+    "history_ref": null
+  }
+}

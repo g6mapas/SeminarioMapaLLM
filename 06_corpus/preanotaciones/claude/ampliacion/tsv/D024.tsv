@@ -1,0 +1,45 @@
+#FORMAT=WebAnno TSV 3.3
+#T_SP=webanno.custom.entity|type|subtype|place_class|mention_type|named|geometry_type|referent|head|confidence|notes
+#T_SP=webanno.custom.spatial_relation|predicate|category|frame|polarity|modality|explicit|value|unit|distance_type|confidence|notes
+#T_SP=webanno.custom.route|actor|actor_entity|origin|destination|direction|distance_total|distance_unit|means|confidence|notes
+#T_SP=webanno.custom.route_step|order|action|explicit|confidence|notes
+#T_RL=webanno.custom.role_source|value|BT_webanno.custom.spatial_relation
+#T_RL=webanno.custom.role_target|value|BT_webanno.custom.spatial_relation
+#T_RL=webanno.custom.role_target_2|value|BT_webanno.custom.spatial_relation
+#T_RL=webanno.custom.has_step|value|BT_webanno.custom.route
+#T_RL=webanno.custom.step_landmark|value|BT_webanno.custom.route_step
+#T_RL=webanno.custom.step_path|value|BT_webanno.custom.route_step
+
+#Text=La Avenida Rubén Hurtado, que continúa como la ruta 64, cruza el Camino Troncal en Viña Oriente y se dirige hacia el sur, en dirección a El Salto.
+1-1	0-2	La	ROUTE[1]	*[1]	real[1]	literal[1]	true[1]	line[1]	*[1]	Avenida[1]	0.9[1]	Alias en la oración: «la ruta 64», su continuación hacia el sur.[1]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	*|*	1-13[2_1]|1-17[4_1]	_	_	_	_	_	_	_	_	_	_
+1-2	3-10	Avenida	ROUTE[1]	*[1]	real[1]	literal[1]	true[1]	line[1]	*[1]	Avenida[1]	0.9[1]	Alias en la oración: «la ruta 64», su continuación hacia el sur.[1]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-3	11-16	Rubén	ROUTE[1]	*[1]	real[1]	literal[1]	true[1]	line[1]	*[1]	Avenida[1]	0.9[1]	Alias en la oración: «la ruta 64», su continuación hacia el sur.[1]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-4	17-24	Hurtado	ROUTE[1]	*[1]	real[1]	literal[1]	true[1]	line[1]	*[1]	Avenida[1]	0.9[1]	Alias en la oración: «la ruta 64», su continuación hacia el sur.[1]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-5	24-25	,	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-6	26-29	que	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-7	30-38	continúa	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-8	39-43	como	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-9	44-46	la	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-10	47-51	ruta	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-11	52-54	64	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-12	54-55	,	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-13	56-61	cruza	_	_	_	_	_	_	_	_	_	_	crosses[2]	connectivity[2]	absolute[2]	positive[2]	asserted[2]	true[2]	*[2]	*[2]	*[2]	0.95[2]	*[2]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-14	62-64	el	ROUTE[3]	*[3]	real[3]	literal[3]	true[3]	line[3]	*[3]	Camino[3]	0.9[3]	*[3]	crosses[2]	connectivity[2]	absolute[2]	positive[2]	asserted[2]	true[2]	*[2]	*[2]	*[2]	0.95[2]	*[2]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	*	1-13[2_3]	_	_	_	_	_	_	_	_
+1-15	65-71	Camino	ROUTE[3]	*[3]	real[3]	literal[3]	true[3]	line[3]	*[3]	Camino[3]	0.9[3]	*[3]	crosses[2]	connectivity[2]	absolute[2]	positive[2]	asserted[2]	true[2]	*[2]	*[2]	*[2]	0.95[2]	*[2]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-16	72-79	Troncal	ROUTE[3]	*[3]	real[3]	literal[3]	true[3]	line[3]	*[3]	Camino[3]	0.9[3]	*[3]	crosses[2]	connectivity[2]	absolute[2]	positive[2]	asserted[2]	true[2]	*[2]	*[2]	*[2]	0.95[2]	*[2]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-17	80-82	en	_	_	_	_	_	_	_	_	_	_	crosses[4]	connectivity[4]	absolute[4]	positive[4]	asserted[4]	true[4]	*[4]	*[4]	*[4]	0.8[4]	El cruce está en Viña Oriente. «en dirección a El Salto» indica rumbo: no se anota.[4]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-18	83-87	Viña	REGION[5]	*[5]	real[5]	literal[5]	true[5]	polygon[5]	*[5]	Viña[5]	0.9[5]	*[5]	crosses[4]	connectivity[4]	absolute[4]	positive[4]	asserted[4]	true[4]	*[4]	*[4]	*[4]	0.8[4]	El cruce está en Viña Oriente. «en dirección a El Salto» indica rumbo: no se anota.[4]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	*	1-17[4_5]	_	_	_	_	_	_	_	_
+1-19	88-95	Oriente	REGION[5]	*[5]	real[5]	literal[5]	true[5]	polygon[5]	*[5]	Viña[5]	0.9[5]	*[5]	crosses[4]	connectivity[4]	absolute[4]	positive[4]	asserted[4]	true[4]	*[4]	*[4]	*[4]	0.8[4]	El cruce está en Viña Oriente. «en dirección a El Salto» indica rumbo: no se anota.[4]	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-20	96-97	y	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-21	98-100	se	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-22	101-107	dirige	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-23	108-113	hacia	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-24	114-116	el	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-25	117-120	sur	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-26	120-121	,	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-27	122-124	en	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-28	125-134	dirección	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-29	135-136	a	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-30	137-139	El	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-31	140-145	Salto	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_
+1-32	145-146	.	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_	_

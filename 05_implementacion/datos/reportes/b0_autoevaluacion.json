@@ -9,15 +9,15 @@
     "solo_pred": [],
     "iteraciones": 200,
     "semilla": 13,
-    "fecha": "2026-12-11T19:10:07Z",
+    "fecha": "2026-12-11T20:12:23Z",
     "svr_fuente": "sidecar"
   },
   "agregado": {
     "documentos": 50,
-    "entidades_gold": 87,
-    "entidades_pred": 87,
+    "entidades_gold": 78,
+    "entidades_pred": 78,
     "spans_exactos": {
-      "tp": 87,
+      "tp": 78,
       "fp": 0,
       "fn": 0,
       "precision": 1.0,
@@ -25,7 +25,7 @@
       "f1": 1.0
     },
     "spans_relajados": {
-      "tp": 87,
+      "tp": 78,
       "fp": 0,
       "fn": 0,
       "precision": 1.0,
@@ -33,38 +33,38 @@
       "f1": 1.0
     },
     "tipos": {
-      "tp": 87,
+      "tp": 78,
       "fp": 0,
       "fn": 0,
       "precision": 1.0,
       "recall": 1.0,
       "f1": 1.0,
-      "aciertos": 87,
-      "total_emparejados": 87,
+      "aciertos": 78,
+      "total_emparejados": 78,
       "exactitud": 1.0,
       "por_clase": {
         "GPE": {
-          "tp": 26,
-          "fp": 0,
-          "fn": 0
-        },
-        "LOCATION": {
-          "tp": 22,
-          "fp": 0,
-          "fn": 0
-        },
-        "LANDMARK": {
-          "tp": 10,
+          "tp": 23,
           "fp": 0,
           "fn": 0
         },
         "BOUNDARY": {
-          "tp": 4,
+          "tp": 2,
+          "fp": 0,
+          "fn": 0
+        },
+        "LOCATION": {
+          "tp": 20,
           "fp": 0,
           "fn": 0
         },
         "ROUTE": {
           "tp": 10,
+          "fp": 0,
+          "fn": 0
+        },
+        "LANDMARK": {
+          "tp": 8,
           "fp": 0,
           "fn": 0
         },
@@ -82,28 +82,23 @@
       "macro_f1": 1.0
     },
     "clase": {
-      "aciertos": 87,
-      "total": 87,
+      "aciertos": 78,
+      "total": 78,
       "exactitud": 1.0
     },
     "mencion": {
-      "aciertos": 87,
-      "total": 87,
+      "aciertos": 78,
+      "total": 78,
       "exactitud": 1.0
     },
     "relaciones": {
-      "tp": 8,
+      "tp": 7,
       "fp": 0,
       "fn": 0,
       "precision": 1.0,
       "recall": 1.0,
       "f1": 1.0,
       "por_predicado": {
-        "between": {
-          "tp": 1,
-          "fp": 0,
-          "fn": 0
-        },
         "south_of": {
           "tp": 2,
           "fp": 0,
@@ -136,11 +131,6 @@
         }
       },
       "por_categoria": {
-        "topology": {
-          "tp": 1,
-          "fp": 0,
-          "fn": 0
-        },
         "direction": {
           "tp": 4,
           "fp": 0,
@@ -161,7 +151,7 @@
       "macro_f1_categoria": 1.0
     },
     "relaciones_estrictas": {
-      "tp": 8,
+      "tp": 7,
       "fp": 0,
       "fn": 0,
       "precision": 1.0,
@@ -187,10 +177,10 @@
       "tasa_exacta": 1.0
     },
     "egr": {
-      "entidades_ok": 87,
-      "entidades_total": 87,
-      "relaciones_ok": 8,
-      "relaciones_total": 8,
+      "entidades_ok": 78,
+      "entidades_total": 78,
+      "relaciones_ok": 7,
+      "relaciones_total": 7,
       "pasos_ok": 31,
       "pasos_total": 31,
       "tasa": 1.0
@@ -208,14 +198,14 @@
   },
   "estados": {
     "gold": {
-      "ok": 42,
-      "no_spatial_content": 8,
+      "ok": 41,
+      "no_spatial_content": 9,
       "error": 0,
       "desconocido": 0
     },
     "pred": {
-      "ok": 42,
-      "no_spatial_content": 8,
+      "ok": 41,
+      "no_spatial_content": 9,
       "error": 0,
       "desconocido": 0
     },
@@ -243,10 +233,10 @@
   "por_estrato": {
     "S1": {
       "documentos": 15,
-      "entidades_gold": 51,
-      "entidades_pred": 51,
+      "entidades_gold": 42,
+      "entidades_pred": 42,
       "spans_exactos": {
-        "tp": 51,
+        "tp": 42,
         "fp": 0,
         "fn": 0,
         "precision": 1.0,
@@ -254,7 +244,7 @@
         "f1": 1.0
       },
       "spans_relajados": {
-        "tp": 51,
+        "tp": 42,
         "fp": 0,
         "fn": 0,
         "precision": 1.0,
@@ -262,38 +252,38 @@
         "f1": 1.0
       },
       "tipos": {
-        "tp": 51,
+        "tp": 42,
         "fp": 0,
         "fn": 0,
         "precision": 1.0,
         "recall": 1.0,
         "f1": 1.0,
-        "aciertos": 51,
-        "total_emparejados": 51,
+        "aciertos": 42,
+        "total_emparejados": 42,
         "exactitud": 1.0,
         "por_clase": {
           "GPE": {
-            "tp": 18,
-            "fp": 0,
-            "fn": 0
-          },
-          "LOCATION": {
             "tp": 15,
             "fp": 0,
             "fn": 0
           },
-          "LANDMARK": {
-            "tp": 4,
+          "BOUNDARY": {
+            "tp": 2,
             "fp": 0,
             "fn": 0
           },
-          "BOUNDARY": {
-            "tp": 4,
+          "LOCATION": {
+            "tp": 13,
             "fp": 0,
             "fn": 0
           },
           "ROUTE": {
             "tp": 3,
+            "fp": 0,
+            "fn": 0
+          },
+          "LANDMARK": {
+            "tp": 2,
             "fp": 0,
             "fn": 0
           },
@@ -311,28 +301,23 @@
         "macro_f1": 1.0
       },
       "clase": {
-        "aciertos": 51,
-        "total": 51,
+        "aciertos": 42,
+        "total": 42,
         "exactitud": 1.0
       },
       "mencion": {
-        "aciertos": 51,
-        "total": 51,
+        "aciertos": 42,
+        "total": 42,
         "exactitud": 1.0
       },
       "relaciones": {
-        "tp": 5,
+        "tp": 4,
         "fp": 0,
         "fn": 0,
         "precision": 1.0,
         "recall": 1.0,
         "f1": 1.0,
         "por_predicado": {
-          "between": {
-            "tp": 1,
-            "fp": 0,
-            "fn": 0
-          },
           "south_of": {
             "tp": 1,
             "fp": 0,
@@ -355,11 +340,6 @@
           }
         },
         "por_categoria": {
-          "topology": {
-            "tp": 1,
-            "fp": 0,
-            "fn": 0
-          },
           "direction": {
             "tp": 2,
             "fp": 0,
@@ -375,7 +355,7 @@
         "macro_f1_categoria": 1.0
       },
       "relaciones_estrictas": {
-        "tp": 5,
+        "tp": 4,
         "fp": 0,
         "fn": 0,
         "precision": 1.0,
@@ -401,10 +381,10 @@
         "tasa_exacta": 1.0
       },
       "egr": {
-        "entidades_ok": 51,
-        "entidades_total": 51,
-        "relaciones_ok": 5,
-        "relaciones_total": 5,
+        "entidades_ok": 42,
+        "entidades_total": 42,
+        "relaciones_ok": 4,
+        "relaciones_total": 4,
         "pasos_ok": 6,
         "pasos_total": 6,
         "tasa": 1.0
@@ -583,12 +563,12 @@
             "fp": 0,
             "fn": 0
           },
-          "LANDMARK": {
+          "REGION": {
             "tp": 1,
             "fp": 0,
             "fn": 0
           },
-          "REGION": {
+          "LANDMARK": {
             "tp": 1,
             "fp": 0,
             "fn": 0
@@ -614,12 +594,12 @@
         "recall": 1.0,
         "f1": 1.0,
         "por_predicado": {
-          "south_of": {
+          "north_of": {
             "tp": 1,
             "fp": 0,
             "fn": 0
           },
-          "north_of": {
+          "south_of": {
             "tp": 1,
             "fp": 0,
             "fn": 0
@@ -1081,10 +1061,10 @@
     },
     "P04": {
       "doc_id": "P04",
-      "entidades_gold": 5,
-      "entidades_pred": 5,
+      "entidades_gold": 1,
+      "entidades_pred": 1,
       "spans_exactos": {
-        "tp": 5,
+        "tp": 1,
         "fp": 0,
         "fn": 0,
         "precision": 1.0,
@@ -1092,7 +1072,7 @@
         "f1": 1.0
       },
       "spans_relajados": {
-        "tp": 5,
+        "tp": 1,
         "fp": 0,
         "fn": 0,
         "precision": 1.0,
@@ -1100,32 +1080,17 @@
         "f1": 1.0
       },
       "tipos": {
-        "tp": 5,
+        "tp": 1,
         "fp": 0,
         "fn": 0,
         "precision": 1.0,
         "recall": 1.0,
         "f1": 1.0,
-        "aciertos": 5,
-        "total_emparejados": 5,
+        "aciertos": 1,
+        "total_emparejados": 1,
         "exactitud": 1.0,
         "por_clase": {
-          "LOCATION": {
-            "tp": 1,
-            "fp": 0,
-            "fn": 0
-          },
-          "LANDMARK": {
-            "tp": 1,
-            "fp": 0,
-            "fn": 0
-          },
           "BOUNDARY": {
-            "tp": 2,
-            "fp": 0,
-            "fn": 0
-          },
-          "GPE": {
             "tp": 1,
             "fp": 0,
             "fn": 0
@@ -1133,14 +1098,176 @@
         }
       },
       "clase": {
-        "aciertos": 5,
-        "total": 5,
+        "aciertos": 1,
+        "total": 1,
         "exactitud": 1.0
       },
       "mencion": {
-        "aciertos": 5,
-        "total": 5,
+        "aciertos": 1,
+        "total": 1,
         "exactitud": 1.0
+      },
+      "relaciones": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "por_predicado": {},
+        "por_categoria": {}
+      },
+      "relaciones_estrictas": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null
+      },
+      "rutas": {
+        "pasos_tp": 0,
+        "pasos_fp": 0,
+        "pasos_fn": 0,
+        "similitudes": [],
+        "rutas_gold": 0,
+        "rutas_pred": 0,
+        "emparejadas": 0,
+        "exactas": 0
+      },
+      "egr": {
+        "entidades_ok": 1,
+        "entidades_total": 1,
+        "relaciones_ok": 0,
+        "relaciones_total": 0,
+        "pasos_ok": 0,
+        "pasos_total": 0
+      },
+      "em": true,
+      "svr": true
+    },
+    "P05": {
+      "doc_id": "P05",
+      "entidades_gold": 0,
+      "entidades_pred": 0,
+      "spans_exactos": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null
+      },
+      "spans_relajados": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null
+      },
+      "tipos": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "aciertos": 0,
+        "total_emparejados": 0,
+        "exactitud": null,
+        "por_clase": {}
+      },
+      "clase": {
+        "aciertos": 0,
+        "total": 0,
+        "exactitud": null
+      },
+      "mencion": {
+        "aciertos": 0,
+        "total": 0,
+        "exactitud": null
+      },
+      "relaciones": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "por_predicado": {},
+        "por_categoria": {}
+      },
+      "relaciones_estrictas": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null
+      },
+      "rutas": {
+        "pasos_tp": 0,
+        "pasos_fp": 0,
+        "pasos_fn": 0,
+        "similitudes": [],
+        "rutas_gold": 0,
+        "rutas_pred": 0,
+        "emparejadas": 0,
+        "exactas": 0
+      },
+      "egr": {
+        "entidades_ok": 0,
+        "entidades_total": 0,
+        "relaciones_ok": 0,
+        "relaciones_total": 0,
+        "pasos_ok": 0,
+        "pasos_total": 0
+      },
+      "em": true,
+      "svr": true
+    },
+    "P06": {
+      "doc_id": "P06",
+      "entidades_gold": 0,
+      "entidades_pred": 0,
+      "spans_exactos": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null
+      },
+      "spans_relajados": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null
+      },
+      "tipos": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null,
+        "aciertos": 0,
+        "total_emparejados": 0,
+        "exactitud": null,
+        "por_clase": {}
+      },
+      "clase": {
+        "aciertos": 0,
+        "total": 0,
+        "exactitud": null
+      },
+      "mencion": {
+        "aciertos": 0,
+        "total": 0,
+        "exactitud": null
       },
       "relaciones": {
         "tp": 0,
@@ -1173,208 +1300,12 @@
         "exactas": 1
       },
       "egr": {
-        "entidades_ok": 5,
-        "entidades_total": 5,
+        "entidades_ok": 0,
+        "entidades_total": 0,
         "relaciones_ok": 0,
         "relaciones_total": 0,
         "pasos_ok": 1,
         "pasos_total": 1
-      },
-      "em": true,
-      "svr": true
-    },
-    "P05": {
-      "doc_id": "P05",
-      "entidades_gold": 2,
-      "entidades_pred": 2,
-      "spans_exactos": {
-        "tp": 2,
-        "fp": 0,
-        "fn": 0,
-        "precision": 1.0,
-        "recall": 1.0,
-        "f1": 1.0
-      },
-      "spans_relajados": {
-        "tp": 2,
-        "fp": 0,
-        "fn": 0,
-        "precision": 1.0,
-        "recall": 1.0,
-        "f1": 1.0
-      },
-      "tipos": {
-        "tp": 2,
-        "fp": 0,
-        "fn": 0,
-        "precision": 1.0,
-        "recall": 1.0,
-        "f1": 1.0,
-        "aciertos": 2,
-        "total_emparejados": 2,
-        "exactitud": 1.0,
-        "por_clase": {
-          "LOCATION": {
-            "tp": 1,
-            "fp": 0,
-            "fn": 0
-          },
-          "LANDMARK": {
-            "tp": 1,
-            "fp": 0,
-            "fn": 0
-          }
-        }
-      },
-      "clase": {
-        "aciertos": 2,
-        "total": 2,
-        "exactitud": 1.0
-      },
-      "mencion": {
-        "aciertos": 2,
-        "total": 2,
-        "exactitud": 1.0
-      },
-      "relaciones": {
-        "tp": 0,
-        "fp": 0,
-        "fn": 0,
-        "precision": null,
-        "recall": null,
-        "f1": null,
-        "por_predicado": {},
-        "por_categoria": {}
-      },
-      "relaciones_estrictas": {
-        "tp": 0,
-        "fp": 0,
-        "fn": 0,
-        "precision": null,
-        "recall": null,
-        "f1": null
-      },
-      "rutas": {
-        "pasos_tp": 0,
-        "pasos_fp": 0,
-        "pasos_fn": 0,
-        "similitudes": [],
-        "rutas_gold": 0,
-        "rutas_pred": 0,
-        "emparejadas": 0,
-        "exactas": 0
-      },
-      "egr": {
-        "entidades_ok": 2,
-        "entidades_total": 2,
-        "relaciones_ok": 0,
-        "relaciones_total": 0,
-        "pasos_ok": 0,
-        "pasos_total": 0
-      },
-      "em": true,
-      "svr": true
-    },
-    "P06": {
-      "doc_id": "P06",
-      "entidades_gold": 3,
-      "entidades_pred": 3,
-      "spans_exactos": {
-        "tp": 3,
-        "fp": 0,
-        "fn": 0,
-        "precision": 1.0,
-        "recall": 1.0,
-        "f1": 1.0
-      },
-      "spans_relajados": {
-        "tp": 3,
-        "fp": 0,
-        "fn": 0,
-        "precision": 1.0,
-        "recall": 1.0,
-        "f1": 1.0
-      },
-      "tipos": {
-        "tp": 3,
-        "fp": 0,
-        "fn": 0,
-        "precision": 1.0,
-        "recall": 1.0,
-        "f1": 1.0,
-        "aciertos": 3,
-        "total_emparejados": 3,
-        "exactitud": 1.0,
-        "por_clase": {
-          "BOUNDARY": {
-            "tp": 1,
-            "fp": 0,
-            "fn": 0
-          },
-          "GPE": {
-            "tp": 2,
-            "fp": 0,
-            "fn": 0
-          }
-        }
-      },
-      "clase": {
-        "aciertos": 3,
-        "total": 3,
-        "exactitud": 1.0
-      },
-      "mencion": {
-        "aciertos": 3,
-        "total": 3,
-        "exactitud": 1.0
-      },
-      "relaciones": {
-        "tp": 1,
-        "fp": 0,
-        "fn": 0,
-        "precision": 1.0,
-        "recall": 1.0,
-        "f1": 1.0,
-        "por_predicado": {
-          "between": {
-            "tp": 1,
-            "fp": 0,
-            "fn": 0
-          }
-        },
-        "por_categoria": {
-          "topology": {
-            "tp": 1,
-            "fp": 0,
-            "fn": 0
-          }
-        }
-      },
-      "relaciones_estrictas": {
-        "tp": 1,
-        "fp": 0,
-        "fn": 0,
-        "precision": 1.0,
-        "recall": 1.0,
-        "f1": 1.0
-      },
-      "rutas": {
-        "pasos_tp": 0,
-        "pasos_fp": 0,
-        "pasos_fn": 0,
-        "similitudes": [],
-        "rutas_gold": 0,
-        "rutas_pred": 0,
-        "emparejadas": 0,
-        "exactas": 0
-      },
-      "egr": {
-        "entidades_ok": 3,
-        "entidades_total": 3,
-        "relaciones_ok": 1,
-        "relaciones_total": 1,
-        "pasos_ok": 0,
-        "pasos_total": 0
       },
       "em": true,
       "svr": true
@@ -1410,12 +1341,12 @@
         "total_emparejados": 2,
         "exactitud": 1.0,
         "por_clase": {
-          "GPE": {
+          "LOCATION": {
             "tp": 1,
             "fp": 0,
             "fn": 0
           },
-          "LOCATION": {
+          "GPE": {
             "tp": 1,
             "fp": 0,
             "fn": 0
@@ -1504,7 +1435,7 @@
         "total_emparejados": 5,
         "exactitud": 1.0,
         "por_clase": {
-          "LANDMARK": {
+          "ROUTE": {
             "tp": 1,
             "fp": 0,
             "fn": 0
@@ -1514,7 +1445,7 @@
             "fp": 0,
             "fn": 0
           },
-          "ROUTE": {
+          "LANDMARK": {
             "tp": 1,
             "fp": 0,
             "fn": 0
@@ -1601,12 +1532,12 @@
         "total_emparejados": 2,
         "exactitud": 1.0,
         "por_clase": {
-          "FACILITY": {
+          "LOCATION": {
             "tp": 1,
             "fp": 0,
             "fn": 0
           },
-          "LOCATION": {
+          "FACILITY": {
             "tp": 1,
             "fp": 0,
             "fn": 0
@@ -1698,12 +1629,12 @@
             "fp": 0,
             "fn": 0
           },
-          "GPE": {
+          "ROUTE": {
             "tp": 1,
             "fp": 0,
             "fn": 0
           },
-          "ROUTE": {
+          "GPE": {
             "tp": 1,
             "fp": 0,
             "fn": 0
@@ -1804,17 +1735,17 @@
         "total_emparejados": 3,
         "exactitud": 1.0,
         "por_clase": {
+          "ROUTE": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 0
+          },
           "LOCATION": {
             "tp": 1,
             "fp": 0,
             "fn": 0
           },
           "FACILITY": {
-            "tp": 1,
-            "fp": 0,
-            "fn": 0
-          },
-          "ROUTE": {
             "tp": 1,
             "fp": 0,
             "fn": 0
@@ -2116,17 +2047,17 @@
             "fp": 0,
             "fn": 0
           },
-          "REGION": {
-            "tp": 1,
-            "fp": 0,
-            "fn": 0
-          },
           "BOUNDARY": {
             "tp": 1,
             "fp": 0,
             "fn": 0
           },
           "GPE": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 0
+          },
+          "REGION": {
             "tp": 1,
             "fp": 0,
             "fn": 0
@@ -2218,13 +2149,13 @@
             "fp": 0,
             "fn": 0
           },
-          "REGION": {
-            "tp": 2,
+          "GPE": {
+            "tp": 1,
             "fp": 0,
             "fn": 0
           },
-          "GPE": {
-            "tp": 1,
+          "REGION": {
+            "tp": 2,
             "fp": 0,
             "fn": 0
           }
@@ -4109,6 +4040,11 @@
         "total_emparejados": 4,
         "exactitud": 1.0,
         "por_clase": {
+          "ROUTE": {
+            "tp": 2,
+            "fp": 0,
+            "fn": 0
+          },
           "LOCATION": {
             "tp": 1,
             "fp": 0,
@@ -4116,11 +4052,6 @@
           },
           "GPE": {
             "tp": 1,
-            "fp": 0,
-            "fn": 0
-          },
-          "ROUTE": {
-            "tp": 2,
             "fp": 0,
             "fn": 0
           }
@@ -4300,12 +4231,12 @@
             "fp": 0,
             "fn": 0
           },
-          "LANDMARK": {
+          "REGION": {
             "tp": 1,
             "fp": 0,
             "fn": 0
           },
-          "REGION": {
+          "LANDMARK": {
             "tp": 1,
             "fp": 0,
             "fn": 0
@@ -4330,12 +4261,12 @@
         "recall": 1.0,
         "f1": 1.0,
         "por_predicado": {
-          "south_of": {
+          "north_of": {
             "tp": 1,
             "fp": 0,
             "fn": 0
           },
-          "north_of": {
+          "south_of": {
             "tp": 1,
             "fp": 0,
             "fn": 0
@@ -4409,13 +4340,13 @@
         "total_emparejados": 3,
         "exactitud": 1.0,
         "por_clase": {
-          "GPE": {
-            "tp": 1,
+          "LOCATION": {
+            "tp": 2,
             "fp": 0,
             "fn": 0
           },
-          "LOCATION": {
-            "tp": 2,
+          "GPE": {
+            "tp": 1,
             "fp": 0,
             "fn": 0
           }
@@ -5404,25 +5335,25 @@
       "media": 1.0,
       "ic_bajo": 1.0,
       "ic_alto": 1.0,
-      "n": 200
+      "n": 199
     },
     "macro_f1_predicado": {
       "media": 1.0,
       "ic_bajo": 1.0,
       "ic_alto": 1.0,
-      "n": 200
+      "n": 199
     },
     "macro_f1_categoria": {
       "media": 1.0,
       "ic_bajo": 1.0,
       "ic_alto": 1.0,
-      "n": 200
+      "n": 199
     },
     "f1_relaciones_estrictas": {
       "media": 1.0,
       "ic_bajo": 1.0,
       "ic_alto": 1.0,
-      "n": 200
+      "n": 199
     },
     "f1_pasos": {
       "media": 1.0,
